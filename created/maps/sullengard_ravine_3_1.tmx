@@ -208,7 +208,7 @@
  </layer>
  <layer id="5" name="Walkable" width="29" height="30" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy1VAsKhFAI7BTd/0rdaAl2IcT5mSsE8XKcsTd6ncdxfZ87nu+/YGfPc5VXMQrfYWptxaNqMK3oH3TvG7xdX0jflq5/6Ec9oPtn/uhqOl7qdEx7dD2svMPy3BlLYoJjXnTqpXqTO5gG82fi8wkPypnyKZ+z72ynMayjR821i0Xf3FpOf+oc7R9HH8tHOpNw9yT7T64OtU9rHbQTGVbxu3fY8U7ny6m5MTsVy/yU+m3KqTBvgs14pwlpTjkqtvPkZv9v72YSji/T+XM41d5OuNKczRl0OLfrsz32AfDRJGw=
+   eJy1VAsKgFAI6xTd/0rdKIKCeLifmRDEy7nZmx77th33c8X7/Ql29j5XeStG4SvMWlvxqBpMK/oH1fsEb9UX0jel6w/9qAd0/8wfVU3HS0hHp0fXw8o7LM+dsSQ6OOZFp16qN7mDbjB/Jj7v8KCcLp/yOfvOdhrDOnrUXLtY9M2t5fSnztH+cfSxfKQzCXdPsv/k6kj2KarN9kcyK9WZ0tKdL6fmxOysWOan1G9dToX5EmzGK01Ic8qxYitPTvb/9W464fgynT+HU+3thCvNmZxBh3O6PttjJ08sI4U=
   </data>
  </layer>
  <objectgroup id="6" name="Mapevents">
