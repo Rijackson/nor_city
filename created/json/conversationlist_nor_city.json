@@ -2868,7 +2868,7 @@
     },
     {
         "id":"graball_meet_10",
-        "message":"Through the ceiling. Through. My. Ceiling.",
+        "message":"Through the ceiling. Through my ceiling.",
         "switchToNPC":"graball",
         "replies":[
             {
@@ -5719,7 +5719,7 @@
     },
     {
         "id":"graball_remind_clock",
-        "message":"Alduan's clock. The house in the ravine. My beer is getting warm while you stand there."
+        "message":"Alduan's clock. The house is north of the ravine. My beer is getting warm while you stand there."
     },
     {
         "id":"graball_report_10",
@@ -5863,7 +5863,7 @@
     },
     {
         "id":"graball_order_60",
-        "message":"Out through the cabin, same as before. And when you come back, use the same hole. I don't need two.",
+        "message":"Out through the cabin, same as before. And when you come back, use the same hole.",
         "rewards":[
             {
                 "rewardType":"questProgress",
