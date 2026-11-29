@@ -242,6 +242,7 @@
         "id":"ravine_thief_healer",
         "name":"Ysolmere",
         "iconID":"monsters_newb_1:40",
+        "horizontalFlipChance":100,
         "phraseID":"ysolmere_selector"
     },
     {
