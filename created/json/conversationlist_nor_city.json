@@ -8498,5 +8498,72 @@
                 "nextPhraseID":"nubble_more"
             }
         ]
+    },
+    {
+        "id":"dbg_prj_norcity_bad_foundations",
+        "message":"***  Bad Foundations  ***",
+        "replies":[
+            {
+                "text":"Ravine ladder",
+                "nextPhraseID":"dbg_teleport_prj_norcity_ravine_ladder"
+            },
+            {
+                "text":"Ravine hole",
+                "nextPhraseID":"dbg_teleport_prj_norcity_ravine_hole"
+            },
+            {
+                "text":"Wild cabin",
+                "nextPhraseID":"dbg_teleport_prj_norcity_cabin"
+            },
+            {
+                "text":"Alynndir's house",
+                "nextPhraseID":"dbg_teleport_prj_norcity_alynndir"
+            },
+            {
+                "text":"Ingredients",
+                "nextPhraseID":"dbg_prj_norcity_ingredients"
+            },
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg_prj"
+            }
+        ]
+    },
+    {
+        "id":"dbg_prj_norcity_ingredients",
+        "message":"Ysolmere's ingredients added.",
+        "replies":[
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg_prj_norcity_bad_foundations"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"izthiel_claw",
+                "value":2
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"angel_feather",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"cyclopea_root",
+                "value":2
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"honey",
+                "value":2
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"deebo_apples",
+                "value":2
+            }
+        ]
     }
 ]
