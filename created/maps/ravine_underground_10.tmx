@@ -192,7 +192,7 @@
  </layer>
  <layer id="3" name="Objects" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBg48IqJdmZbijEwWIlhim9hIU6/J1CvFxD/AbrREIgPQ/UdAdJMwhD2Hzzu38qEWx6fHDYgz8HAoMABYctx4FcjIY5bDQzcZMIf9mJAM/5C5f8zQcz8DQyLX2IQNrFmSIpj8tmQzCYHiEHdgm6GDBDLIvENoTQsutWA+IkQwgxCwBFKi0Dpm2KIeFcj0c3EgG1A/zxCSq9bkfhbkfyKLAZLQ7/RaBD4g4P9Gy3cAFuaJpI=
+   eJxjYBg48IqJdmZbijEwWIlhim9hIU6/J1CvFxD/AbrREIgPQ/UdAdJMwhD2HxzuP8jKwLCVCbc8PjlsQJ6DgUGBA8KW48CvRkIctxoYuMmEP+zFgGb8hcr/Z4KY+RsYFr/EIGxizZAUx+SzIZlNDhCDugXdDBkglkXiG0JpWHSrAfETIYQZhIAjlBaB0jfFEPGuRqKbiQHbgP55hJRetyLxtyL5FVkMloZ+o9Eg8AcH+zdauAEAbLsnWA==
   </data>
  </layer>
  <layer id="4" name="Above" width="16" height="16">
@@ -207,7 +207,7 @@
  </layer>
  <layer id="6" name="Walkable" width="16" height="16" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYKAcXBQjH9NKP7Fug6khxl/Iagnpx+YWXHKE1ODzKy7zqGk/OfrxAUr1I5tBjFvR1WPTT47dtEy/9NIPAFiihnQ=
+   eJxjYKAcXBQjH9NKP7Fug6khxl/IavHpx+UWbPK47CfWr7jMo6b95OjHByjVj2wGMW5FV49NPzl20zL90ks/AMHeh1s=
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
@@ -243,7 +243,7 @@
     <property name="spawngroup" value="ravine_thief_healer"/>
    </properties>
   </object>
-  <object id="7" name="ravine_raid_robe_spawn" type="spawn" x="96" y="128" width="96" height="96">
+  <object id="7" name="ravine_raid_robe_spawn" type="spawn" x="160" y="128" width="32" height="32">
    <properties>
     <property name="active" value="false"/>
     <property name="spawngroup" value="ravine_raid_robe"/>

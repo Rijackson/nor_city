@@ -199,7 +199,7 @@
  </layer>
  <layer name="Objects" width="10" height="10">
   <data encoding="base64" compression="zlib">
-   eJxjYBicIIgVwd4OZO9gxVQTBRQLRxI/DmSfwKLOUoyBwUoMwXcFst3EMNV5AsW8sIjTEwAAtgUGOg==
+   eJxjYBicIIgVwd4OZO9gxVQTBRQLRxI/DmSfYMVUYynGwGAlhhBzBbLdxBgwgCdQzAuLOD0BAPdQBpk=
   </data>
  </layer>
  <layer name="Above" width="10" height="10">
@@ -214,7 +214,7 @@
  </layer>
  <layer name="Walkable" width="10" height="10" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcHGAMD5AjHpSzSXXXnpiADt2RJU=
+   eJy7KMbAcHGAMD5AjHpizEXmk2svPTEA2jBFfA==
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -232,7 +232,7 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn">
-  <object name="ravine_raid_robe_spawn" type="spawn" x="128" y="160" width="96" height="64">
+  <object name="ravine_raid_robe_spawn" type="spawn" x="192" y="192" width="32" height="32">
    <properties>
     <property name="active" value="false"/>
     <property name="spawngroup" value="ravine_raid_robe"/>

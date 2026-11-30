@@ -197,7 +197,7 @@
  </layer>
  <layer name="Ground" width="24" height="16">
   <data encoding="base64" compression="zlib">
-   eJy7K8fAwCdPG3wPaPYHIL4kiR8TowYbfgs1/5EkfkyMGmwYZv42ApgYNdjwXxqazyaGCFtCahnkSTf/uSgibAmpBbmDnPAh1u+PyDT/LgVxRwwmNv0MBfPdREnTe5mTOPNBeYBW5c8/OdxlxzYmCCZWHJe6E1AMYsPKjRNI4idxiJ9gwixv0OWJxdvI1AfCAFwPK68=
+   eJy7K8fAwCdPG3wPaPYHIL4kiR8TowYbfgs1/5EkfkyMGmwYZv42ApgYNdjwXxqazyaGCFtCahnkSTf/uSgibAmpBbmDnPAh1u+PyDT/LgVxRwwmNv08oLH55PoR2Xw3UdLMv8xJnPmgPECoHPlHhBpc+nCVHduYIJhYcVzqTkAxiA0rN04giZ/EIX6CCbO8QZcnFm8jUx8IAwDoWi08
   </data>
  </layer>
  <layer name="Objects" width="24" height="16">
@@ -207,7 +207,7 @@
  </layer>
  <layer name="Above" width="24" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYKA9eCxKHTX49MrJ0dZ8aqgBAVmgO03R3Ept82VpaD7MDlqaT4reJlYI/YnG8UsJAJnPwkFb80VoaP5QB9uZGBg+44hjXHL49OCzZysTpjiu9EWOHdQGAASJHB4=
+   eJxjYKA9eCxKHTX49MrJ0dZ8aqgBAVmgO03R3Ept82VpaD7MDlqaT4reJlYI/YnG8UsJAJnPwoFfzWcK3S9CwHx6+HGwgu1MuMMXlxw+Pfjs2cqEKY4rbMixg9oAAEHkHxY=
   </data>
  </layer>
  <layer name="Top" width="24" height="16">
@@ -217,7 +217,7 @@
  </layer>
  <layer name="Walkable" width="24" height="16" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy7KMrAcHEUU4xBAEbD2Mh8bOK41GDTg24+PrWkmI/N/bj8RKn56OLEAHLNJ9ZscvWSYj6t7MCWBmlhPq3AQOfZUczAAAAbIsTD
+   eJy7KMrAcHEUU4xBAEbD2Mh8bOK41GDTg24+PrWkmI/N/bj8RKn56OLEAHLNJ9ZscvWSYj4xfqDUfHxm0Dp8qOX+UUx/DADKpsd1
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -235,7 +235,7 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn">
-  <object name="ravine_raid_robe_spawn" type="spawn" x="288" y="256" width="352" height="128">
+  <object name="ravine_raid_robe_spawn" type="spawn" x="288" y="256" width="32" height="32">
    <properties>
     <property name="active" value="false"/>
     <property name="quantity" value="2"/>

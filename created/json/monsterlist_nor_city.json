@@ -357,7 +357,6 @@
         "moveCost":3,
         "unique":1,
         "monsterClass":"humanoid",
-        "movementAggressionType":"wholeMap",
         "attackDamage":{
             "min":10,
             "max":14
