@@ -3894,6 +3894,39 @@
             },
             {
                 "text":"N",
+                "nextPhraseID":"piwh_after_again",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":380
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"piwh_after_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":191
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"piwh_after_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":192
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"piwh_sleeping",
                 "requires":[
                     {
@@ -4372,6 +4405,102 @@
         ]
     },
     {
+        "id":"piwh_after_10",
+        "message":"There you are. Ysolmere says I'd be dead without you. So, what happened to the painting?",
+        "switchToNPC":"piwh",
+        "replies":[
+            {
+                "text":"We burned it.",
+                "nextPhraseID":"piwh_after_burned",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":191
+                    }
+                ]
+            },
+            {
+                "text":"Graball sold it.",
+                "nextPhraseID":"piwh_after_sold",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":192
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"piwh_after_burned",
+        "message":"Good. That thing brought nothing but blood since it came down those stairs. Maybe now I'll stop dreaming about that island.",
+        "replies":[
+            {
+                "text":"How are you feeling?",
+                "nextPhraseID":"piwh_after_food"
+            },
+            {
+                "text":"Rest, Piwh.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":380
+            }
+        ]
+    },
+    {
+        "id":"piwh_after_sold",
+        "message":"Of course he did. Graball never met a profit he didn't like. I just hope whoever bought it has stronger walls than we do.",
+        "replies":[
+            {
+                "text":"How are you feeling?",
+                "nextPhraseID":"piwh_after_food"
+            },
+            {
+                "text":"Rest, Piwh.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":380
+            }
+        ]
+    },
+    {
+        "id":"piwh_after_again",
+        "message":"Back again? Pull up a stool. Nobody else down here sits still long enough to talk to me.",
+        "switchToNPC":"piwh",
+        "replies":[
+            {
+                "text":"How are you feeling?",
+                "nextPhraseID":"piwh_after_food"
+            },
+            {
+                "text":"Rest, Piwh.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"piwh_after_food",
+        "message":"Alive, thanks to you and Ysolmere. She won't let me out of this bed until I've eaten my weight in her porridge. I've never been so full, or so bored.",
+        "replies":[
+            {
+                "text":"Rest, Piwh.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
         "id":"graball_ysolmere_remind",
         "message":"Then why are you here? Whatever Ysolmere needs, get it. Piwh can't wait."
     },
@@ -4457,6 +4586,27 @@
                 "nextPhraseID":"graball_note_20",
                 "requires":[
                     {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":140
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"ravine_robe_note",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"No names. They slipped away, but their leader dropped this note.",
+                "nextPhraseID":"graball_note_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":145
+                    },
+                    {
                         "requireType":"inventoryRemove",
                         "requireID":"ravine_robe_note",
                         "value":1
@@ -4498,6 +4648,16 @@
                 "rewardType":"questProgress",
                 "rewardID":"nor_city_road_nondisplay",
                 "value":330
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ravine_observer_spawn",
+                "mapName":"sullengard_ravine_4_2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ravine_observer_horse_horse",
+                "mapName":"sullengard_ravine_4_2"
             }
         ]
     },
@@ -4540,28 +4700,18 @@
                 "text":"What now?",
                 "nextPhraseID":"graball_note_70"
             }
-        ],
+        ]
+    },
+    {
+        "id":"graball_note_70",
+        "message":"Those two weren't working alone. Whoever sent them knows about the hole now, and they'll use it. Go and take a look at it. Quietly.",
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"ravine_quest",
                 "value":160
-            },
-            {
-                "rewardType":"removeSpawnArea",
-                "rewardID":"ravine_observer_spawn",
-                "mapName":"sullengard_ravine_4_2"
-            },
-            {
-                "rewardType":"removeSpawnArea",
-                "rewardID":"ravine_observer_horse_horse",
-                "mapName":"sullengard_ravine_4_2"
             }
         ]
-    },
-    {
-        "id":"graball_note_70",
-        "message":"Those two weren't working alone. Whoever sent them knows about the hole now, and they'll use it. Go and take a look at it. Quietly."
     },
     {
         "id":"graball_hole_remind",
@@ -4601,7 +4751,7 @@
     },
     {
         "id":"graball_end_30",
-        "message":"Then it's been sitting in my vault for months, and nobody looked at it twice. Piwh's right about one thing. Nobody kills for a picture of an island.",
+        "message":"Then it's been sitting in my vault for months, and nobody looked at it twice. Now men are dying over it. Nobody kills for a picture of an island.",
         "switchToNPC":"graball",
         "replies":[
             {

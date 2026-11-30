@@ -107,6 +107,10 @@
             {
                 "progress":370,
                 "logText":"370 = Bad Foundations: met Nubble"
+            },
+            {
+                "progress":380,
+                "logText":"380 = Bad Foundations: told Piwh what happened to the painting"
             }
         ]
     },
@@ -242,7 +246,7 @@
             },
             {
                 "progress":80,
-                "logText":"Piwh has been poisoned. Ysolmere needs ingredients to keep him alive, including Orchard apples from Deebo, who only trades with people he trusts."
+                "logText":"Piwh has been poisoned. Ysolmere needs ingredients to keep him alive, including Orchard apples from Deebo, who only trades with people he trusts. She also needs two Izthiel claws, an Angel feather, two Cyclopea roots, and two jars of honey."
             },
             {
                 "progress":90,
@@ -289,7 +293,7 @@
             },
             {
                 "progress":160,
-                "logText":"Graball decoded the note. The birds are people, and Bramver has been watching the cabin all along. He knows about the hole. Bramver is gone.",
+                "logText":"Graball decoded the note. The birds are people, and Bramver has been watching the cabin all along. He knows about the hole. Bramver is gone. Graball thinks whoever sent the robed men will use the hole, and wants me to take a quiet look at it.",
                 "rewardExperience":1600
             },
             {
