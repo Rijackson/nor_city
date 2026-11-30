@@ -2260,6 +2260,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"ravine_hole_fixed_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":360
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"ravine_hole_raid_10",
                 "requires":[
                     {
@@ -8715,5 +8726,9 @@
                 "value":2
             }
         ]
+    },
+    {
+        "id":"ravine_hole_fixed_10",
+        "message":"As Graball stated, his men have fixed the hole, but out of an abundance of caution, you decide not to walk on top of it."
     }
 ]

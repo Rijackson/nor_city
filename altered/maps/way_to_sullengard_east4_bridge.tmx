@@ -211,7 +211,7 @@
  </layer>
  <layer name="Above_CoveredHole" width="20" height="29">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFo2AUjIJRMBjAZSEGhitC1DPvMdCsJ1Q0bxSMguEMAGWcA7c=
+   eJxjYBgFo2AUjIJRMBjAZU4IHqzmjYJRMJwBAIExA3E=
   </data>
  </layer>
  <layer name="Top" width="20" height="29">
@@ -222,11 +222,6 @@
  <layer name="Walkable" width="20" height="29" visible="0">
   <data encoding="base64" compression="zlib">
    eJzVk8ENwDAIAzNF9l8pG/UXIYSNCekjSP1U+DDUXXPsWvOfp1NdvedYT8yfOveWvy4P7aLs6vsUf9EdrRbxUD7UHCm6Ko956/h7ta/yX7/Oy7Ks8ljmUf5Zfn0/41R4zJ99H+3CbsKK3TPSn946Y2d3zGayOREXzUSsaJdqneqQXtmz8/1v+a0yUKY+UV8ReQ==
-  </data>
- </layer>
- <layer name="Walkable_CoveredHole" width="20" height="29" visible="0">
-  <data encoding="base64" compression="zlib">
-   eJxjYBgFo2AUjIJRMFjARbHBbd4oGAXDFQAACtYBzw==
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -392,14 +387,6 @@
   <object name="covered_hole" type="replace" x="512" y="544" width="64" height="64">
    <properties>
     <property name="Above" value="Above_CoveredHole"/>
-    <property name="requireId" value="nor_city_road_nondisplay"/>
-    <property name="requireType" value="questProgress"/>
-    <property name="requireValue" value="360"/>
-   </properties>
-  </object>
-  <object name="covered_hole_unwalkable" type="replace" x="544" y="544" width="32" height="64">
-   <properties>
-    <property name="Walkable" value="Walkable_CoveredHole"/>
     <property name="requireId" value="nor_city_road_nondisplay"/>
     <property name="requireType" value="questProgress"/>
     <property name="requireValue" value="360"/>
