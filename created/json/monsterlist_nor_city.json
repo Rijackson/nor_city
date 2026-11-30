@@ -429,5 +429,12 @@
         "horizontalFlipChance":100,
         "phraseID":"nubble_selector",
         "droplistID":"nubble_member_shop"
+    },
+    {
+        "id":"ravine_rabbit",
+        "name":"Ravine rabbit",
+        "iconID":"monsters_ld2:144",
+        "moveCost":3,
+        "monsterClass":"animal"
     }
 ]
