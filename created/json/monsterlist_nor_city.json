@@ -323,7 +323,7 @@
         "name":"Thug",
         "iconID":"monsters_newb_1:69",
         "maxHP":90,
-        "moveCost":5,
+        "moveCost":4,
         "unique":1,
         "monsterClass":"humanoid",
         "movementAggressionType":"wholeMap",
@@ -373,7 +373,7 @@
             "conditionsTarget":[
                 {
                     "condition":"bleeding_wound",
-                    "magnitude":1,
+                    "magnitude":3,
                     "duration":3,
                     "chance":"30"
                 }
@@ -405,7 +405,7 @@
             "conditionsTarget":[
                 {
                     "condition":"feebleness_minor",
-                    "magnitude":1,
+                    "magnitude":3,
                     "duration":3,
                     "chance":"35"
                 }
