@@ -2839,7 +2839,7 @@
                 "mapName":"ravine_underground_50"
             },
             {
-                "rewardType":"deactivateSpawnArea",
+                "rewardType":"removeSpawnArea",
                 "rewardID":"ravine_thief_spawn",
                 "mapName":"ravine_underground_10"
             },
