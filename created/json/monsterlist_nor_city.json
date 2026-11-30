@@ -265,6 +265,7 @@
             "max":21
         },
         "faction":"ravine_robes",
+        "horizontalFlipChance":100,
         "phraseID":"ravine_robe_selector",
         "droplistID":"ravine_robe_leader_dl",
         "attackCost":3,
