@@ -192,22 +192,22 @@
  </layer>
  <layer id="3" name="Objects" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBg48IqJdmZbijEwWIlhim9hIU6/J1CvFxD/AbrREIgPQ/UdAdJMwhD2HxzuP8jKwLCVCbc8PjlsQJ6DgUGBA8KW48CvRkIctxoYuMmEP+zFgGb8hcr/Z4KY+RsYFr/EIGxizZAUx+SzIZlNDhCDugXdDBkglkXiG0JpWHSrAfETIYQZhIAjlBaB0jfFEPGuRqKbiQHbgP55hJRetyLxtyL5FVkMloZ+o9Eg8AcH+zdauAEAbLsnWA==
+   eJxjYBg48IoJUyxCELd6fHLowFKMgcFKDFN8Cwtx+j2Ber2A+A/QjYZAfBiq7wiQZhKGsP9gcT8IHGRlYNjKhFsenxw2IM/BwKDAAWHLceBXIyGOWw0M3GTCHvYwIAY04y8TJLz/M0HM/A0Mi19iEDaxZkiKY/LZoGaTC8SgbkE3QwaIZZH4hlAaFt1qQPxECGEGIeAIpUWg9E0xRLyrkehmYsA2oH8eIaXXrUj8rUh+RRaDpaHfaDQI/MHB/o0WbgD5nSiT
   </data>
  </layer>
  <layer id="4" name="Above" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBgc4LEYeXK01L+VibAcMXbwczAwCHBA2Hwc2NXw4VEzUP6HgU8U6icG8AAxLx75y0IMDFeEyLf/NR69xOinB9gOTFOfxXDzcYlRAgBFGhjF
+   eJxjYBgc4LEYeXK01L+VibAcMXbwczAwCHBA2Hwc2NXw4VEzUP6HgU9k6s8QJKwPBniAmBeP/GUhBoYrQqTZjwxe49FLjP30ANuBaeqzGG4+LjFKAAAybxhe
   </data>
  </layer>
  <layer id="5" name="Top" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFtAaPxaijhpb6BxoMdfcPVQAAisQD5Q==
+   eJxjYBgFtAaPxaijhpb6BxoMtPsH2v6BAgB79QTe
   </data>
  </layer>
  <layer id="6" name="Walkable" width="16" height="16" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYKAcXBQjH9NKP7Fug6khxl/IavHpx+UWbPK47CfWr7jMo6b95OjHByjVj2wGMW5FV49NPzl20zL90ks/AMHeh1s=
+   eJxjYKAcXBQjH9NKP7Fug6khxl/IavHpx+UWbPK47CfWr7jMo6b95OgnJE6MfnwAn/+xuQFXuiDHfnqkX3rpBwA84ohC
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">

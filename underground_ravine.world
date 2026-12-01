@@ -37,10 +37,10 @@
         },
         {
             "fileName": "created/maps/road_wild_cabin_basement.tmx",
-            "height": 480,
-            "width": 320,
+            "height": 352,
+            "width": 448,
             "x": 4800,
-            "y": 0
+            "y": 32
         },
         {
             "fileName": "created/maps/ravine_underground_9.tmx",
