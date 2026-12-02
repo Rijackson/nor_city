@@ -6201,7 +6201,7 @@
     },
     {
         "id":"alduan_house_30",
-        "message":"You know, it's Deebo. He makes us work so hard and for so long, I'm lucky if I even make it home every night and I certainly can't remember the last time I did so in the light.",
+        "message":"You know, it's Deebo. He expects us to work so hard and for long hours like he does. He's so driven by success that he asks so much of us. I'm lucky if I even make it home every night and I certainly can't remember the last time I did so in the light.",
         "switchToNPC":"brightport_orchardsupervisor",
         "replies":[
             {
