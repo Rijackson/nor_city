@@ -61,6 +61,10 @@
                 "logText":"Met Ceckapus"
             },
             {
+                "progress":298,
+                "logText":"298 = PC has found the ravine memorial."
+            },
+            {
                 "progress":300,
                 "logText":"300 = PC is on the ravine ladder on platform 1."
             },

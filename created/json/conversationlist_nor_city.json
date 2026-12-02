@@ -2253,7 +2253,14 @@
     },
     {
         "id":"ravine_memorial",
-        "message":"In memory of all of those dumb enough to have fallen into the ravine."
+        "message":"In memory of all of those dumb enough to have fallen into the ravine.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":298
+            }
+        ]
     },
     {
         "id":"ravine_hole_key_selector",
@@ -6274,6 +6281,23 @@
             },
             {
                 "text":"N",
+                "nextPhraseID":"ravine_observer_fell_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"ravine_observer_repeat",
                 "requires":[
                     {
@@ -6292,6 +6316,30 @@
     {
         "id":"ravine_observer_repeat",
         "message":"Back again? Did you ever climb down to look at that old crate?"
+    },
+    {
+        "id":"ravine_observer_fell_10",
+        "message":"Back again? Did you ever climb down to look at that old crate?",
+        "replies":[
+            {
+                "text":"I never reached it. The ground gave way under me.",
+                "nextPhraseID":"ravine_observer_fell_20"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_fell_20",
+        "message":"Gave way? Goodness! And where did you land?",
+        "replies":[
+            {
+                "text":"Somewhere dark. I'd rather not talk about it.",
+                "nextPhraseID":"ravine_observer_fell_30"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_fell_30",
+        "message":"Fair enough! Some falls are best forgotten. Mind your footing next time."
     },
     {
         "id":"ravine_observer_after_40",
