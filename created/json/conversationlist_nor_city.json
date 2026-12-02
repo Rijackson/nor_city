@@ -2253,7 +2253,7 @@
     },
     {
         "id":"ravine_memorial",
-        "message":"In memory of all of those dumb enough to have fallen into the ravine.",
+        "message":"In memory of those dumb enough to have fallen into the ravine.",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -6315,7 +6315,20 @@
     },
     {
         "id":"ravine_observer_repeat",
-        "message":"Back again? Did you ever climb down to look at that old crate?"
+        "message":"Back again? Did you ever climb down to look at that old crate?",
+        "replies":[
+            {
+                "text":"I found this fenced off area right over there [pointing southeast]. What is that all about?",
+                "nextPhraseID":"ravine_observer_memorial_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":298
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"ravine_observer_fell_10",
@@ -6324,6 +6337,17 @@
             {
                 "text":"I never reached it. The ground gave way under me.",
                 "nextPhraseID":"ravine_observer_fell_20"
+            },
+            {
+                "text":"What is that fenced off area right over there [pointing southeast] next to the edge of the ravine?",
+                "nextPhraseID":"ravine_observer_memorial_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":298
+                    }
+                ]
             }
         ]
     },
@@ -6343,7 +6367,20 @@
     },
     {
         "id":"ravine_observer_after_40",
-        "message":"Still here? Watch the sky long enough, and you'll see everything worth seeing."
+        "message":"Still here? Watch the sky long enough, and you'll see everything worth seeing.",
+        "replies":[
+            {
+                "text":"What is that fenced off area right over there [pointing southeast] next to the edge of the ravine?",
+                "nextPhraseID":"ravine_observer_memorial_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":298
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"ravine_observer_q_10",
@@ -6450,6 +6487,17 @@
             {
                 "text":"What do you like about it?",
                 "nextPhraseID":"ravine_observer_20"
+            },
+            {
+                "text":"I am wondering what that fenced off area right over there [pointing southeast] next to the edge of the ravine is all about?",
+                "nextPhraseID":"ravine_observer_memorial_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":298
+                    }
+                ]
             }
         ]
     },
@@ -8778,5 +8826,57 @@
     {
         "id":"ravine_hole_fixed_10",
         "message":"As Graball stated, his men have fixed the hole, but out of an abundance of caution, you decide not to walk on top of it."
+    },
+    {
+        "id":"ravine_observer_memorial_10",
+        "message":"Oh, that? Nothing important. Just a little something I built to pass the time when the birds weren't flying.",
+        "replies":[
+            {
+                "text":"You built that? Why?",
+                "nextPhraseID":"ravine_observer_memorial_20"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_memorial_20",
+        "message":"To remember the poor fools who risked their necks for a better view.",
+        "replies":[
+            {
+                "text":"They fell?",
+                "nextPhraseID":"ravine_observer_memorial_30"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_memorial_30",
+        "message":"Every one of them! And through no fault of mine, I assure you.",
+        "replies":[
+            {
+                "text":"I see. Thanks. Shadow be with you.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Now that sounds suspicious. Are you sure you had nothing to do with their deaths?",
+                "nextPhraseID":"ravine_observer_memorial_40"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_memorial_40",
+        "message":"Certainly not! I never lie. The great people of Nor City don't lie.",
+        "replies":[
+            {
+                "text":"Okay, Shadow be with you.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Didn't you just lie?",
+                "nextPhraseID":"ravine_observer_memorial_50"
+            }
+        ]
+    },
+    {
+        "id":"ravine_observer_memorial_50",
+        "message":"Oh, look! A hawk! Isn't she magnificent?"
     }
 ]
