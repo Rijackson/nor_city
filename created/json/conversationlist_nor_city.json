@@ -4009,6 +4009,33 @@
             },
             {
                 "text":"N",
+                "nextPhraseID":"ysolmere_after_180",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":180
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"ravine_painting",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"ysolmere_after_180_nopainting",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":180
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"ysolmere_10",
                 "requires":[
                     {
@@ -4305,6 +4332,14 @@
     {
         "id":"ysolmere_after_185",
         "message":"He's awake, and already complaining about the food. He'll live. Now let him rest."
+    },
+    {
+        "id":"ysolmere_after_180",
+        "message":"He's stirring. All that noise woke him, and he keeps asking what happened. Go and talk to him, but keep it short."
+    },
+    {
+        "id":"ysolmere_after_180_nopainting",
+        "message":"He stirred during the fighting and muttered something about a painting, then drifted off again. Whatever those men came for, Graball will want it."
     },
     {
         "id":"ysolmere_after_193",
