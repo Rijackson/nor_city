@@ -8836,7 +8836,15 @@
                 "nextPhraseID":"dbg_teleport_prj_norcity_ravine_hole"
             },
             {
-                "text":"Wild cabin",
+                "text":"Graball",
+                "nextPhraseID":"dbg_teleport_prj_norcity_graball"
+            },
+            {
+                "text":"Dorm",
+                "nextPhraseID":"dbg_teleport_prj_norcity_dorm"
+            },
+            {
+                "text":"Thieves' cabin",
                 "nextPhraseID":"dbg_teleport_prj_norcity_cabin"
             },
             {
@@ -9006,6 +9014,26 @@
                 "rewardType":"questProgress",
                 "rewardID":"nor_city_road_nondisplay",
                 "value":390
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_graball",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"graball_audience",
+                "mapName":"ravine_underground_50"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_dorm",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"bed",
+                "mapName":"ravine_underground_10"
             }
         ]
     }
