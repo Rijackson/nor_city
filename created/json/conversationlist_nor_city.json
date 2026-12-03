@@ -6478,7 +6478,8 @@
     },
     {
         "id":"ravine_observer_q_50",
-        "message":"Bramver turns back to the ravine, humming to himself."
+        "message":"Bramver turns back to the ravine, humming to himself.",
+        "switchToNPC":"none"
     },
     {
         "id":"ravine_observer_10",
