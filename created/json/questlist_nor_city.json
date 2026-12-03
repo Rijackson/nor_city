@@ -317,13 +317,13 @@
             },
             {
                 "progress":191,
-                "logText":"I burned the painting.",
+                "logText":"At my request, Graball burned the painting.",
                 "rewardExperience":9500,
                 "finishesQuest":1
             },
             {
                 "progress":192,
-                "logText":"Graball sold the painting.",
+                "logText":"I gave Graball the painting and instructed him to sell it.",
                 "rewardExperience":7500,
                 "finishesQuest":1
             },

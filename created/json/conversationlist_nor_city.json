@@ -4439,7 +4439,7 @@
                 ]
             },
             {
-                "text":"Graball sold it.",
+                "text":"Graball plans to sell it.",
                 "nextPhraseID":"piwh_after_sold",
                 "requires":[
                     {
@@ -4474,7 +4474,7 @@
     },
     {
         "id":"piwh_after_sold",
-        "message":"Of course he did. Graball never met a profit he didn't like. I just hope whoever bought it has stronger walls than we do.",
+        "message":"Of course he does. Graball never met a profit he didn't like. I just hope whoever buys it has stronger walls than we do.",
         "replies":[
             {
                 "text":"How are you feeling?",
