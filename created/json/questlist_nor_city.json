@@ -115,6 +115,10 @@
             {
                 "progress":380,
                 "logText":"380 = Bad Foundations: told Piwh what happened to the painting"
+            },
+            {
+                "progress":390,
+                "logText":"390 = Bad Foundations: Alduan heard his clock ticking in the player's pack"
             }
         ]
     },

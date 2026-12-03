@@ -6191,6 +6191,32 @@
         "replies":[
             {
                 "text":"Oh, why is that?",
+                "nextPhraseID":"alduan_house_selector"
+            }
+        ]
+    },
+    {
+        "id":"alduan_house_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"alduan_tick_10",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"alduan_stolen_clock",
+                        "value":1
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":390,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"alduan_house_20"
             }
         ]
@@ -8351,6 +8377,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"ravine_quest",
                 "value":60
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":305
             }
         ]
     },
@@ -8879,5 +8910,68 @@
     {
         "id":"ravine_observer_memorial_50",
         "message":"Oh, look! A hawk! Isn't she magnificent?"
+    },
+    {
+        "id":"alduan_tick_10",
+        "message":"Alduan opens his mouth to answer, then stops and cocks his head to one side.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"alduan_tick_20"
+            }
+        ]
+    },
+    {
+        "id":"alduan_tick_20",
+        "message":"Do you hear that? Ticking. Sounds just like the old clock on my wall at home.",
+        "switchToNPC":"brightport_orchardsupervisor",
+        "replies":[
+            {
+                "text":"Ticking? I don't hear anything.",
+                "nextPhraseID":"alduan_tick_30"
+            },
+            {
+                "text":"Must be a cricket.",
+                "nextPhraseID":"alduan_tick_35"
+            }
+        ]
+    },
+    {
+        "id":"alduan_tick_30",
+        "message":"Nothing? Hmm. Maybe Ainsley's right, and I've been out in this sun too long. Yesterday I could have sworn the apples were whispering to me.",
+        "replies":[
+            {
+                "text":"You should get out of the sun.",
+                "nextPhraseID":"alduan_tick_40"
+            }
+        ]
+    },
+    {
+        "id":"alduan_tick_35",
+        "message":"A cricket that keeps perfect time? Ha! Listen to me. Too many hours in this heat. Yesterday I could have sworn the apples were whispering to me.",
+        "replies":[
+            {
+                "text":"You should get out of the sun.",
+                "nextPhraseID":"alduan_tick_40"
+            }
+        ]
+    },
+    {
+        "id":"alduan_tick_40",
+        "message":"Out of the sun? On Deebo's orchard? I'll rest when the apples pick themselves.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"alduan_house_20"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":390
+            }
+        ]
     }
 ]
