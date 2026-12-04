@@ -3573,11 +3573,12 @@
     },
     {
         "id":"graball_handover_praise",
-        "message":"[While turning the clock over in his hands.] And the spare key? You put it back, didn't you? Alduan comes home, finds his door locked and his key right where he left it, and spends the rest of his life wondering if he ever owned a clock.",
+        "message":"Graball turns the clock over in his hands.",
+        "switchToNPC":"none",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"graball_handover_praise_20"
+                "nextPhraseID":"graball_handover_praise_10"
             }
         ],
         "rewards":[
@@ -3599,6 +3600,17 @@
         ]
     },
     {
+        "id":"graball_handover_praise_10",
+        "message":"And the spare key? You put it back, didn't you? Alduan comes home, finds his door locked and his key right where he left it, and spends the rest of his life wondering if he ever owned a clock.",
+        "switchToNPC":"graball",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"graball_handover_praise_20"
+            }
+        ]
+    },
+    {
         "id":"graball_handover_praise_20",
         "message":"A robbery nobody can explain is one nobody investigates. That's how we've stayed hidden down here. Good work.",
         "replies":[
@@ -3610,11 +3622,12 @@
     },
     {
         "id":"graball_handover_plain",
-        "message":"[While turning the clock over in his hands, and listening to it tick, he sets it down beside his beer.] Good. Now you're one of the people who robbed Alduan.",
+        "message":"Graball turns the clock over in his hands and listens to it tick, then sets it down beside his beer.",
+        "switchToNPC":"none",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"graball_spare_key_selector"
+                "nextPhraseID":"graball_handover_plain_10"
             }
         ],
         "rewards":[
@@ -3632,6 +3645,17 @@
                 "rewardType":"giveItem",
                 "rewardID":"thieves_cabin_key",
                 "value":1
+            }
+        ]
+    },
+    {
+        "id":"graball_handover_plain_10",
+        "message":"Good. Now you're one of the people who robbed Alduan.",
+        "switchToNPC":"graball",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"graball_spare_key_selector"
             }
         ]
     },
