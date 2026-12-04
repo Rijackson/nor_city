@@ -198,7 +198,7 @@
  </layer>
  <layer id="3" name="Objects" width="10" height="10">
   <data encoding="base64" compression="zlib">
-   eJxjYKAtsGEiT18QK4K9HcjewYqpJgooFo4kfhzIPoGmLkOQgcFSjIHBSgwh5gpku4kxYABPoJgXFnF6AgBS0Qbx
+   eJxjYKAtsGEiT18QK4K9HcjewYoqH8UKweFI4seB7BNo6jIEGRgsxRgYrMQQYq5AtpsYAwbwBIp5YRGnJwAAovQHUA==
   </data>
  </layer>
  <layer id="4" name="Above" width="10" height="10">
@@ -213,7 +213,7 @@
  </layer>
  <layer id="6" name="Walkable" width="10" height="10" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcHGAMD5AjHpizEXmk2svPTEA2jBFfA==
+   eJy7KMbAcHGAMD5ASD2x5iLzybWXnhgAnRFGYw==
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
