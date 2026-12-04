@@ -4231,6 +4231,37 @@
         "message":"Two Izthiel claws, an Angel feather, two Cyclopea roots, two jars of honey and two Orchard apples.",
         "replies":[
             {
+                "text":"As it happens, I have all of those with me. Here.",
+                "nextPhraseID":"ysolmere_cure_10",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"izthiel_claw",
+                        "value":2
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"angel_feather",
+                        "value":1
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"cyclopea_root",
+                        "value":2
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"honey",
+                        "value":2
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"deebo_apples",
+                        "value":2
+                    }
+                ]
+            },
+            {
                 "text":"Where do I find those?",
                 "nextPhraseID":"ysolmere_where"
             },
