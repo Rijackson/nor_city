@@ -219,7 +219,7 @@
    eJxjYBgFo2AUjIJRQA54LEZd8z5R2bxRMApGAfEAAFqdAgI=
   </data>
  </layer>
- <layer name="Walkable" width="20" height="29" visible="0">
+ <layer name="Walkable" width="20" height="29">
   <data encoding="base64" compression="zlib">
    eJzVk8ENwDAIAzNF9l8pG/UXIYSNCekjSP1U+DDUXXPsWvOfp1NdvedYT8yfOveWvy4P7aLs6vsUf9EdrRbxUD7UHCm6Ko956/h7ta/yX7/Oy7Ks8ljmUf5Zfn0/41R4zJ99H+3CbsKK3TPSn946Y2d3zGayOREXzUSsaJdqneqQXtmz8/1v+a0yUKY+UV8ReQ==
   </data>
@@ -297,7 +297,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="sull_ravine_grazia" type="spawn" x="320" y="160" width="32" height="32">
    <properties>
     <property name="spawngroup" value="sull_ravine_grazia"/>
@@ -312,6 +312,12 @@
    <properties>
     <property name="quantity" value="3"/>
     <property name="spawngroup" value="yellow_tooth"/>
+   </properties>
+  </object>
+  <object name="here_to_prevent_race_cond_spawn" type="spawn" x="448" y="608" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="ravine_thief"/>
    </properties>
   </object>
  </objectgroup>
