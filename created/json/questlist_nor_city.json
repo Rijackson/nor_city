@@ -239,6 +239,10 @@
                 "logText":"I slid Alduan's key back under his crate. With the door locked and the key where he left it, he may never work out how his clock went missing."
             },
             {
+                "progress":68,
+                "logText":"Graball took the clock, but he was furious that I left Alduan's spare key lying where someone could find it. He won't deal with me until I bring it to him."
+            },
+            {
                 "progress":70,
                 "logText":"Graball took the clock and gave me a key to the cabin.",
                 "rewardExperience":1200

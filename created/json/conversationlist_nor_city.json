@@ -3153,6 +3153,29 @@
             },
             {
                 "text":"N",
+                "nextPhraseID":"graball_spare_key_remind",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":310
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":70,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":65,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"graball_messenger_10",
                 "requires":[
                     {
@@ -3633,18 +3656,8 @@
         "rewards":[
             {
                 "rewardType":"questProgress",
-                "rewardID":"ravine_quest",
-                "value":70
-            },
-            {
-                "rewardType":"questProgress",
                 "rewardID":"nor_city_road_nondisplay",
                 "value":310
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"thieves_cabin_key",
-                "value":1
             }
         ]
     },
@@ -3655,27 +3668,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"graball_spare_key_selector"
-            }
-        ]
-    },
-    {
-        "id":"graball_spare_key_selector",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"graball_spare_key",
-                "requires":[
-                    {
-                        "requireType":"inventoryKeep",
-                        "requireID":"sullengard_ravine_3_1_house_key",
-                        "value":1
-                    }
-                ]
-            },
-            {
-                "text":"N",
-                "nextPhraseID":"graball_key_selector"
+                "nextPhraseID":"graball_spare_key"
             }
         ]
     },
@@ -3685,12 +3678,87 @@
         "replies":[
             {
                 "text":"Here.",
-                "nextPhraseID":"graball_key_selector",
+                "nextPhraseID":"graball_spare_key_20",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
                         "requireID":"sullengard_ravine_3_1_house_key",
                         "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I don't have it anymore.",
+                "nextPhraseID":"graball_spare_key_missing",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"sullengard_ravine_3_1_house_key",
+                        "value":1,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"graball_spare_key_20",
+        "message":"Graball drops the key into his pocket.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"graball_key_selector"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"ravine_quest",
+                "value":70
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"thieves_cabin_key",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"graball_spare_key_missing",
+        "message":"You left it lying around? A stolen key turns up near a robbed house, and people start asking who used it. Find it, and bring it to me. Until it's in my hand, don't bother sitting at my table.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"ravine_quest",
+                "value":68
+            }
+        ]
+    },
+    {
+        "id":"graball_spare_key_remind",
+        "message":"Well? Where's Alduan's key?",
+        "replies":[
+            {
+                "text":"Here.",
+                "nextPhraseID":"graball_spare_key_20",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengard_ravine_3_1_house_key",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I'm still looking.",
+                "nextPhraseID":"graball_handover_notyet",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"sullengard_ravine_3_1_house_key",
+                        "value":1,
+                        "negate":true
                     }
                 ]
             }
@@ -3741,6 +3809,7 @@
     {
         "id":"graball_key_stranger",
         "message":"Here. A key to the cabin door. I'm not saying I trust you, but I trust you more than I did.",
+        "switchToNPC":"graball",
         "replies":[
             {
                 "text":"N",
@@ -3751,6 +3820,7 @@
     {
         "id":"graball_key_member",
         "message":"Here. A key to the cabin door. You've done a job for me now, so you can come and go like the rest of my crew.",
+        "switchToNPC":"graball",
         "replies":[
             {
                 "text":"N",
@@ -3761,6 +3831,7 @@
     {
         "id":"graball_key_outcast",
         "message":"Here. A key to the cabin door. It doesn't make you one of us again, so don't get any ideas.",
+        "switchToNPC":"graball",
         "replies":[
             {
                 "text":"N",
@@ -8450,6 +8521,12 @@
                         "requireType":"questProgress",
                         "requireID":"ravine_quest",
                         "value":60
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":310,
+                        "negate":true
                     },
                     {
                         "requireType":"inventoryKeep",
