@@ -6092,17 +6092,6 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"ravine_50_down_block_bramver_10",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"ravine_quest",
-                        "value":30
-                    }
-                ]
-            },
-            {
-                "text":"N",
                 "nextPhraseID":"ravine_50_down_block_thief"
             }
         ]
@@ -6120,28 +6109,30 @@
     },
     {
         "id":"ravine_50_down_block_thief",
-        "message":"Oi, not that way. Either you talk to the boss, or you take the stairs at the end of the hall and get out.",
-        "switchToNPC":"ravine_thief"
-    },
-    {
-        "id":"ravine_50_down_block_bramver_10",
-        "message":"You again? The boss sent you to talk to Bramver. Until you have, you've got no business down here.",
+        "message":"Oi! You don't walk away from the boss. He's not finished with you.",
         "switchToNPC":"ravine_thief",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"ravine_50_down_block_bramver_20"
+                "nextPhraseID":"ravine_50_down_block_thief_20"
             }
         ]
     },
     {
-        "id":"ravine_50_down_block_bramver_20",
-        "message":"He takes you by the collar, marches you up the stairs and through the cabin, and shoves you out the front door. It locks behind you.",
+        "id":"ravine_50_down_block_thief_20",
+        "message":"He grabs you by the arm and marches you back to Graball's table.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"X"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"mapchange",
-                "rewardID":"outside_building",
-                "mapName":"road_wild_cabin"
+                "rewardID":"graball_audience",
+                "mapName":"ravine_underground_50"
             }
         ]
     },
