@@ -219,7 +219,7 @@
    eJxjYBgFo2AUjIJRQA54LEZd8z5R2bxRMApGAfEAAFqdAgI=
   </data>
  </layer>
- <layer name="Walkable" width="20" height="29">
+ <layer name="Walkable" width="20" height="29" visible="0">
   <data encoding="base64" compression="zlib">
    eJzVk8ENwDAIAzNF9l8pG/UXIYSNCekjSP1U+DDUXXPsWvOfp1NdvedYT8yfOveWvy4P7aLs6vsUf9EdrRbxUD7UHCm6Ko956/h7ta/yX7/Oy7Ks8ljmUf5Zfn0/41R4zJ99H+3CbsKK3TPSn946Y2d3zGayOREXzUSsaJdqneqQXtmz8/1v+a0yUKY+UV8ReQ==
   </data>

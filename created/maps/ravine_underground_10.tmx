@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="8">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="12">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -182,22 +182,22 @@
  </tileset>
  <layer id="1" name="Base" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFowATZPGg0rQwm56AUjsvc1LHHYMNAACzXAK1
+   eJxjYBgFowATZPGg0rQwm56AUjsHws30AABdSQJP
   </data>
  </layer>
  <layer id="2" name="Ground" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJw7wcTAcAsPPkFADoQn8jAwHMKBTzFhF5/MA9F7EoiXANmXpLBjkH5s4iA9x5H0P5LCjkH6sYlvQdN/mRM7BsljEwe54QQB/TB5XHL49N+EhvFtLPqPM+HWnwVlvwaKvwHit0Tan4WGf4sxMPwDykmIY8q9ZkL1Hzb9+DCHOMSM42Tqh/mRFP2PhVD5U3hI02/GgMpHTn8b8aR/XHgzD2o84kr/MLyNCYKRxU4wYWKYOmQ+NjUwNgDm277h
+   eJw7wcTAcAsPPkFA7iQQT+RhYDiEA59iwi4+GYiPQ/UvAbIvSWHHIP3YxJeg6X8khR2D9GMT34Km/zIndgySxyYOcsMJAvph8rjk8Om/CQ3j21j0H2fCrT8Lyn4NFH8DxG+JtD8LDf8WY2D4B5STEMeUe82E6j9s+vFhDnGIGcfJ1A/zIyn6Hwuh8qfwkKbfjAGVj5z+NuJJ/7jwZh5EPG7DkcaR8TYs6k4wYWKYOmQ+NjUwNgDeX77P
   </data>
  </layer>
  <layer id="3" name="Objects" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBg48IoJUyxCELd6fHLowFKMgcFKDFN8Cwtx+j2Ber2A+A/QjYZAfBiq7wiQZhKGsP9gcT8IHGRlYNjKhFsenxw2IM/BwKDAAWHLceBXIyGOWw0M3GTCHvYwIAY04y8TJLz/M0HM/A0Mi19iEDaxZkiKY/LZoGaTC8SgbkE3QwaIZZH4hlAaFt1qQPxECGEGIeAIpUWg9E0xRLyrkehmYsA2oH8eIaXXrUj8rUh+RRaDpaHfaDQI/MHB/o0WbgD5nSiT
+   eJx7ycSAF7zCI49PjhiATX+EIG71+OTQgaUYA4OVGKb4Fhbi9HsC9XoB8R+gGw2B+DBU3xEgzSQMYf/B4f+DrAwMW5lwy+OTwwbkORgYFDggbDkO/GokxHGrgYGbTPjjTgxoxl8mSHj/Z4KY+RsYFr/EIGxizZAUx+SzQc0mF4hB3YJuhgwQyyLxDaE0LLrVgPiJEMIMQsARSotA6ZtiiHhXI9HN+MBvqD+2AelHSOl1KxJ/K5JfkcXQ09BvJP4fHGyYGpgYAPyOLFQ=
   </data>
  </layer>
  <layer id="4" name="Above" width="16" height="16">
   <data encoding="base64" compression="zlib">
-   eJxjYBgc4LEYeXK01L+VibAcMXbwczAwCHBA2Hwc2NXw4VEzUP6HgU9k6s8QJKwPBniAmBeP/GUhBoYrQqTZjwxe49FLjP30ANuBaeqzGG4+LjFKAAAybxhe
+   eJxjYMAPXjIRUEAl8FiMPDla6t/KRFiOGDv4ORgYBDggbD4O7Gr48KgZKP/DwCcy9WcIEtYHAzxAzItH/rIQA8MVIdLsRwav8eglxn56gO3ANPVZDDcflxglAADBOhlJ
   </data>
  </layer>
  <layer id="5" name="Top" width="16" height="16">
@@ -251,5 +251,39 @@
   </object>
  </objectgroup>
  <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="10" name="Replace">
+  <object id="8" name="BedDirtPile" type="replace" x="320" y="352" width="32" height="32">
+   <properties>
+    <property name="Above" value="Top"/>
+    <property name="Ground" value="Base"/>
+    <property name="requireId" value="nor_city_road_nondisplay"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="360"/>
+   </properties>
+  </object>
+  <object id="9" name="BedDirt" type="replace" x="320" y="384" width="32" height="32">
+   <properties>
+    <property name="Objects" value="Ground"/>
+    <property name="requireId" value="nor_city_road_nondisplay"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="360"/>
+   </properties>
+  </object>
+  <object id="10" name="DirtPileBottom" type="replace" x="352" y="352" width="32" height="32">
+   <properties>
+    <property name="Objects" value="Ground"/>
+    <property name="requireId" value="nor_city_road_nondisplay"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="360"/>
+   </properties>
+  </object>
+  <object id="11" name="DirtPileTop" type="replace" x="320" y="320" width="64" height="32">
+   <properties>
+    <property name="Above" value="Top"/>
+    <property name="requireId" value="nor_city_road_nondisplay"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="360"/>
+   </properties>
+  </object>
+ </objectgroup>
 </map>
