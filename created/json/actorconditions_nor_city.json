@@ -81,5 +81,15 @@
                 "max":-2
             }
         }
+    },
+    {
+        "id":"wrenched_ankle",
+        "iconID":"actorconditions_japozero:43",
+        "name":"Wrenched ankle",
+        "category":"physical",
+        "abilityEffect":{
+            "increaseMoveCost":2,
+            "increaseAttackCost":1
+        }
     }
 ]

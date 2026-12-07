@@ -2358,7 +2358,26 @@
         "replies":[
             {
                 "text":"Yes, down I go.",
-                "nextPhraseID":"ravine_hole_key_sub_time_20"
+                "nextPhraseID":"ravine_hole_key_sub_time_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":170,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Yes, down I go.",
+                "nextPhraseID":"ravine_hole_ankle_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":170
+                    }
+                ]
             },
             {
                 "text":"Not right now.",
@@ -2373,6 +2392,23 @@
                 "rewardType":"mapchange",
                 "rewardID":"bed",
                 "mapName":"ravine_underground_10"
+            }
+        ]
+    },
+    {
+        "id":"ravine_hole_ankle_10",
+        "message":"You drop into the dark, but the bed isn't there to catch you. You land hard on the rocks where it stood, and your ankle twists under you.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"ravine_hole_key_sub_time_20"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":998
             }
         ]
     },
@@ -2392,7 +2428,7 @@
         "replies":[
             {
                 "text":"Drop down.",
-                "nextPhraseID":"ravine_hole_key_sub_time_20"
+                "nextPhraseID":"ravine_hole_ankle_10"
             },
             {
                 "text":"Not yet.",
@@ -2654,6 +2690,11 @@
         "message":"He presses a slim black dirk into your hand, hilt first. Then he limps past you toward the rope, the painting clutched to his chest.",
         "switchToNPC":"none",
         "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
             {
                 "rewardType":"giveItem",
                 "rewardID":"ravine_robe_dirk",
@@ -5108,6 +5149,11 @@
         ],
         "rewards":[
             {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
+            {
                 "rewardType":"questProgress",
                 "rewardID":"ravine_quest",
                 "value":191
@@ -5158,6 +5204,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
             {
                 "rewardType":"spawnAll",
                 "rewardID":"nubble_member_spawn",
@@ -5213,6 +5264,11 @@
         ],
         "rewards":[
             {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
+            {
                 "rewardType":"spawnAll",
                 "rewardID":"nubble_spawn",
                 "mapName":"ravine_underground_20"
@@ -5261,6 +5317,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
             {
                 "rewardType":"questProgress",
                 "rewardID":"ravine_quest",
@@ -5312,6 +5373,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
             {
                 "rewardType":"spawnAll",
                 "rewardID":"nubble_member_spawn",
@@ -5366,6 +5432,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"wrenched_ankle",
+                "value":-99
+            },
             {
                 "rewardType":"spawnAll",
                 "rewardID":"nubble_spawn",
