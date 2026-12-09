@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="28" height="23" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="4">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="28" height="23" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="4">
  <properties>
   <property name="outdoors" value="1"/>
  </properties>
@@ -198,7 +198,7 @@
  </layer>
  <layer id="3" name="Objects" width="28" height="23">
   <data encoding="base64" compression="zlib">
-   eJylVjFOxDAQTIFEy+UqX8sLoIcnwAOogBIpzZUnIQFVcjledR/gCUjXIXQSDR0iRhnd3njWCTCStY7j7OzY3nUuDooftKEoVqEYRNXPOS33xzeT1A/61o6FjeVrkvJH1F2/Mc/3PQ/b/wKcli/6fg6pjRijE3Fdlvsc20k6t3W4/qqvCvnnHCfe5aDOEu+VgtKX82nHX6ZpA6fizumzczxdr1PdGJH3pPT1wd+n2Her92qmG1D/Qt/W5KqHu9muHR/u+g/dN48iH5qw47SW9wycuXpzVOpx1tmEtMZEvFMtgo016rqzN/28ucO/7sfPujjOS7/ORIzNP+xvThvwYeaos6LydQhPVG8UvPM5F7wxRs+X0rigNRzKP6+G52oe4oxcy+BztqSPY1ExgpO1Wa6lOFd8Bu3daHMENlfba+Lic8k1BLlSGc4Vxca6WV8tuDaGB2sMq/amMt+pNeXYvbuC13pBuqy+SugEhnJwHdK1hoV//P9YTrXvHlCHbo0/u9awuf8pxWW1vVG9U+A78htg8snv
+   eJylVjFOxDAQTIFES3KVr+UF0MMT4AFUQImU5sqTkIAqdzledR/gCUjXIXQSDR0iRhllbzzrHDCStY7j7OzY3nUuDooftKEoVqEYRd3POa12xzdl6gd9a/eFjeWrTPkjmq6/MM/3PQ/b/wKcli/6fg6pjdhHJ+K6rHY5tmU6t3W4/qqvDvnnHCfe5aDOEu+VgtKX82nHXyZpA6fizumzczxdrxPdgFk/L/KeVL4++PsU+271Xk11A5pf6NuaXPVwNx3a8eHQf+i+eRT5sAgDp7W8Z+DM1ZujSo+zzkVIa0zEO9Ui2Fijrjt708+bOfzrfvysi+O88utMxL75h/3NaQM+zBx1VlS+juGJ6o2Cdz5ngjfG6PlSGue0hmP559XwXM1DnJFrGXzOlvRxLCpGcLI2y7UU54rPoL0bbY7A5mp7Q1x8LrmGIFdqw7mi2Fg362sE18bwYI1h1d7U5ju1phy7d1fwWs9Jl9VXC53AWA6uQ7rWsPCP/x/LqfbdA+rQrfFn1xo29z+luKy2N6p3CnxHfgMNtcp7
   </data>
  </layer>
  <layer id="4" name="Above" width="28" height="23">
@@ -213,7 +213,7 @@
  </layer>
  <layer id="6" name="Walkable" width="28" height="23" visible="0">
   <data encoding="base64" compression="zlib">
-   eJztk1EKwCAMQz3F7n8lbzT2N8pM0jX2y0JBsOSZFOc1xjx9WuynunmdzHd1ZYCYu/wjVrxbzTr9qVX1F88rRmYX7lL2XtFEMyzPjN6XtsJCfpH/7N5UFmOynKr/lGmxN/1hqRk4/UXNDpbieQfTyXDmdQMxa657
+   eJztk1EKwCAMQz2F97+SNxr+jbJkWZv1y0JBsPQlQdccY50+Lfaubl4n816ZDDJ6GVPRksmHseIdmnX6U6vqL54Rg2mtelA8IlYlN2XmLc8v+552KyzlnTOP1T+C5pkvllOlGQvpcrDUDJz+4s4OluL5D6aT4czrAqSzqt8=
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
