@@ -132,118 +132,73 @@
  <tileset firstgid="5329" name="map_roof_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_roof_3.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="5457" name="map_shop_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_shop_1.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="5585" name="map_sign_ladder_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="5457" name="map_sign_ladder_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_sign_ladder_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="5713" name="map_table_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="5585" name="map_table_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_table_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="5841" name="map_trail_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="5713" name="map_trail_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_trail_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="5969" name="map_transition_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="5841" name="map_transition_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_transition_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6097" name="map_transition_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="5969" name="map_transition_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_transition_2.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6225" name="map_transition_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="6097" name="map_transition_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_transition_3.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6353" name="map_transition_4" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="6225" name="map_transition_4" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_transition_4.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6481" name="map_tree_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="6353" name="map_tree_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_tree_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6609" name="map_tree_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="6481" name="map_tree_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_tree_2.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6737" name="map_wall_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="6609" name="map_wall_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_wall_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="6865" name="map_wall_2" tilewidth="32" tileheight="32" tilecount="120" columns="15">
+ <tileset firstgid="6737" name="map_wall_2" tilewidth="32" tileheight="32" tilecount="120" columns="15">
   <image source="../drawable/map_wall_2.png" width="480" height="256"/>
  </tileset>
- <tileset firstgid="6985" name="map_wall_3" tilewidth="32" tileheight="32" tilecount="120" columns="15">
+ <tileset firstgid="6857" name="map_wall_3" tilewidth="32" tileheight="32" tilecount="120" columns="15">
   <image source="../drawable/map_wall_3.png" width="480" height="256"/>
  </tileset>
- <tileset firstgid="7105" name="map_wall_4" tilewidth="32" tileheight="32" tilecount="120" columns="15">
+ <tileset firstgid="6977" name="map_wall_4" tilewidth="32" tileheight="32" tilecount="120" columns="15">
   <image source="../drawable/map_wall_4.png" width="480" height="256"/>
  </tileset>
- <tileset firstgid="7225" name="map_window_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="7097" name="map_window_1" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_window_1.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="7353" name="map_window_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="7225" name="map_window_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_window_2.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="7481" name="map_transition_5" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="7353" name="map_transition_5" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_transition_5.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="7609" name="map_guynmart" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_guynmart.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="7737" name="map_boats_1" tilewidth="32" tileheight="32" tilecount="144" columns="16">
-  <image source="../drawable/map_boats_1.png" width="512" height="288"/>
- </tileset>
- <tileset firstgid="7881" name="map_brightport" tilewidth="32" tileheight="32" tilecount="112" columns="16">
-  <image source="../drawable/map_brightport.png" width="512" height="224"/>
- </tileset>
- <tileset firstgid="7993" name="map_cavewall_5" tilewidth="32" tileheight="32" tilecount="36" columns="6">
+ <tileset firstgid="7481" name="map_cavewall_5" tilewidth="32" tileheight="32" tilecount="36" columns="6">
   <image source="../drawable/map_cavewall_5.png" width="192" height="192"/>
  </tileset>
- <tileset firstgid="8029" name="map_dynamic_placeholders" tilewidth="32" tileheight="32" tilecount="20" columns="10">
-  <image source="../drawable/map_dynamic_placeholders.png" width="320" height="64"/>
- </tileset>
- <tileset firstgid="8049" name="map_entrance_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="7517" name="map_entrance_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_entrance_3.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="8177" name="map_ground_9" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_ground_9.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="8305" name="map_pillar_3" tilewidth="32" tileheight="32" tilecount="160" columns="16">
-  <image source="../drawable/map_pillar_3.png" width="512" height="320"/>
- </tileset>
- <tileset firstgid="8465" name="map_plant_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="7645" name="map_plant_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_plant_3.png" width="512" height="256"/>
  </tileset>
- <tileset firstgid="8593" name="map_plateau" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_plateau.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="8721" name="map_plateau_2" tilewidth="32" tileheight="32" tilecount="64" columns="8">
-  <image source="../drawable/map_plateau_2.png" width="256" height="256"/>
- </tileset>
- <tileset firstgid="8785" name="map_ratdom" tilewidth="32" tileheight="32" tilecount="108" columns="18">
-  <image source="../drawable/map_ratdom.png" width="576" height="192"/>
- </tileset>
- <tileset firstgid="8893" name="map_rock_3" tilewidth="32" tileheight="32" tilecount="30" columns="6">
-  <image source="../drawable/map_rock_3.png" width="192" height="160"/>
- </tileset>
- <tileset firstgid="8923" name="map_roof_4" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_roof_4.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="9051" name="map_roof_5" tilewidth="32" tileheight="32" tilecount="128" columns="16">
-  <image source="../drawable/map_roof_5.png" width="512" height="256"/>
- </tileset>
- <tileset firstgid="9179" name="map_sign_ladder_omi2" tilewidth="32" tileheight="32" tilecount="32" columns="8">
-  <image source="../drawable/map_sign_ladder_omi2.png" width="256" height="128"/>
- </tileset>
- <tileset firstgid="9211" name="map_table_2" tilewidth="32" tileheight="32" tilecount="112" columns="14">
+ <tileset firstgid="7773" name="map_table_2" tilewidth="32" tileheight="32" tilecount="112" columns="14">
   <image source="../drawable/map_table_2.png" width="448" height="256"/>
  </tileset>
- <tileset firstgid="9323" name="map_temple_1" tilewidth="32" tileheight="32" tilecount="368" columns="23">
-  <image source="../drawable/map_temple_1.png" width="736" height="512"/>
- </tileset>
- <tileset firstgid="9691" name="map_transition_6" tilewidth="32" tileheight="32" tilecount="144" columns="18">
+ <tileset firstgid="7885" name="map_transition_6" tilewidth="32" tileheight="32" tilecount="144" columns="18">
   <image source="../drawable/map_transition_6.png" width="576" height="256"/>
  </tileset>
- <tileset firstgid="9835" name="map_tree_3" tilewidth="32" tileheight="32" tilecount="544" columns="32">
+ <tileset firstgid="8029" name="map_tree_3" tilewidth="32" tileheight="32" tilecount="544" columns="32">
   <image source="../drawable/map_tree_3.png" width="1024" height="544"/>
  </tileset>
- <tileset firstgid="10379" name="map_tree_4" tilewidth="32" tileheight="32" tilecount="128" columns="16">
+ <tileset firstgid="8573" name="map_tree_4" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_tree_4.png" width="512" height="256"/>
  </tileset>
  <layer id="1" name="Base" width="30" height="30">
@@ -258,22 +213,22 @@
  </layer>
  <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzFl7EOgjAQhivGRNkMCcjsO/g+yuTsIziZuGh8Mp7BRFcXHFzsRU/Ps9IrtPglTRBI//a/nwOVerDM1YtT+j4+k2MfXMe/r7no7qPP3xWZtyDX1uy+Ot2jniPOlBpl9ffPtVcLPaLk8/xKoEVJtc7Nsud+321OKbBnrIVrjXd6n0X+fX4gWCutscRrGxJNAL2ePmvk4jVm6xC5aSJNnqcLyRLPOrI11MCk20seXg/ZMHnvI28815zYsoY20GcZmRn885E9Cux5YhjgQ8V6HmaAem3KlK2+kvXY+ksooA5lw/7SVheR6m5a+Mx1ob9IddvUl+sCvjNdh+TdFQrcM7x/Jbo+fKa6QMgexqFeQy/BftZFvU8//A1d75T10K50Kbh3+E76Vw+LO8oY1+X6OEJA803f1fz7OpQ2zVlZ8/+kizXg+Bd3OQ5K4Q==
+   eJzFl7FOwzAQhk0qBiSWErVqxqqCR+BNeAKQys7YkQWyABWqaB+rG90KLN3aBdbeEQ4uxyVxY7v5JCtO0vi3/7uc03XPfLOC40mc9Ydd88s1618k2fGzbWrzxZ7twHjd5O9c072C+9O+MbN+fpxxlD/nc7pk927F75BTGPNM0f2AMVLo37N5vILuQmgvwas3aFGcv36jaJUxAZ1RgddEq7XbmLbgmikWmm4ZT7DO997/64cWc+Uxll7XwUYTIa8HPzHaxWvKrecor/kA8X+M9Wc4Re9TGRuWSzLXieNEvy51D+LM6zvRNO995JvMa0laMQcX+LtMnCv++cg9Dq75RWnog6yXlAPcay2Pq+JrM5+q+hIKjMO8Zn1x1SVsdY8cfJa6WF9sdV3iK3UR3zldhs3eFQpaM+6/Nro+fOa6SMgaJuFeYy2heraPeA8Lxg8db15Pm84z/E5qqoale8oxqSv1qYWA5zffq+X3dShtnmdzh/82PuZArSm26rRYzQ==
   </data>
  </layer>
  <layer id="4" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJxjYBi6IFCSgSFIcqBdgR88FqOOOTxC2MWDsfj/sxj17CUWwOz8RCV7c5jobycI1EDt1cZjP7qdNXRKg/SO05Fmbw8TdntpGb9aQDvnQO2lZjoeiqBygMpyeuXfkQ5Gw3kUjIJRMAoGLwAAPYoWsw==
+   eJxjYGBguCnBQBCESELoLkXCaqkN0oB2nwTaewrN7otAd18iwu0DCZLFqGMOjxB28ctY/F8sRj17iQUwO4uoZG8OE2l2NghTx94aqL3aeOxH9+cfOqVBesfpSLO3hwm7vbSMXy2gnXOg9lIr7wxV8HOAynJ65d+RDkbDeRSMglEwCgYvAADLbReb
   </data>
  </layer>
  <layer id="5" name="Top" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztwQEBAAAAgiD/r25IQAEAAPBoDhAAAQ==
+   eJztzgENAAAIA6B3MLDVjeG+QQIS6LbzPQAAgE4Hf68Akw==
   </data>
  </layer>
  <layer id="6" name="Walkable" width="30" height="30" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYICAi2IMJAGQekowuWDUXvrYS67d1AADYSep9qLrozYgxp8DZS+twGC1l1ZuGSh7BysYKP+ONHsHCoyG8ygYBaNgFAxeAACLC3cd
+   eJzt0EEKACAIRNFO4b28/2XaSlCUjIzQPHAX/cxtDA+z44adeOcJq4vuZ7G62TYCo/naXc+j3ezJ6lbp2q16C6vbFWvf37os+mcRkb4mDl08wg==
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
