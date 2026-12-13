@@ -237,6 +237,13 @@
             "width": 640,
             "x": -2496,
             "y": 1856
+        },
+        {
+            "fileName": "created/maps/road_wild_cabin_east.tmx",
+            "height": 288,
+            "width": 896,
+            "x": 3808,
+            "y": 1664
         }
     ],
     "onlyShowAdjacentMaps": false,

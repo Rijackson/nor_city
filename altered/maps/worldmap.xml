@@ -547,7 +547,7 @@
     <map id="mountainlake35" x="752" y="106"/>
     <map id="mountainlake36" x="752" y="117"/>
     <map id="mountainlake37" x="743" y="117"/>
-   <map id="vilegard_gy_1" x="329" y="484"/>
+    <map id="vilegard_gy_1" x="329" y="484"/>
     <map id="vilegard_gy_north_1" x="335" y="471"/>
     <map id="vilegard_gy_north_2" x="335" y="464"/>
     <map id="sut_lk_ext_1" x="314" y="474"/>
@@ -596,6 +596,7 @@
     <map id="sullengard_ravine_4_4" x="586" y="524"/>
     <map id="sullengard_ravine_3_4" x="579" y="506"/>
     <map id="road_wild_cabin_n" x="608" y="513"/>
+    <map id="road_wild_cabin_east" x="637" y="519"/>
     <namedarea id="crossglen" name="Crossglen" type="settlement"/>
     <namedarea id="crossroads" name="Crossroads Guardhouse" type="other"/>
     <namedarea id="charwoodh" name="Charwood" type="settlement"/>
