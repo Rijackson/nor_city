@@ -204,12 +204,12 @@
  </layer>
  <layer id="3" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJytlr1OwzAQx63MMAASUgIpMHaDMVIrwbOwIhbWqk/QiYGJt2LqjARiYIEJaBGO4oPLcV9J85ei2L6Lf/eROg1B12VmODi06LHHDXnmitlDi20cbfcGd4zs2R7vw3FpbPjZCtluBX6lxPW+3+ZeZ3wMQwl4j+k+i6xpvObZX9+G4gML897SfZWHsM6bMfRtpnAhNqnGuI41a5K1eZSJx1QTxFigvnDCdeRy0zicwB9qMhe4NWsTjsbm9qK2IXme9QeD6a0FtWnzIXhdn/PUA+ZbRQjbRTdmFxvoq4x+ZTP28CSGt07Y73DE+9wdN1cf5irN1zGn77LtL+UHPItL46fCzFpWDzfl/XKj/SNyP0veTvPjuDR2zJbe0WW88tjDIvXxmewp8Z6IH8fU5i+kHlJ+nvpafLy2NLig6sTH8JzJtax8QVODy+2t1ftoV+aeRtZZ4uEzxMrRc17ROmOdR+ZF4h6M/p8hVi219SG+e15el29VF5bnm8f1ok/uVk+t9T7/N7xM6+yyYvTaPfFq+8JvTIr3dUeOw4rtB2//HHU=
+   eJytlr1OwzAQgK3MMABSpQRSytgNxkitBM/CilhYqz5BJwYm3qpTZiRQBxaYgBbhqLZ6ud6fQ06KYvvO991Patc5WW4zxcAgiw4+HtCeO8KHFNvY654V7hjosxPahuLi2ODeCugeGX4lxPU5aHPvMzqGviTyXsJ75llT/8yzXd/64kcW5H2E9zp3bpNvx7FvM4EbY+NqDOvYsCZZm4eZcIxlAhgL0BdKYB2p3CQOJdE+1mTOcBvWfzgSm/KFdX3yLOtLhWmtBdZJ8z54qfss9Yjzg8K5wyKNmaKL8lN6u3I7tvA4hrVO0O5suK9/GrWfVOY6zDc+p9+ybc/lh5kcF8ePBTIb0XqYkqskjf7Lc79LWk/lh3k4dsjmvtHaP7nvYRH6+Dba8STuK5Mr9C3NV6geHMfST40P1+rcxqsubAzLmdzISuFGmSpcyrdU7/NjnnvpWVeBB88QLUfLeVUDPeZee+ZN4J4O988QrZbSeh/3npWXclelsCx3HtWLLrlrPdXWu/zfsDK1s0uL0aq3xCv5jb8xLt73Iz4OLbY/PL4rYw==
   </data>
  </layer>
  <layer id="4" name="Walkable" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztlMsNwCAMQztF91+JjXpHcfyBtheQIrVA8oz5jPu6xokTP8bcvuQhDTt0sHoKP9FSrW3+rhhIa+JJ2lCthKdqSc8hq5WcLeZDynPymB9snsJ0xro5laYuF3ntaFL7Km6Vo+xh6rX6DnXjileKRnSvq9rIK8RR7pGiM/XY5axwK3bVr+Y7HMf7Hc15I1mN+btjrNwfd22sr9OoMDqu8t6snnPE6v7Znuy6L2+xk3PkhJPvMB/Ap8mN
+   eJztlEsOwCAIRD1F738lb9Q9AeajtRtNSJQW3ojKfMaY1679aHGc5FUaduhA+Ri+oyXbW5xnjEqrUxN3VLkcHqvFvYcol3O3UB1cnhKH6oH+Y5jKt+4ftI6xVa0VTawv42YxzBm6tWb7kKq5YzKaUC/quExfyvyMTrfGKmeFm7EzPxuvcJTa7xhKj0Q54rxjrLwfdW/I12lkGB2X6Ter97xidWt0Jrvey1ds5x4ppsQrzBfSl8e/
   </data>
  </layer>
  <objectgroup id="5" name="Mapevents">
@@ -308,7 +308,7 @@
   </object>
  </objectgroup>
  <objectgroup id="7" name="Keys">
-  <object id="15" name="block_PC_water" type="key" x="448" y="448" width="64" height="96">
+  <object id="15" name="block_PC_water" type="key" x="416" y="448" width="96" height="96">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
