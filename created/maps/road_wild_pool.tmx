@@ -194,17 +194,17 @@
  </tileset>
  <layer id="1" name="Base" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztzjERAAAIBKBf7Z/MRhZw9VwgAQkAl7q+BwAAuwFtgADb
+   eJxjYBgFo2AUjIJRQEtwkXOgXTAKhjugdxobqDQ9EPaOpPw7kvw6CkbBKEAAAN2NBR0=
   </data>
  </layer>
  <layer id="2" name="Ground" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzt06ERACAMQ9FaWID9R+oWjIFFcOXgmtREfP0uIt7MXCmlFKw+uN7cYnss92Si7cjMdm9WtvviZZhs78es2Ml22R9B/bPCjHy0p1R2CxeRCEk=
+   eJy7yMnAcHEUj+JRPIpHMc0wlzh97XuBhOltH73sxWYnre3GZye17SVkF7q9nBSmMVLsA+FfYvS17zJUnyQF/iTVTjimwK9k20lB2JJiL7o+esQrNfMJsfbSwk589tPavlE8iqmNAZ9rB6U=
   </data>
  </layer>
  <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztVl9PwkAMv4AugJCwmWwOI/oF9Bv45/s/8MIHEMLDtgAxwpvy4DW7Stdrj5nom02a7bauv/bXXm+zjjGzf/V0Iehf4y2t7gR9FWx/E29v9azr67t7zmP5CSeLjp8b4p1bXcfGk64SS5s4NCzEWzm8wl2HE2NGEz8GkLfYj0WLQ8IqWG7JpY9J7ysWG+VGiwOxOIaGU1qfd8nR5iDwT+1fiO2c8IEC/tD2EPt8VoL/kj2jPHUnRx/U1z5vxiXZUKyxjfve6gOJP8qM6We+ndYD0vNV3nzOa0zfAV7P6oXVKKmxud1zUnNMv6Oc7vNwj2p4H6kxV/b6aa9levTLv1sJNQPhnEYCT7COGF7ucizsepDJOXOphBjGiW93PfVzzLOmTcpyBt+Q9zaWewaFclOR2UDx5n0ZE6UguDxnqU+Hbn1j85pO63uphpRXLsh/7noMc4E5oO1FeEcxOV4Iq0fi43YSr7yOo0DPaII1Re5p7Ohfqy2uo0DPaLlC7xZpk9tQvtK6SNth0roP3DUktL5bYV9LvShhSn1dCf4kfqUz9BQuxcTa8xlKBX3v2Py5TXzcgeOQzpxT8yKUI/XP+xjfVXndm5AP4ofmBfWDPuYC31qMj/b7J5I7zgeuuTvn4KxHfrGueC4WyuzncWh9vmzxDwWyVuy+e1V4r9ViE4gZpGS5cixtJkr/GqE4Tgndn/xsb+ub8hyqFbcH2Qh7CnsP68///eD7L8kJINA=
+   eJztVl9PwkAMv4AugJCwmWweRvQL6Dfwz/d/4IUPIISHbQFihDflwWu2Sum1t5nom02a7bZef+2vXW+zjjGzf/V0Iehf4y2d7gR9FWx/E2/v9Kzr63v9nMfyE04WHT83xDt3uo6NJ10lljZxaFiIt6rx8vo6nBgzmvgxgLzFfixaHBJWznJLLn1Mel+y2Cg3WhyIxTE0nML5vEuONgeBf2r/QmznhA8U8Ie2h9jnsxT8F+wZ5ak7Ofqgvvb2NC7JhmKNXdz3Th9I/FFmTD/z7bQekJ6v7OlzXmP6DvB6Ti+cRkmFze2ek4pjuo9yurfhHtXwPlJjrtz1012L9OiX71sJNQPhnEYCT7COGJ6tc8zdepDJOXMphRjGiW93PfVztNmpTcpyBt+Q9zaWewaFclOS2UDx5n0ZEyUnuDxnqU+H9frG5TWdVvdSDSmvXJD/Qd1jmAvMAe1bhHeIKeGFsHrE3rLYJF55HUeBntEEawoCeyhf6F+rLa4pZhMe5gq9i9iR0I8aFl1DT7TBpHUYkHveTyi0vlvhu5Z6UcKkfY3zAvqE11TiVzpDm3ApJtYe/KRKH6DvHZs/t4mPi7zRmdM0L0I5Uv+8j/FdaSvOIB/ED80L6gd9zIX6aTE+uv1PJHecD1xtfc7BWY91wu8fz8Vcmf08Dq3Ply3+oUDWit13rwrvtVpsAjGDFCxXjqXNROlfIxRHk9Dvk5/tbX1TnkO14vYgG+G/C3sP68///WD/F8OOI9g=
   </data>
  </layer>
  <layer id="4" name="Above" width="30" height="30">
