@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="22">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="9" nextobjectid="22">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -192,27 +192,32 @@
  <tileset firstgid="8409" name="map_plant_3" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_plant_3.png" width="512" height="256"/>
  </tileset>
- <layer id="1" name="Ground" width="30" height="30">
+ <layer id="1" name="Base" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzt0rERACAIxVBa95+MLRzDCVDwPqdFitSviQ8zJyIiumwGvTA73Z2pdk+W2sx6KrPiYf7/T8VVmxm7y4zsbo9I3QIyeQhK
+   eJztzjERAAAIBKBf7Z/MRhZw9VwgAQkAl7q+BwAAuwFtgADb
   </data>
  </layer>
- <layer id="2" name="Objects" width="30" height="30">
+ <layer id="2" name="Ground" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztVl9PwkAMv4ASQEjYTDY3w/QL6Dfwz/d/4IUPIISHsQAxwpPIg1e5uq7Xjpnom00auF3XX/trr7dJy5jJv3o6E/Sv8eZWt4K+CLa/ibezetb29c0957H8hJNZy88N8c6trgLjSVuJpUkcGhbiLRxe7n4HqTHD1I8B5DXwY9HikLByllt46WPS/wWLjXKjxYFYHEPDWVqft2FpcxD4p/bPxHZK+EABf2h7CHw+C8H/kj2jPLXT0gf1tUuqcUk2FGtk476zem/1fWzMfizHBHZaD0jPF0n1Oa8x3UsyY9Ls+L8TynZP4ZFj+h7ldJfU9yjd68TGdBXtxVXe8b2FUDMQzmlH4AnWgHlhdR8ZcxWX+mHX057FjOr5RAy+Nwp9u+uszBExk7hqEzlsxAXfkPcmkHsGhXJTkNlA8SAfCfOLH2dD86U5S306cOuxzSvLSj9dgdM6TIwJewxygTmgnUXYo5gcT8LSMKVcqfA6DoWeqcOTMGns6F+rLa7r4m6Cyc+vlK+0zqNmmKf6mgut70Y413nk96KWI+/rQvAn8SvdoYDbd/PmFCbWns9QKuh7y+bPTejjgk+O3YRXLUfqn/cx7hVJOev6ZN5q84L6QR9TgW8txgf7/iPJnc5cqoBZuLse+cW64r2YK7Ofx6H1+bzBNxTISrH77lVhX6vFuiZmkCXLlWNpM1H61qiL45TQ88nv9qa+Kc91teL2IGvhTGHvYf35tx+8/wm3pCMO
+   eJzt06ERACAMQ9FaWID9R+oWjIFFcOXgmtREfP0uIt7MXCmlFKw+uN7cYnss92Si7cjMdm9WtvviZZhs78es2Ml22R9B/bPCjHy0p1R2CxeRCEk=
   </data>
  </layer>
- <layer id="3" name="Above" width="30" height="30">
+ <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJytlr1OwzAQgK3MMABSpQRSytgNxkitBM/CilhYqz5BJwYm3qpTZiRQBxaYgBbhqLZ6ud6fQ06KYvvO991Patc5WW4zxcAgiw4+HtCeO8KHFNvY654V7hjosxPahuLi2ODeCugeGX4lxPU5aHPvMzqGviTyXsJ75llT/8yzXd/64kcW5H2E9zp3bpNvx7FvM4EbY+NqDOvYsCZZm4eZcIxlAhgL0BdKYB2p3CQOJdE+1mTOcBvWfzgSm/KFdX3yLOtLhWmtBdZJ8z54qfss9Yjzg8K5wyKNmaKL8lN6u3I7tvA4hrVO0O5suK9/GrWfVOY6zDc+p9+ybc/lh5kcF8ePBTIb0XqYkqskjf7Lc79LWk/lh3k4dsjmvtHaP7nvYRH6+Dba8STuK5Mr9C3NV6geHMfST40P1+rcxqsubAzLmdzISuFGmSpcyrdU7/NjnnvpWVeBB88QLUfLeVUDPeZee+ZN4J4O988QrZbSeh/3npWXclelsCx3HtWLLrlrPdXWu/zfsDK1s0uL0aq3xCv5jb8xLt73Iz4OLbY/PL4rYw==
+   eJztVl9PwkAMv4AugJCwmWwOI/oF9Bv45/s/8MIHEMLDtgAxwpvy4DW7Stdrj5nom02a7bauv/bXXm+zjjGzf/V0Iehf4y2t7gR9FWx/E29v9azr67t7zmP5CSeLjp8b4p1bXcfGk64SS5s4NCzEWzm8wl2HE2NGEz8GkLfYj0WLQ8IqWG7JpY9J7ysWG+VGiwOxOIaGU1qfd8nR5iDwT+1fiO2c8IEC/tD2EPt8VoL/kj2jPHUnRx/U1z5vxiXZUKyxjfve6gOJP8qM6We+ndYD0vNV3nzOa0zfAV7P6oXVKKmxud1zUnNMv6Oc7vNwj2p4H6kxV/b6aa9levTLv1sJNQPhnEYCT7COGF7ucizsepDJOXOphBjGiW93PfVzzLOmTcpyBt+Q9zaWewaFclOR2UDx5n0ZE6UguDxnqU+Hbn1j85pO63uphpRXLsh/7noMc4E5oO1FeEcxOV4Iq0fi43YSr7yOo0DPaII1Re5p7Ohfqy2uo0DPaLlC7xZpk9tQvtK6SNth0roP3DUktL5bYV9LvShhSn1dCf4kfqUz9BQuxcTa8xlKBX3v2Py5TXzcgeOQzpxT8yKUI/XP+xjfVXndm5AP4ofmBfWDPuYC31qMj/b7J5I7zgeuuTvn4KxHfrGueC4WyuzncWh9vmzxDwWyVuy+e1V4r9ViE4gZpGS5cixtJkr/GqE4Tgndn/xsb+ub8hyqFbcH2Qh7CnsP68///eD7L8kJINA=
   </data>
  </layer>
- <layer id="4" name="Walkable" width="30" height="30">
+ <layer id="4" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztlEsOwCAIRD1F738lb9Q9AeajtRtNSJQW3ojKfMaY1679aHGc5FUaduhA+Ri+oyXbW5xnjEqrUxN3VLkcHqvFvYcol3O3UB1cnhKH6oH+Y5jKt+4ftI6xVa0VTawv42YxzBm6tWb7kKq5YzKaUC/quExfyvyMTrfGKmeFm7EzPxuvcJTa7xhKj0Q54rxjrLwfdW/I12lkGB2X6Ter97xidWt0Jrvey1ds5x4ppsQrzBfSl8e/
+   eJytlr1OwzAQgC3PMABSpQQS2rEbjJFaCZ6FFbGwVn2CTh2YeCumzEggBhaYgBRhC1u5HOe7S8hJUWzf5b77iZ0Yw8uVFQwUshng4xY9c0344GKbO929wJ0DvT2ibSgujg0+WwHdNsGvmLjeJ13ujaVjGEsi7zHcV461dNfatn0bix9ZkPcW7k1mzC77Hce+rRhujC1VY1hHz1rYLg8z4RjLAjA2oC+UwDpSuXEcSqJ9rMk6wfWs/3A4NuUL68bkadYfBCbUfRTGfBY6JjfX8uI4K43JS9pe619Tjzjfy43Zz3lenzxS8uVq2YR6angphvadgXYnRD3vpu01hNmE+c7l9F107VP5QSbHxfFjgUwvUg/75MqJ13P7AudH8XDskJ16R2u0L56nLY/jPhF87Jubv6B6UBxtPyU+XKvBOserZjqG5kz2EvOV8lsKXMo3V+/Tw3YdM88c6zzw4Bki5ag5r+pEf71cOOZl4B6Xf88QqZbc+hjfPS2vz7eqD0vzzaN6MSR3qafS+pD/DS1TOrukGLV6Tbyc37jHUvG+HqTjkGL7AYGrJLg=
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <layer id="5" name="Walkable" width="30" height="30" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJztlFEOgDAIQz2F97/SbuQ/oZSWqT9bQqJOeIXB1n1d69ixHy2uL3lIww4dLF6H72jJcovPGQNpdWriLhTL4XW1uH3IYjm9xerg8hQ/Vg/2X4ep7Lm8zBfVWuE5OaNZipxu7RWuoqnan54PmussPqoV4nTmqKNzcraT+VD7WsmX+SscpfY7lnJHshjxuWJM5kfNjX2rNHYYFbdz30z7HLGqd3Ymu+blLbbTR4op/grzAZLwxQo=
+  </data>
+ </layer>
+ <objectgroup id="6" name="Mapevents">
   <object id="1" name="south1" type="mapchange" x="256" y="928" width="32" height="32">
    <properties>
     <property name="map" value="nor_city_road9"/>
@@ -232,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="7" name="Spawn" visible="0">
   <object id="4" name="fire_ant_1" type="spawn" x="736" y="480" width="192" height="192">
    <properties>
     <property name="quantity" value="5"/>
@@ -265,41 +270,34 @@
     <property name="spawngroup" value="guynmart_fish2"/>
    </properties>
   </object>
-  <object id="9" name="fish_3" type="spawn" x="384" y="480" width="64" height="96">
-   <properties>
-    <property name="ignoreAreas" value="true"/>
-    <property name="quantity" value="2"/>
-    <property name="spawngroup" value="guynmart_fish2"/>
-   </properties>
-  </object>
-  <object id="10" name="salamander_1" type="spawn" x="224" y="704" width="96" height="128">
+  <object id="9" name="salamander_1" type="spawn" x="224" y="704" width="96" height="128">
    <properties>
     <property name="ignoreAreas" value="true"/>
     <property name="quantity" value="2"/>
     <property name="spawngroup" value="venomous_salamander"/>
    </properties>
   </object>
-  <object id="11" name="salamander_2" type="spawn" x="352" y="576" width="128" height="128">
+  <object id="10" name="salamander_2" type="spawn" x="352" y="576" width="128" height="128">
    <properties>
     <property name="ignoreAreas" value="true"/>
     <property name="spawngroup" value="venomous_salamander"/>
    </properties>
   </object>
-  <object id="12" name="salamander_3" type="spawn" x="352" y="384" width="224" height="160">
+  <object id="11" name="salamander_3" type="spawn" x="352" y="384" width="224" height="160">
    <properties>
     <property name="ignoreAreas" value="true"/>
     <property name="quantity" value="3"/>
     <property name="spawngroup" value="venomous_salamander"/>
    </properties>
   </object>
-  <object id="13" name="salamander_4" type="spawn" x="32" y="544" width="192" height="288">
+  <object id="12" name="salamander_4" type="spawn" x="32" y="544" width="192" height="288">
    <properties>
     <property name="ignoreAreas" value="true"/>
     <property name="quantity" value="4"/>
     <property name="spawngroup" value="venomous_salamander"/>
    </properties>
   </object>
-  <object id="14" name="salamander_5" type="spawn" x="192" y="448" width="160" height="96">
+  <object id="13" name="salamander_5" type="spawn" x="192" y="448" width="160" height="96">
    <properties>
     <property name="ignoreAreas" value="true"/>
     <property name="quantity" value="2"/>
@@ -307,8 +305,8 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Keys">
-  <object id="15" name="block_PC_water" type="key" x="416" y="448" width="96" height="96">
+ <objectgroup id="8" name="Keys" visible="0">
+  <object id="14" name="block_PC_water" type="key" x="384" y="448" width="128" height="96">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -317,7 +315,7 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="16" name="block_PC_water" type="key" x="352" y="576" width="64" height="64">
+  <object id="15" name="block_PC_water" type="key" x="352" y="576" width="96" height="64">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -326,7 +324,7 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="17" name="block_PC_water" type="key" x="64" y="640" width="64" height="96">
+  <object id="16" name="block_PC_water" type="key" x="64" y="640" width="64" height="96">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -335,7 +333,7 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="18" name="block_PC_water" type="key" x="96" y="736" width="128" height="32">
+  <object id="17" name="block_PC_water" type="key" x="96" y="736" width="128" height="32">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -344,7 +342,7 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="19" name="block_PC_water" type="key" x="160" y="576" width="64" height="32">
+  <object id="18" name="block_PC_water" type="key" x="160" y="576" width="64" height="32">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -353,7 +351,7 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="20" name="block_PC_water" type="key" x="416" y="576" width="32" height="32">
+  <object id="19" name="block_PC_water" type="key" x="512" y="448" width="32" height="96">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
@@ -362,7 +360,16 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
-  <object id="21" name="block_PC_water" type="key" x="256" y="704" width="32" height="32">
+  <object id="20" name="block_PC_water" type="key" x="256" y="704" width="32" height="32">
+   <properties>
+    <property name="phrase" value="dummy_key"/>
+    <property name="requireId" value="andor"/>
+    <property name="requireNegation" value="true"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="1"/>
+   </properties>
+  </object>
+  <object id="21" name="block_PC_water" type="key" x="448" y="416" width="96" height="32">
    <properties>
     <property name="phrase" value="dummy_key"/>
     <property name="requireId" value="andor"/>
