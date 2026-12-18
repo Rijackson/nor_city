@@ -204,7 +204,7 @@
    eJxjYBgFo2AUjALKAQAETAAB
   </data>
  </layer>
- <layer name="Walkable" width="11" height="25" visible="0">
+ <layer name="Walkable" width="11" height="25">
   <data encoding="base64" compression="zlib">
    eJylk8ENACAIA1nC/WdiI+PPkLSc0oQPAdsC5opIEQc0d4PkFZ8CrXM6XK/T0vmvHHRWqrbTV72QPvVO50eBzFLxOV7q5fUeJrul++70TO6d/jd38z8zc1pq7QY4y3hl
   </data>
@@ -241,7 +241,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="yellow_tooth_spawn1" type="spawn" x="64" y="32" width="128" height="128">
    <properties>
     <property name="quantity" value="2"/>
@@ -254,7 +254,7 @@
     <property name="spawngroup" value="duleian_hornet"/>
    </properties>
   </object>
-  <object name="duleian_hornet_spawn2" type="spawn" x="224" y="96" width="128" height="224">
+  <object name="duleian_hornet_spawn2" type="spawn" x="224" y="96" width="64" height="320">
    <properties>
     <property name="quantity" value="4"/>
     <property name="spawngroup" value="duleian_hornet"/>
