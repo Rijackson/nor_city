@@ -598,6 +598,8 @@
     <map id="road_wild_cabin_n" x="608" y="513"/>
     <map id="road_wild_cabin_east" x="637" y="519"/>
     <map id="nor_city_road_tower" x="794" y="552"/>
+    <map id="nor_city_road_mt1" x="825" y="552"/>
+    <map id="nor_city_road_mt2" x="846" y="552"/>
     <namedarea id="crossglen" name="Crossglen" type="settlement"/>
     <namedarea id="crossroads" name="Crossroads Guardhouse" type="other"/>
     <namedarea id="charwoodh" name="Charwood" type="settlement"/>

@@ -251,6 +251,20 @@
             "width": 960,
             "x": 8832,
             "y": 2720
+        },
+        {
+            "fileName": "created/maps/nor_city_road_mt1.tmx",
+            "height": 960,
+            "width": 640,
+            "x": 9824,
+            "y": 2720
+        },
+        {
+            "fileName": "created/maps/nor_city_road_mt2.tmx",
+            "height": 960,
+            "width": 672,
+            "x": 10496,
+            "y": 2720
         }
     ],
     "onlyShowAdjacentMaps": false,
