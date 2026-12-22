@@ -3466,7 +3466,7 @@
             "y":14272
         },
         {
-            "fileName":"../../ATSources/andors-trail/AndorsTrail/res/xml/waytobrightport6.tmx",
+            "fileName":"altered/maps/waytobrightport6.tmx",
             "height":224,
             "width":640,
             "x":15424,
@@ -4167,10 +4167,17 @@
         },
         {
             "fileName":"created/maps/road_wild_cabin_east.tmx",
-            "height":320,
+            "height":288,
             "width":896,
             "x":20384,
             "y":16608
+        },
+        {
+            "fileName":"created/maps/nor_city_road_tower.tmx",
+            "height":960,
+            "width":960,
+            "x":25408,
+            "y":17664
         }
     ],
     "onlyShowAdjacentMaps":false,

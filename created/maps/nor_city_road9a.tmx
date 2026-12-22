@@ -248,27 +248,27 @@
  </tileset>
  <layer id="1" name="Base" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztwQEBAAAAgiD/r25IQAEAAPBoDhAAAQ==
+   eJztzgENAAAIA6DP/tnMZAzdhAQkAAAAN3RtD34ZOR0A0Q==
   </data>
  </layer>
  <layer id="2" name="Ground" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzN1c0NwjAMBeCqcGH/dVghQRUDACMAC0CkRAqPpP4hdjlY6qHtp7za7nKYpmWlzrnW7qEqzt9FPfOr2zKt3fB+/2Uj957tKxTnea0ds5vqAWXlhnlbNzq72Ef73Wdx3yOxe7Mj6WepO9LkuoHwjkbnpVyrnHu7yTrrNC945l4GEre2ez6eeZRL2WUfW7hU7nXerX8C97+g+d71fsYdyd2TGjtUeeKOlOxJrTtijiRua5Y1+0pq4yyX65Oxi1mXvr45uHXWpa+fDi5mnfp45PeV9peHi3vTy23l7eWm+hf3BfdE9B0=
+   eJzN1ksOwiAQBmCCbryA9z8IVwDTeAD1CK1LN0oCyTgCw/CYuvjTLtp+YTpMu5yUWgq5hpSuoeK0UgaFuqfX9WYqM137ef5tJ3cN9h2l5v5W2wXXZ0OZ5Vq9r+uEXdxHx8N3ap/DsXN7h9PPXLfGHO1awjLgKOn62Anrzc2mHrfGXvXvmnM14LjQzvl4zdCF85LrUnacxykXzo8Wl6o7rDf+Jsx0YW+nZmSvW7Jh3+IZyZmTrW7vvOK6qb1sBro5G+/leH6Z7OJax75+CLiw1rGvnwIurrXv4xH/4639JeHiufk6y7ipeo96v5Tr8y/uG+Sq9Ow=
   </data>
  </layer>
  <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJyllr1OG0EUhYdFSEm6XSSTrdO4TJU2eYM8BDRukIVbghThdHYS5XVIHgEECGiRgoE0FFDgIorEXHlvfPb43tm1ONJof2Z2vrk/c2fHZQi7sYkeihBG8X4c210ewm0n/NefzrxPryp+/zuf9x1ks8YS5h7McwvfMDclXkuKqeO/Epu5K+s+d5LXuRY/tVZhf3K4olcbIbzcmN3vFP48bZmi/dJebydy/iZ8PSS+xEi/9/yrOotjzhNrFJvfZTZXdNAN4Wdsv7ppDmsSmdex3TixUV+f5ovcb3Hs93J+tbS62rwG5O4Wda4IY8xMtJt9bLF7FWeSL/aNi3mMp1U/2nxczprei5B51BBjFdo7gpzx9rHH3CTeI9mk69H94+2DVP04NsYPHD6LWexz4UrtsLgpDYCrNg/hndTKAeXz0PEz5tZzlapxO8Vi/RD2C+Bz/WjSFtjcVN+Una3X+Wg77pcflNefKdYj4zxrYqPa+H1q7FHk9apzl/UR/Cjs1xXfqp9t6pPqH7B0DamaLfJyTf4dlmHrNyKs2V+cnEGfT6l2qx3yPlWzrsi3TWeUSmyeGPVTxbmU0klet1dl1SX19Zus7mu2w5PadwFz63lxTuw+nAVN/wWoQ8N2yz65x/fKFPVhnFe7Obcuifs+5s2HKneKqib0YF6Oc5+elZsl/v1E90vE2vIDs9vWbrV/DfyA8cU4t8nrzjNqCNql1ysnr611LPN/7+2tHtmsz28L3+8WV2ORsrmAMwbnVr48q8+t/SXcU6N+bFd7QNnDFrnFtuEz91n2bpf1K+sJnDHxtA==
+   eJyVlr1OG0EUhSeLQAlUu5YMW0eKKFPRwhvwDPw0bpCFWwfJitPZEKXPkwCPkAgQ0EYKTqChgMIuokjMlffGZ4/vzG6ONNq/2f3m3LlzZ4e5c13fRM+ZcwN/PvTtMXXuvun+6aE5e6ZHFd//mc6enSbTxhLmEXznHt5hbkw8lhhT+x8Tm7mvGmHuKC1zLf7Y9+l5fofuK/tDgCtaXnXuzer0/DALe2BmTB9ze7xNz/kTiXWf+DJH+n4ovqpr3+cmMkbxvJHYXNHpunNnvp2vxzmskWf+8u13YG401lfpPPfE9/2cz46WFhaqx4DcblbminCOmYm+OcYWu1VwRun8s2E2m+NJ8Rw9X+TTpuciZH6vmGMV+h1AzoTWcYi5R7yx4Umk6ye0DmL148Lo3zH4OiaMB7M45sKV2mFxY+oASz33gSu1skP53A/EGXOrjmLrOFbjDrP5+iHs18Dn+sHa8d/chVqyH4k1S9lJo8xH77hevlBe98j3wNjPqtioOnGfBPJZea1i32VtQxyFvVbwrfoZq0/87C+wdAyxmi0K5Zr8O9SpjajnwhfW7E+BnMGYT6h2qw+5H6tZdxTbqj1KJZ5HRv1UcS7FdJmW/aqsuqSxfpuUY80+QlJ/t/Bt3S9uiN2GvaDqvwD1zfBu+ZNzvK9MURv6hWo359YP4EpcNn3ebBW5kzXKXkU8z226Vm4S+fcTPQF3uWK9W3Fgdt3arf4XIQ44vzjPdfK6+R81ZMn3XfHt67t5X3q8C+S1NY66//cyxl5i/we0yLNev8/Ccbe4OhfsWeusKIM9Br+tfLnWmFvrS7hXRv04KNaAsvs16gh7w2t+Zvk9yMtH1guyTvp5
   </data>
  </layer>
  <layer id="4" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzFlktOwzAQhkfpCSgSkm9QiSsAdwBWbFB4bCKxYxse3SLaA1TiBMAJKiQOUXIBCgcAiTUexaOMJjjJ2Gn5JStu4vjz7xlPClDqyoBau0OAvWHZz03YHKHvyfdj54lhS/1sAIwTgEvPevpYr+b9owjO4wjgybbnUfvYu6R+rwjwemPH3prq2qbZH1yUhiuZXXxzv7jHWeA+v5qyUV/qUNxDvzuOzT1q97mJiTrz3J9b9r19NgnkNjGlzpOKSax1nPW5yCn0S5774sv6IJmkVdY4Yu7beQ/E3OvY5xM7/yljIPM6Iq+0Sjar/tTxYuplrPJ/XMPCMYue2Rcuxyae/O5Tg4H9X2I527bljvfQwuV+u9YlrXg8fX1kpyZsDXSOXzxeMbZvpvTK40xMVKrk0neJ6tj3Vn3M0j77aMhnLRMlv0vvjMu/wdwzSuZ1CBtFecy55A+v5Pmzx1zCvKY8/hL7vGAc7p/7XUU9WTLPXPRbU0+6xiITcxOPx9p3vnw6NvpcIJ6MdWHqeedj8msXZYLHY50q8q5pT34BCk1+9A==
+   eJzFlt9NwzAQxq10gyIheYNKrADsADzxUkUqL5H6xmv484xoB0BiAsoEqBJDlCxAywCwAD7Fp5wudeKzXeWTIruO418+3+VcpWrdaSXW2Vip83HdL3XYGqHP8edj14lhS5XifSXPX0dw3iZKrcz1Pumf+5S1x6oArw9m7qNu2j697OGCJFzO9PFN/cIeF4H7/KnrC/tcV2wM/J5aNvUo3ecuJmjmGP8w7GdzbxHI7WJy3WQNE1lDfOvgFz2n4t96rnHoGndh1rzcs+5QNfU+Iq+kyo6a/tLyYuplrMoB32FjmVVi9tx+uwtHnU6p0cj8LzGcE3OVlvfaw6V+feuSVDSerj6wcx32Dlgf1w6vENsvXXulcUYmKBdy8VzCOvZ33J6zNfd2HfksZYL4ufRNuPQMpp5BPK9D2CDMY8pFf9Ci55+EuQR5jXn8y/Z5QzjUP/V7iHqyJZ6p8LeknvjGomBrI4/G2vV9uTTV8lxAHo91pdt552LS1kcF49FY54K869qTf2nuebI=
   </data>
  </layer>
  <layer id="5" name="Top" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztzgENAAAIA6DXsH8lAxnD6SABCQAA/NK1PYAbBv3RAO4=
+   eJztzgEJADAIADBrWMCWb/lAlhAE2RIsAgAAbvm5PZj1anvAVQ1+XQGR
   </data>
  </layer>
  <layer id="6" name="Walkable" width="30" height="30" visible="0">

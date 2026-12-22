@@ -116,14 +116,14 @@
             "fileName": "created/maps/nor_city_road10.tmx",
             "height": 960,
             "width": 960,
-            "x": 9248,
+            "x": 9216,
             "y": 3712
         },
         {
             "fileName": "created/maps/nor_city_road11.tmx",
             "height": 960,
             "width": 960,
-            "x": 10240,
+            "x": 10208,
             "y": 3712
         },
         {
@@ -244,6 +244,13 @@
             "width": 896,
             "x": 3808,
             "y": 1664
+        },
+        {
+            "fileName": "created/maps/nor_city_road_tower.tmx",
+            "height": 960,
+            "width": 960,
+            "x": 8832,
+            "y": 2720
         }
     ],
     "onlyShowAdjacentMaps": false,
