@@ -686,5 +686,12 @@
                 }
             ]
         }
+    },
+    {
+        "id":"senvareth",
+        "iconID":"items_newb:611",
+        "name":"Senvareth",
+        "displaytype":"quest",
+        "description":"A magnificent amethyst of extraordinary clarity, its deep violet surface catching the light in an almost unnatural manner. Despite its beauty, something about the stone feels strangely unsettling."
     }
 ]

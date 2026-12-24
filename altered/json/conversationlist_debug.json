@@ -20,6 +20,10 @@
                 "nextPhraseID":"dbg_prj_norcity_bad_foundations"
             },
             {
+                "text":"What Was Taken",
+                "nextPhraseID":"dbg_prj_norcity_wwt"
+            },
+            {
                 "text":"Back",
                 "nextPhraseID":"dbg"
             }

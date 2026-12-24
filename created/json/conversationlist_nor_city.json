@@ -9027,7 +9027,7 @@
             },
             {
                 "text":"Ravine hole",
-                "nextPhraseID":"dbg_teleport_prj_norcity_ravine_hole"
+                "nextPhraseID":"dbg_teleport_prj_norcity_sleepless_man"
             },
             {
                 "text":"Graball",
@@ -9242,6 +9242,100 @@
                 "rewardType":"mapchange",
                 "rewardID":"tavern",
                 "mapName":"nor_city_road9b"
+            }
+        ]
+    },
+    {
+        "id":"dbg_prj_norcity_wwt",
+        "message":"***  What was Taken  ***",
+        "replies":[
+            {
+                "text":"Mute Singer",
+                "nextPhraseID":"dbg_teleport_prj_norcity_tower"
+            },
+            {
+                "text":"Sleepless Man",
+                "nextPhraseID":"dbg_teleport_prj_norcity_sleepless_man"
+            },
+            {
+                "text":"Blind Man",
+                "nextPhraseID":"dbg_teleport_prj_norcity_blind_man"
+            },
+            {
+                "text":"Forgotten Man (Temp location)",
+                "nextPhraseID":"dbg_teleport_prj_norcity_forgotten_man"
+            },
+            {
+                "text":"Senvareth Shrine",
+                "nextPhraseID":"dbg_teleport_prj_norcity_senvareth_shrine"
+            },
+            {
+                "text":"Senvareth Cave",
+                "nextPhraseID":"dbg_teleport_prj_norcity_senvareth_cave"
+            },
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg_prj"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_tower",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"exit",
+                "mapName":"nor_city_road_tower_interior"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_sleepless_man",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"entrance",
+                "mapName":"aralon_house4"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_blind_man",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"entrance",
+                "mapName":"stoutford_farmhouse3"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_forgotten_man",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"east",
+                "mapName":"nor_city_road11"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_senvareth_shrine",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"cave",
+                "mapName":"senvareth_shrine"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_senvareth_cave",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"cave",
+                "mapName":"nor_city_road10"
             }
         ]
     }

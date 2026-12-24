@@ -436,5 +436,29 @@
         "iconID":"monsters_ld2:144",
         "moveCost":3,
         "monsterClass":"animal"
+    },
+    {
+        "id":"mute_singer",
+        "name":"Serevainne",
+        "iconID":"monsters_fatboy73:4",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"sleepless_man",
+        "name":"Rovethil",
+        "iconID":"monsters_tometik2:62",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"blind_man",
+        "name":"Othmaric",
+        "iconID":"monsters_ld1:123",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"forgotten_man",
+        "name":"Aldevran ",
+        "iconID":"monsters_ld1:101",
+        "monsterClass":"humanoid"
     }
 ]
