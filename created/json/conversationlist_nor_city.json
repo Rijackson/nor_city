@@ -9230,5 +9230,19 @@
                 "mapName":"ravine_underground_10"
             }
         ]
+    },
+    {
+        "id":"aralon_street_sign",
+        "message":"West: Aralon Village\nEast: Nor City"
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_aralon",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"tavern",
+                "mapName":"nor_city_road9b"
+            }
+        ]
     }
 ]

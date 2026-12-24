@@ -265,6 +265,27 @@
             "width": 672,
             "x": 10496,
             "y": 2720
+        },
+        {
+            "fileName": "created/maps/aralon_nw.tmx",
+            "height": 960,
+            "width": 736,
+            "x": 7456,
+            "y": 3712
+        },
+        {
+            "fileName": "created/maps/aralon_sw.tmx",
+            "height": 704,
+            "width": 768,
+            "x": 7456,
+            "y": 4704
+        },
+        {
+            "fileName": "created/maps/aralon_south.tmx",
+            "height": 704,
+            "width": 928,
+            "x": 8256,
+            "y": 4704
         }
     ],
     "onlyShowAdjacentMaps": false,

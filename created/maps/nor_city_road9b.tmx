@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="4">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="8">
  <properties>
   <property name="outdoors" value="1"/>
  </properties>
@@ -203,32 +203,32 @@
  </tileset>
  <layer id="1" name="Base" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJxjYKANOMeEykbm08IuZIxNjpYA3Q562IluFz3tHIlgIML3LFK8nqej3QNl732gXQ+g+OFoWh4Fo2AUjIJRMApGwSigCwAA7bYZeQ==
+   eJzt0lEKgCAMBmDpzfufqyI8QHWTghLWjyYMtz24HwaJ4rdVIchkmb7PdC1h0SrtSQYNDRMtTXPEWLzfmXzXVdG2cvfbOt46/V/2eDyDZ4tPpWhj9nDzfa19av6d7+Gil2K7z1bvWLUz6HFmLXl4J87HnZHTR6kXyWhaNdvC7O1ea4daUw==
   </data>
  </layer>
  <layer id="2" name="Ground" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztlW0KgkAQhpetP13AK9YZ6r/08X+pQ5VIB7COkF2gWZzBTWZtP8REFR5YGJlndnjRfCVEznBHuJrmKoW4tbBO6h5HOB+S77qt7y9vwbj22D8FTobXdD9kRaj3Je13VtB/Z3i3cD4DT6iViK1v7K4VujQXdL6B5aIixlvIem8ENwM521y+uy4bNHeQeTpd3bQ3gvKWYo6yAKeLl9sB5Zky3IdXQ5nSmd4Eek13E9v79CjMctde2wxm3kIy5TsPl7eunbEZmL2zd8juqXlNd98z+HzDx7b3qXr/4Xf9X4/1/kPgA1w+8M0=
+   eJztll8KgkAQh2ULoudA8LnD1RnsXSzfpQ5VIR3AOkFkF2iXdnCbdtx/Wj0kfGCszjc7/HCrplFUaThJdGuCPYuiQweLuK2x4ffr+HWdqmvy1hpXLutnnELxqu4ze+LrvTF6zyWvv1K8Kb/fci58rZFQdUNnXUqXYCedd8549CTEW7N2boCuB3B2uVxn3SDwDI6OTls3zA2AvGUyR0cPp41XNwPIM2T4E14BZEpkeunpVd0Y6nm4Spnlvr1UD2refDLl2o8ub307QzPw937BO7Pgh7yh7svMzBDeOjEzhPeatMwnr78B/A6cAeKy/Y6Gojp1Xld3Zji/xHqOnCl63se76Di/8B7Bic8dkzeP3ymQN0Nrqm9LnHUmL/znA1ay7oZwde1R57Wdd0n0oe6P2qPJ7dqHcJv259pDaM6GAvLbt/cBGdzXzA==
   </data>
  </layer>
  <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJzFlztOw0AQhs1aCAUCUhJhxWWE4AjchBOAFHo6KJEQmIKHECIcKx200NBBQ1pmWA+Mx/tS/PqkkR3vZv717O9x8jmOfvmA43Ckz6dJ9McxOz9I9fF7EFm5gRy3eZ4ezN9Ii+ML+O5jnnMbxhI2btI9gvHZJIqeJ8U890ofL5LimhRoHyqtvQ5xrspr3IXrewbdd8iRwfkVW8cL6L4KbdS8hjiFmLG5J6C1Nvz/zMdMYB3OLLUm4rg4/ynx5w0B73kxsOu6uIP7fBuXr6/G5WsmXULWehlCNBGq9U7uB1+tTTyooib3ugvb8+TiC7T64NGt1D6n7xjjuisjXetLEabaUw0w96Ynvw3pa0nmWUMV+LNM7Bt6QB3e49CzKQPrIPsleYD7zeRj3/6GrMfXX5oC92G+ZH+pqkuE6vYq1FnqYn8J1a2yv1IXqdvTLkLeXU1B94zv+hDdOurMdZEme5iE1xp7CfWzNvZ7asnf9H7zftq1z/B3Ulc9LGvJY1JX6lM0Afc3f1ergN9WdWhzn80d/23aWANFV/wAscJeOw==
+   eJytVs1OU0EUHm9pm4oSe0ubNk0XxKgPQMPSt+AJJMEQN8YdsCMxiMa/IAHXmvgiPkBhhWEHwZQUg0po4spzuHO4Z849c6dKv2Qyc+fnfGfO39yzprlEH/q4lowXG+YKj9l4vpX0F1XjxRuQ8dbKqcD+yZa7PoSzW1ZmHdYabF3jXYD1nRljPs64ct5HSf+84eoUAfejKOG+CW0tcs+hnHswf1/hPQIZGzB+wfTYh/3fBDdyvoS2DG2H7X0GXOU4/eZrGtAOKx5bIyogq1Bw9283wnI5+s3sXCdO7jys6rwhvIN7Hipyi4XsHEc5dn0sbf0/kJx431vg29si7sjWd208aHcuBPTfjFxOHuucU/L78glx7Mmln1EiZ6qVXevEKc+Pps7JeW/UEluvi6bZnmwg5XXj7F4JtP1FNRvXEhsBHUIcGmatfjyXCXNRdv84Yo+DclM2tIOslxgDJZHbMo7xPugD8gPKmGJ+l74eCo4txs95ebx9z6njiAdK7A3YmV7OefTDrqe+SF05yL9Ud2dZ3HE7chvwmMjLNR8qVs6ZJ7Z8wHpG+Ue8WF+QF3OU3iAfeP6G8HBanx93PR0V2tvVt/7R7l2yfjz5RxsjvhTdb7ozvvUhH3dtHmGMnFr9noCPDtrJuFY2ZqkO7xl8H7XTXoO0taxhPn9TvV4F3oGQ/Ru+z9tpj+hNGLM3oeuAOUD1bBR/f7W2m7M63LE91fNNWP9g97wCztceXglpd15LMGdDteUTcH4u5u/Z9tQwRCi3xgHyN9Yr5B0E7nRdlKzdtDgbZ14/revziwqH/G+4LvCO8t3gtYS/1VEtLK8zwn8J4Q/jRZ/2qu67vcLeLA1YQ3z/HwTtbUbkxav27/Ar9ssaFXR+0Ez5pR5y/i+u9p9N
   </data>
  </layer>
  <layer id="4" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJxjYGBguCnBQBCESELoLkXCatHBLyLMxwfSgHafBNp7CovduMRpDW4C7bxFhL3JYtSxj0cIu/hlLGFbLEY9e4kFMDuLqGRvDhNpdjYIU8feGqi92kj2/wGG8V+kcEb35x8K0zchALOb3nEKAyPF3h4m7PbSMn61gHbOgdpLrbwzVMFPGucjXIDW+XcUQMBoOI+CUTAKRsHgBQB9ph3i
+   eJxjYGBguCnBQBCESELoLkXCatHBLyzmk2JOGtDuk0D1p7DowSVOa3ATaOctIuxNFoOqJyKM8QEeIezil7GYWyyGsJdeAGZnEZJ//wDxXzL9ncNEmp0NwhAxZDvJsb8Gaq82kv3o5iD7EyZ/jwI7CQGYecTGKaVpDR1gs5fadhBrLy1BDxN2e//gSMvUiGstoJ1zoPYW4fAvPcIal52EylfkMKDUnT8p0H8Pj16QudjqIBiA5d+XAxDOMMDIQZw6JiLVgQA+f9+CigsSaZ4QCfbiAqBwhqURRSLNUyLDXkLxTQygd9kDA7jKAHqAq/yk66FGWI+CUUAKuClBuK7BVTeTk14predh+u9IIOxHdwcucWS7iXUDrjo5X56BoUAewl4JpFfJY9oPAEzHZhE=
   </data>
  </layer>
  <layer id="5" name="Top" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJztzgENAAAIA6B3MLDVjeG+QQIS6LbzPQAAgE4Hf68Akw==
+   eJxjYBgFo2Bog3rhgXbBKBgFo4Ba4KbEQLtgFIyCUTAKRsEoGBzgD53qRAD7xAKY
   </data>
  </layer>
  <layer id="6" name="Walkable" width="30" height="30" visible="0">
   <data encoding="base64" compression="zlib">
-   eJzt0EEKACAIRNFO4b28/2XaSlCUjIzQPHAX/cxtDA+z44adeOcJq4vuZ7G62TYCo/naXc+j3ezJ6lbp2q16C6vbFWvf37os+mcRkb4mDl08wg==
+   eJztltENwCAIRJ3Cvdx/mX41MQbwgEP70UtI2oo8bPTi6K2NKTSNXheWbnEr+BHd4kbZ87xTXG1eJVfLZ6zfqi3lsJgR7vqdyUa5WX2du45V9bPjvmPV3PUZyWVwo56xq4uOV3r5SS56jjw+mxHi24z/LK3P24dUJ9KH1oPVM5OL5GZZrP3hYVrvp8Q4D7/8QvYs6w6R8SXE37R4ABWWdks=
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
@@ -249,8 +249,36 @@
     <property name="when" value="enter"/>
    </properties>
   </object>
+  <object id="4" name="west" type="mapchange" x="0" y="640" width="32" height="288">
+   <properties>
+    <property name="map" value="aralon_nw"/>
+    <property name="place" value="east"/>
+   </properties>
+  </object>
+  <object id="5" name="south" type="mapchange" x="192" y="928" width="288" height="32">
+   <properties>
+    <property name="map" value="aralon_south"/>
+    <property name="place" value="north"/>
+   </properties>
+  </object>
+  <object id="6" name="tavern" type="mapchange" x="192" y="640" width="32" height="32">
+   <properties>
+    <property name="map" value="aralon_tavern"/>
+    <property name="place" value="entrance"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup id="8" name="Replace"/>
  <objectgroup id="9" name="Spawn"/>
- <objectgroup id="10" name="Keys"/>
+ <objectgroup id="10" name="Keys">
+  <object id="7" name="aralon_street_sign" type="key" x="480" y="800" width="32" height="32">
+   <properties>
+    <property name="phrase" value="aralon_street_sign"/>
+    <property name="requireId" value="andor"/>
+    <property name="requireNegation" value="true"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
 </map>

@@ -4189,9 +4189,30 @@
         {
             "fileName":"created/maps/nor_city_road_mt2.tmx",
             "height":960,
-            "width":640,
+            "width":672,
             "x":27072,
             "y":17664
+        },
+        {
+            "fileName":"created/maps/aralon_nw.tmx",
+            "height":960,
+            "width":736,
+            "x":24032,
+            "y":18656
+        },
+        {
+            "fileName":"created/maps/aralon_sw.tmx",
+            "height":704,
+            "width":768,
+            "x":24032,
+            "y":19648
+        },
+        {
+            "fileName":"created/maps/aralon_south.tmx",
+            "height":704,
+            "width":928,
+            "x":24832,
+            "y":19648
         }
     ],
     "onlyShowAdjacentMaps":false,
