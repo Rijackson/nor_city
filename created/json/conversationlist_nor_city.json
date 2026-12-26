@@ -9324,7 +9324,7 @@
         "rewards":[
             {
                 "rewardType":"mapchange",
-                "rewardID":"cave",
+                "rewardID":"exit",
                 "mapName":"senvareth_shrine"
             }
         ]
@@ -9338,5 +9338,715 @@
                 "mapName":"nor_city_road10"
             }
         ]
+    },
+    {
+        "id":"serevainne_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_packing",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_cured_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_ask",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":400
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_back_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_10"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_10",
+        "message":"A woman looks up from her table. She raises a hand before you can speak, and slides a worn piece of parchment toward you.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_20",
+        "message":"I am sorry, but I cannot speak to you. My voice has been taken from me.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"Taken? What do you mean?",
+                "nextPhraseID":"serevainne_30"
+            },
+            {
+                "text":"Can you write to me instead?",
+                "nextPhraseID":"serevainne_30"
+            },
+            {
+                "text":"I'm sorry I disturbed you.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_30",
+        "message":"She looks through the papers on her table. Every sheet is full, on both sides. At last she finds one corner that is still blank.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_35"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_35",
+        "message":"The pen moves slowly, in small and careful letters.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_40"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_40",
+        "message":"My name is Serevainne. This is the last of my paper. If you wish to talk with me, you must bring me more. I buy it from a merchant named Alain, in a town well to the north-west of here.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"I have some paper with me. Here, take it.",
+                "nextPhraseID":"serevainne_paper",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"brightport_paper",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I'll see what I can find.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"serevainne_where",
+        "message":"I buy it from a merchant named Alain, in a town well to the north-west of here.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"I'll see what I can find.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_back_10",
+        "message":"Serevainne smiles when she sees you. She glances at your hands, then at the empty space on her table where the paper used to be.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"I brought you some paper.",
+                "nextPhraseID":"serevainne_paper",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"brightport_paper",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Where did you say I could find paper?",
+                "nextPhraseID":"serevainne_where"
+            },
+            {
+                "text":"I don't have any yet.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_paper",
+        "message":"Serevainne takes the paper in both hands. She holds it for a moment before she sits down.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_10"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":400
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_10",
+        "message":"The pen moves quickly now, as if it has been waiting.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_20",
+        "message":"Thank you. It is hard to have so much to say and nothing to put it on. Ask me what you like.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"Who are you?",
+                "nextPhraseID":"serevainne_story_30"
+            },
+            {
+                "text":"What happened to your voice?",
+                "nextPhraseID":"serevainne_story_30"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_30",
+        "message":"The answer comes without a pause.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_40"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_40",
+        "message":"I was a singer in Nor City. People crossed the whole city to hear me, and I was foolish enough to think that they always would.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"What changed?",
+                "nextPhraseID":"serevainne_story_50"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_50",
+        "message":"The pen stops twice before the page is finished.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_60"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_60",
+        "message":"A purple stone came into my hands, the most beautiful I had ever seen. I kept it beside my bed. For weeks, nothing happened. Then one morning I opened my mouth to sing, and there was nothing there.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"Were you ill?",
+                "nextPhraseID":"serevainne_story_70"
+            },
+            {
+                "text":"You think the stone did it?",
+                "nextPhraseID":"serevainne_story_70"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_70",
+        "message":"The pen presses so hard that it almost tears the paper.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_story_80"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_story_80",
+        "message":"Every healer in the city told me that I was not ill. So I gave the stone away, and waited for my voice to come back. It never did.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"I'm sorry.",
+                "nextPhraseID":"serevainne_ask"
+            },
+            {
+                "text":"I have more questions.",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"serevainne_ask",
+        "message":"Serevainne waits with her pen over a fresh sheet of paper.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"serevainne_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil, the sleepless man in Aralon, hears a woman singing inside the stone.",
+                "nextPhraseID":"serevainne_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Who did you give the stone to?",
+                "nextPhraseID":"serevainne_who_10"
+            },
+            {
+                "text":"Why do you live out here?",
+                "nextPhraseID":"serevainne_here_10"
+            },
+            {
+                "text":"Has this happened to anyone else?",
+                "nextPhraseID":"serevainne_others_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Osmerwen told me about Rovethil, the man in Aralon who never sleeps.",
+                "nextPhraseID":"serevainne_aralon_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil says there's a man in Nor City who has lost his memories.",
+                "nextPhraseID":"serevainne_others_30",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_who_10",
+        "message":"A few words, quickly written.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_who_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_who_20",
+        "message":"To the first person who would take it. I was so glad to be rid of it that I never thought about what it might do to them. I have been ashamed of that ever since.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_here_10",
+        "message":"The pen moves steadily down the page.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_here_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_here_20",
+        "message":"When I could no longer sing, I could no longer pay for my rooms. People who had known me for years began to cross the street. They thought it might be catching. It is quiet here. I have grown used to it.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_others_10",
+        "message":"The pen hovers, then begins to write.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_others_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_others_20",
+        "message":"I think so. A while ago, people came past my door with everything they owned, on their way to Nor City. They had left Aralon, the village south-west of here, because of a man who never sleeps. They said that he talks to a purple stone.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"Is he the only one?",
+                "nextPhraseID":"serevainne_others_30"
+            },
+            {
+                "text":"I'll remember that.",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_aralon_10",
+        "message":"The pen hovers, then begins to write.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_aralon_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_aralon_20",
+        "message":"His neighbors came past my door on their way to Nor City, with everything they owned. They said that he talks to a purple stone. If it is the same stone, I am sorry for him.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"Do you know of anyone else?",
+                "nextPhraseID":"serevainne_others_30"
+            },
+            {
+                "text":"I'll go and see him.",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_others_30",
+        "message":"The next page takes longer.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_others_40"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_others_40",
+        "message":"There was a chronicler in Nor City named Aldevran. Nobody knew the city's history better. Then, one by one, he stopped recognizing his friends. I thought it was only his age. Now I am not so sure.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_heard_10",
+        "message":"Serevainne sits very still. Then she reaches for the pen.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_heard_15"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_heard_15",
+        "message":"The letters are not as neat as before.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_heard_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_heard_20",
+        "message":"Then it is not gone. It is only somewhere that I cannot reach. If you see him again, please tell him that I am real.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_ask"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_stone_10",
+        "message":"Serevainne pushes her chair back from the table, and her hand goes to her throat. Faintly, from inside your bag, a woman is singing.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_stone_15"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_stone_15",
+        "message":"The pen shakes.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_stone_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_stone_20",
+        "message":"That is my voice. Please, go.",
+        "switchToNPC":"written_word",
+        "replies":[
+            {
+                "text":"I will.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_10",
+        "message":"Someone is humming. Serevainne stands at her table with a hand on her throat, as if she is afraid it will stop.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_cured_20"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_20",
+        "message":"It came back all at once. I was reaching for my pen to write myself a note, and I said it out loud instead.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"The stone is back where it belongs.",
+                "nextPhraseID":"serevainne_cured_30"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_30",
+        "message":"Then I owe you more than I can ever repay. I am going home to Nor City. I have been quiet for long enough.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"Could you do something for me there? Rovethil's neighbors left Aralon because they were afraid of him. He's well again, and he wants them to come home.",
+                "nextPhraseID":"serevainne_cured_40"
+            },
+            {
+                "text":"Will you sing again?",
+                "nextPhraseID":"serevainne_cured_35"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_35",
+        "message":"Badly at first, I should think. But yes. Every night, if they will have me.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"Could you do something for me there? Rovethil's neighbors left Aralon because they were afraid of him. He's well again, and he wants them to come home.",
+                "nextPhraseID":"serevainne_cured_40"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_40",
+        "message":"The man who heard me when nobody else could. I know how it feels when people cross the street to avoid you. I will find his neighbors, and I will tell them that they have nothing to fear.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"Thank you, Serevainne.",
+                "nextPhraseID":"serevainne_cured_50"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":80
+            },
+            {
+                "rewardType":"deactivateSpawnArea",
+                "rewardID":"mute_singer_spawn",
+                "mapName":"nor_city_road_tower_interior"
+            },
+            {
+                "rewardType":"deactivateSpawnArea",
+                "rewardID":"written_word_spawn",
+                "mapName":"nor_city_road_tower_interior"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_50",
+        "message":"Go and tell him. He has waited long enough.",
+        "switchToNPC":"mute_singer"
+    },
+    {
+        "id":"serevainne_packing",
+        "message":"I am only packing my pens. I don't think I will need so many of them now.",
+        "switchToNPC":"mute_singer"
+    },
+    {
+        "id":"written_word_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"written_word_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"written_word_10"
+            }
+        ]
+    },
+    {
+        "id":"written_word_10",
+        "message":"I am sorry, but I cannot speak to you. My voice has been taken from me."
+    },
+    {
+        "id":"written_word_20",
+        "message":"The parchment is still here, but the words have been crossed out.",
+        "switchToNPC":"none"
     }
 ]

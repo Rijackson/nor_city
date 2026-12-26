@@ -119,6 +119,10 @@
             {
                 "progress":390,
                 "logText":"390 = Bad Foundations: Alduan heard his clock ticking in the player's pack"
+            },
+            {
+                "progress":400,
+                "logText":"400 = What Was Taken: PC gave Serevainne the paper"
             }
         ]
     },
@@ -344,6 +348,75 @@
             {
                 "progress":194,
                 "logText":"Graball paid me, then told me never to set foot in his establishment again."
+            }
+        ]
+    },
+    {
+        "id":"what_was_taken",
+        "name":"What Was Taken",
+        "showInLog":1,
+        "stages":[
+            {
+                "progress":5,
+                "logText":"The village of Aralon is almost empty. Osmerwen, the Shadow priest there, says that the villagers fled from a man named Rovethil, who never sleeps."
+            },
+            {
+                "progress":10,
+                "logText":"I met a woman named Serevainne who cannot speak. She can only write, and she has run out of paper. She buys it from a merchant named Alain, in a town well to the north-west."
+            },
+            {
+                "progress":20,
+                "logText":"Serevainne was once a singer in Nor City. She lost her voice after a purple stone came into her possession, and giving the stone away did not bring it back.",
+                "rewardExperience":1500
+            },
+            {
+                "progress":30,
+                "logText":"I met Othmaric, a blind man in Stoutford. A purple stone took his sight. He says that it always seemed to pull toward the east.",
+                "rewardExperience":1500
+            },
+            {
+                "progress":40,
+                "logText":"Rovethil, the sleepless man of Aralon, hears people inside a purple stone: a woman singing in a tower to the north-east, and a man in the dark beside a wheat field, far to the west. He wants to know whether they are real.",
+                "rewardExperience":1500
+            },
+            {
+                "progress":45,
+                "logText":"Rovethil hears one more person inside the stone: a man in Nor City who has lost his memories."
+            },
+            {
+                "progress":50,
+                "logText":"I met Aldevran in Nor City. He doesn't know who he is. He keeps drawing a cave, but can't say where it is or why he draws it.",
+                "rewardExperience":1000
+            },
+            {
+                "progress":60,
+                "logText":"Rovethil gave me Senvareth. In return, I promised to bring his neighbors home. The stone belongs in a shrine at the end of a cave, in the mountain north-east of Aralon.",
+                "rewardExperience":2000
+            },
+            {
+                "progress":70,
+                "logText":"I returned Senvareth to its resting place, and the voices left it. I should go back to Rovethil.",
+                "rewardExperience":5000
+            },
+            {
+                "progress":75,
+                "logText":"Rovethil can sleep again, but his neighbors are still gone, and I don't know how to bring them back. He thinks that the singer in the tower may be able to help."
+            },
+            {
+                "progress":80,
+                "logText":"Serevainne has her voice back. She is returning to Nor City, and will tell the villagers that Rovethil is well. I should let him know.",
+                "rewardExperience":1500
+            },
+            {
+                "progress":90,
+                "logText":"I told Rovethil that his neighbors are coming home. I kept my promise.",
+                "rewardExperience":6000,
+                "finishesQuest":1
+            },
+            {
+                "progress":95,
+                "logText":"Aldevran, a man in Nor City, suddenly has all of his memories back, and has no idea why. I think I know. It happened when I returned Senvareth.",
+                "rewardExperience":2500
             }
         ]
     }
