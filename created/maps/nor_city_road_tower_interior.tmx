@@ -180,12 +180,12 @@
  </tileset>
  <layer name="Ground" width="16" height="8">
   <data encoding="base64" compression="zlib">
-   eJzbzsXAsIMA3gnEdzmx46VAuWgpwhikNkgKFYPEtgL1Z0sRxiC1SVKoGKbfB4ilkDCIb4NGg9RKcqFikNhRLGqx0SD3wvRpIukH+Y2QXhCdJIVpfxDUb8TYj2wvDIPMZOXCxD5YxHBhAF8jM58=
+   eJzbzsXAsIMA3gnEdzmx46VAuWgpVAwC6GIgtUFSqBgkthWoP1uKMAapTZJCxTD9PkAshYRBfBs0GqRWkgsVg8SOYlGLjQa5F6ZPE0k/yG+E9ILoJClM+4OgfiPGfmR7YRhkJisXJvbBIoYLAwCbkjMq
   </data>
  </layer>
  <layer name="Objects" width="16" height="8">
   <data encoding="base64" compression="zlib">
-   eJxjYEAASyYGogA2dQtkGBi2skFoEDAVYGCwAGJrILYSgIgpijEwuAHlA/khNDLYAOQfZYPQqqwMDGpALAPUpwjEjFD9hmIQOhGkXxhVv5g4A4MEEEsCsSlQrxkQ6wD1CQGxIFS/oxhx/iMEdNH8H4RD3RIWCP2BFb95SUB8mAVTnAmmj40Ex5EIAIv8Dog=
+   eJxjYEAASyYGogA2dQtkGBi2skHoaCkGBlMBBgYLILYGYisBiBpFMQYGN6B8ID+ERgYbgPyjbBBalZWBQQ2IZYD6FIGYEarfUAxCJ4L0C6PqFxNnYJAAYkkgNgXqNQNiHaA+ISAWhOp3FCPOf4SALpr/g3CoW8ICoT+w4jcvCYgPs2CKM8H0sZHgOBIBAE+NDv0=
   </data>
  </layer>
  <layer name="Above" width="16" height="8">
@@ -195,7 +195,7 @@
  </layer>
  <layer name="Walkable" width="16" height="8">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcJFOGARooR8mDgO41KIDXOLYAD79uMxAdwc+/bjkcdmNTT854QwAJRpLzQ==
+   eJy7KMbAcJHKGARIEaeWuTCASy06wCWODeDTj8sMdHfg049LHpfd2PSTE84Aot5K5g==
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -216,6 +216,11 @@
   <object name="mute_singer_spawn" type="spawn" x="192" y="96" width="32" height="32">
    <properties>
     <property name="spawngroup" value="mute_singer"/>
+   </properties>
+  </object>
+  <object name="written_word_spawn" type="spawn" x="160" y="32" width="32" height="32">
+   <properties>
+    <property name="spawngroup" value="written_word"/>
    </properties>
   </object>
  </objectgroup>

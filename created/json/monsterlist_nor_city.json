@@ -460,5 +460,11 @@
         "name":"Aldevran ",
         "iconID":"monsters_ld1:101",
         "monsterClass":"humanoid"
+    },
+    {
+        "id":"written_word",
+        "name":"Written words",
+        "iconID":"monsters_antison:22",
+        "monsterClass":"construct"
     }
 ]
