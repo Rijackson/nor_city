@@ -9334,8 +9334,8 @@
         "rewards":[
             {
                 "rewardType":"mapchange",
-                "rewardID":"exit",
-                "mapName":"senvareth_shrine"
+                "rewardID":"cave",
+                "mapName":"nor_city_road10"
             }
         ]
     }
