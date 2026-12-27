@@ -135,6 +135,22 @@
             {
                 "progress":420,
                 "logText":"420 = What Was Taken: Rovethil asked PC to bring his neighbors home in return for taking the stone"
+            },
+            {
+                "progress":430,
+                "logText":"430 = What Was Taken: the villagers have returned to Aralon"
+            },
+            {
+                "progress":440,
+                "logText":"440 = What Was Taken: Othmaric has met PC"
+            },
+            {
+                "progress":450,
+                "logText":"450 = What Was Taken: PC told Othmaric how his sight came back"
+            },
+            {
+                "progress":460,
+                "logText":"460 = What Was Taken: Osmerwen has met PC"
             }
         ]
     },
@@ -388,7 +404,7 @@
             },
             {
                 "progress":40,
-                "logText":"Rovethil, the sleepless man of Aralon, hears people inside a purple stone: a woman singing in a tower to the north-east, and a man in the dark beside a wheat field, far to the west. He wants to know whether they are real.",
+                "logText":"Rovethil, the sleepless man of Aralon, hears people inside a purple stone: a woman singing in a tower to the north-east, and a man in the dark beside a vegetable garden, far to the west. He wants to know whether they are real.",
                 "rewardExperience":1500
             },
             {

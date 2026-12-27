@@ -10054,6 +10054,66 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"rovethil_home",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_waiting_home",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":90
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_news_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":75
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_waiting_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":75
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_cured_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"rovethil_after",
                 "requires":[
                     {
@@ -10309,7 +10369,7 @@
     },
     {
         "id":"rovethil_100",
-        "message":"No. There is a man who sits in the dark and never lights a lamp. When the wind blows, I hear wheat. His field is far to the west.",
+        "message":"No. There is a man who sits in the dark and never lights a lamp. Outside his window, somebody is hoeing a vegetable garden. It is far to the west.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -10713,7 +10773,7 @@
     },
     {
         "id":"rovethil_blind_where",
-        "message":"Far to the west, beside a field of wheat. He is indoors, and I don't think he goes out much.",
+        "message":"Far to the west, beside a vegetable garden. He is indoors, and I don't think he goes out much.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -11011,6 +11071,242 @@
         ]
     },
     {
+        "id":"rovethil_cured_10",
+        "message":"Rovethil blinks at you. His hair is flat on one side, and there is a crease across his cheek.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_cured_20"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_cured_20",
+        "message":"Is it morning? I only meant to close my eyes for a moment. Forgive me. I don't usually sleep when I have visitors.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"You slept!",
+                "nextPhraseID":"rovethil_cured_30"
+            },
+            {
+                "text":"The stone is back where it belongs.",
+                "nextPhraseID":"rovethil_cured_30"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_cured_30",
+        "message":"I slept. I lay down, and it was dark, and then it was light. I had forgotten that it could be so simple. Thank you.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Do you still hear the voices?",
+                "nextPhraseID":"rovethil_cured_35"
+            },
+            {
+                "text":"I have more good news. Serevainne has her voice back, and she's going to Nor City to tell your neighbors that you're well.",
+                "nextPhraseID":"rovethil_news_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80
+                    }
+                ]
+            },
+            {
+                "text":"I promised to bring your neighbors home, but I don't know how.",
+                "nextPhraseID":"rovethil_cured_40",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"rovethil_cured_35",
+        "message":"No. They're gone, all of them. I will miss the singing, but it was never mine to keep.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I have more good news. Serevainne has her voice back, and she's going to Nor City to tell your neighbors that you're well.",
+                "nextPhraseID":"rovethil_news_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80
+                    }
+                ]
+            },
+            {
+                "text":"I promised to bring your neighbors home, but I don't know how.",
+                "nextPhraseID":"rovethil_cured_40",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":80,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"rovethil_cured_40",
+        "message":"I can't go to them myself. I'm the man they ran from. But Serevainne lost something to the stone, too. If her voice has come back, perhaps she can help. Would you ask her?",
+        "switchToNPC":"sleepless_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":75
+            }
+        ],
+        "replies":[
+            {
+                "text":"I'll go and see her.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_waiting_singer",
+        "message":"I slept again last night. I could get used to this. Have you spoken to Serevainne?",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Where can I find her?",
+                "nextPhraseID":"rovethil_waiting_where"
+            },
+            {
+                "text":"I've met Aldevran. He has all of his memories back.",
+                "nextPhraseID":"rovethil_aldevran_well",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"Not yet.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_waiting_where",
+        "message":"In her tower, to the north-east of here.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I'll go and see her.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_news_10",
+        "message":"You look like someone with something to tell me.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Serevainne has her voice back. She's going to Nor City to tell your neighbors that you're well.",
+                "nextPhraseID":"rovethil_news_20"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_news_20",
+        "message":"She would do that for me? We have never even met.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"She knows how it feels when people cross the street to avoid you.",
+                "nextPhraseID":"rovethil_news_30"
+            },
+            {
+                "text":"She was glad to help.",
+                "nextPhraseID":"rovethil_news_30"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_news_30",
+        "message":"Then they're coming home. You kept your promise, and I will never forget it. Now I had better sweep the floor. They will be at my door with their arguments before they have even unpacked.",
+        "switchToNPC":"sleepless_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":90
+            },
+            {
+                "rewardType":"createTimer",
+                "rewardID":"aralon_villagers_return"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_waiting_home",
+        "message":"They aren't here yet. Nor City isn't that far away, but it's a dangerous road. I have swept the floor twice.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I've met Aldevran. He has all of his memories back.",
+                "nextPhraseID":"rovethil_aldevran_well",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"They'll be here soon.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_home",
+        "message":"They're home. I have settled two arguments already, both of them about the children. I have never been so happy to be woken up.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I've met Aldevran. He has all of his memories back.",
+                "nextPhraseID":"rovethil_aldevran_well",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"I'm glad to hear it.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_aldevran_well",
+        "message":"Then he knows his own name again. Good. I listened to him search for it for so long.",
+        "switchToNPC":"sleepless_man"
+    },
+    {
         "id":"senvareth_shrine_selector",
         "replies":[
             {
@@ -11101,7 +11397,7 @@
     },
     {
         "id":"senvareth_shrine_40",
-        "message":"Then comes the sound of wind in a field of wheat. For a moment you see it too, golden and bright in the sun. Then it fades.",
+        "message":"Then comes the scrape of a hoe in soft earth. For a moment you see the garden too, its rows of leaves bright green in the sun. Then it fades.",
         "replies":[
             {
                 "text":"N",
@@ -11150,5 +11446,843 @@
     {
         "id":"senvareth_shrine_done",
         "message":"Senvareth lies in its hollow. You listen for a while, but the stone is silent."
+    },
+    {
+        "id":"aralon_villagers_return",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aralon_villagers_return_10",
+                "requires":[
+                    {
+                        "requireType":"timerElapsed",
+                        "requireID":"aralon_villagers_return",
+                        "value":80
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"aralon_villagers_return_10",
+        "rewards":[
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_farmer_wife_spawn",
+                "mapName":"aralon_barn"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_parent3_spawn",
+                "mapName":"aralon_house1"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_parent1_spawn",
+                "mapName":"aralon_house2"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_parent2_spawn",
+                "mapName":"aralon_nw"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"pig_spawn",
+                "mapName":"aralon_south"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_farmer_spawn",
+                "mapName":"aralon_south"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_kid1_spawn",
+                "mapName":"aralon_sw"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_kid2_spawn",
+                "mapName":"aralon_sw"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_kid3_spawn",
+                "mapName":"aralon_sw"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_outdoorsman_spawn",
+                "mapName":"aralon_sw"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_tavernkeeper_spawn",
+                "mapName":"aralon_tavern"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_tavern_patron_spawn",
+                "mapName":"aralon_tavern"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":430
+            }
+        ]
+    },
+    {
+        "id":"othmaric_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_cured_done",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":450
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_cured_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_back",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":440
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_10"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_10",
+        "message":"Wendric? You're early. How are the vegetables looking today?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Who is Wendric?",
+                "nextPhraseID":"othmaric_15"
+            },
+            {
+                "text":"I'm not Wendric.",
+                "nextPhraseID":"othmaric_20"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_15",
+        "message":"The farmer who works the garden outside. He is usually the only one who comes through that door. So you aren't him. What brings you to my house?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I'm looking for my brother, Andor. Have you seen him?",
+                "nextPhraseID":"othmaric_30"
+            },
+            {
+                "text":"I was just looking around.",
+                "nextPhraseID":"othmaric_32"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_20",
+        "message":"No, you aren't. Wendric has a much heavier step. What brings you to my house?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I'm looking for my brother, Andor. Have you seen him?",
+                "nextPhraseID":"othmaric_30"
+            },
+            {
+                "text":"I was just looking around.",
+                "nextPhraseID":"othmaric_32"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_30",
+        "message":"I haven't seen anyone, I'm afraid. Not for a long time. I'm blind.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I'm sorry. I didn't notice.",
+                "nextPhraseID":"othmaric_40"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_32",
+        "message":"Then you are doing better than I am. I'm blind.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I'm sorry. I didn't notice.",
+                "nextPhraseID":"othmaric_40"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_40",
+        "message":"There's no need to be sorry. You learn to listen instead. You, for example, are fifteen. Sixteen, perhaps.",
+        "switchToNPC":"blind_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":440
+            }
+        ],
+        "replies":[
+            {
+                "text":"That's exactly right! How could you possibly know that?",
+                "nextPhraseID":"othmaric_45"
+            },
+            {
+                "text":"Nobody can guess that well. Who told you?",
+                "nextPhraseID":"othmaric_45"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_45",
+        "message":"Nobody told me. It's in your voice. It can't decide yet whether it belongs to a child.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"How did you lose your sight?",
+                "nextPhraseID":"othmaric_50"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_back",
+        "message":"I know that step. You're the young one who was here before.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"How did you lose your sight?",
+                "nextPhraseID":"othmaric_50"
+            },
+            {
+                "text":"I was just passing by.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_50",
+        "message":"My name is Othmaric, and I was a gem cutter. I could tell what a stone was worth by the way it held the light. Then a purple one came to me, the finest I had ever seen.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"What happened?",
+                "nextPhraseID":"othmaric_60"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_60",
+        "message":"For some days, nothing. I kept putting off the first cut. Then one morning I woke up, and it was still dark. I lay there waiting for the sun, until I heard Wendric outside, already at work.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Do you think the stone did it?",
+                "nextPhraseID":"othmaric_70"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_70",
+        "message":"It took my sight. I'm sure of it. It was never like other stones. Wherever I put it down, it always seemed to pull toward the east, as if it wanted to go somewhere.",
+        "switchToNPC":"blind_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":30
+            }
+        ],
+        "replies":[
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
+            },
+            {
+                "text":"I have more questions.",
+                "nextPhraseID":"othmaric_ask"
+            },
+            {
+                "text":"Thank you for telling me.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_ask",
+        "message":"Go on. I'm good at listening.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil, a man in Aralon, hears you inside the stone.",
+                "nextPhraseID":"othmaric_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"I met a singer who lost her voice to the stone.",
+                "nextPhraseID":"othmaric_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"I met a man in Nor City who has lost his memories. I think that it was the stone.",
+                "nextPhraseID":"othmaric_memories",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
+            },
+            {
+                "text":"Have you heard about anything strange lately?",
+                "nextPhraseID":"othmaric_rumor",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_gave",
+        "message":"I gave it away. I thought that my sight would come back once it was gone. It didn't.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_rumor",
+        "message":"Wendric brings me the news along with my bread. Last week it was a village called Aralon, far to the east. Everyone packed up and left, he says, because of one man who never sleeps. People will run from anything.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_singer",
+        "message":"Her voice? Then I'm not the only one. I was hoping that I was.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_memories",
+        "message":"His memories? Then I was lucky. I still know what the sky looks like.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_heard_10",
+        "message":"Inside it? And what does he hear?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Somebody hoeing a vegetable garden.",
+                "nextPhraseID":"othmaric_heard_20"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_heard_20",
+        "message":"That is Wendric, in the garden outside. Then tell him that I'm real, and that I'm sorry for the things I say when I walk into the table.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_ask"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_stone_10",
+        "message":"Othmaric holds out a hand toward your bag, then pulls it back.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_stone_20"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_stone_20",
+        "message":"No. I don't need to touch it to know that it still wants to leave. Take it where it wants to go.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I will.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_cured_10",
+        "message":"Othmaric looks straight at you, and smiles.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"othmaric_cured_20"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_cured_20",
+        "message":"Say something, so that I can be sure. No, wait. Fifteen, sixteen at most. It's you. I thought that you would be taller.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"You can see again!",
+                "nextPhraseID":"othmaric_cured_30"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_cured_30",
+        "message":"I was eating my breakfast, and there it was. The bowl, the table, the garden outside. Wendric found me standing in the middle of his vegetables, laughing. What did you do?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I took the stone back to where it belongs.",
+                "nextPhraseID":"othmaric_cured_40"
+            }
+        ]
+    },
+    {
+        "id":"othmaric_cured_40",
+        "message":"So that was all it wanted. Thank you. I don't think that I will ever cut another stone. I would rather look at the garden.",
+        "switchToNPC":"blind_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":450
+            }
+        ]
+    },
+    {
+        "id":"othmaric_cured_done",
+        "message":"Have you ever noticed how many shades of green there are in a vegetable garden? I had forgotten most of them.",
+        "switchToNPC":"blind_man"
+    },
+    {
+        "id":"osmerwen_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_full",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_hopeful",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":90
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_quiet",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":460
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_10"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_10",
+        "message":"Shadow be with you, child. Forgive me if I sound surprised. I don't often have anyone to say that to anymore. I am Osmerwen.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":460
+            }
+        ],
+        "replies":[
+            {
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil told me about you.",
+                "nextPhraseID":"osmerwen_known",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_20",
+        "message":"Gone to Nor City, all of them. They were afraid of a man named Rovethil, who lives here in Aralon. He never sleeps.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":5
+            }
+        ],
+        "replies":[
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_ask",
+        "message":"What can I do for you, child?",
+        "replies":[
+            {
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm taking Rovethil's stone back to where it came from.",
+                "nextPhraseID":"osmerwen_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    }
+                ]
+            },
+            {
+                "text":"Do you think that Rovethil is mad?",
+                "nextPhraseID":"osmerwen_mad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where can I find Rovethil?",
+                "nextPhraseID":"osmerwen_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_stay",
+        "message":"A priest doesn't leave because people are frightened. That is when we are needed the most. And somebody has to make sure that Rovethil eats.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_danger",
+        "message":"He has never harmed anyone. He talks to people who aren't there, and he is very tired. Please, go and see him. It would do him good to talk to somebody who answers.",
+        "replies":[
+            {
+                "text":"Where can I find him?",
+                "nextPhraseID":"osmerwen_where"
+            },
+            {
+                "text":"I'll go and see him.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I have more questions.",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_where",
+        "message":"In the house at the southern end of the village. You don't need to worry about waking him.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_known",
+        "message":"Then you stayed long enough to listen. That is more than most people have done for him.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_mad",
+        "message":"No. I don't know what he hears, but I believe that he hears something. And he apologizes to me for it every time.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_stone",
+        "message":"Then may the Shadow walk with you, and with everyone that he hears in it.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"osmerwen_ask"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_quiet",
+        "message":"I went to bring Rovethil his bread, and he was asleep. I stood there like a fool and listened to him snore. Was that your doing?",
+        "replies":[
+            {
+                "text":"I took the stone back to where it belongs.",
+                "nextPhraseID":"osmerwen_quiet_20"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_quiet_20",
+        "message":"Then thank you, child. Now, if only the others knew that it's safe to come home.",
+        "replies":[
+            {
+                "text":"I'll see what I can do.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"osmerwen_hopeful",
+        "message":"Rovethil tells me that they are coming home. I have been dusting the benches all day."
+    },
+    {
+        "id":"osmerwen_full",
+        "message":"Do you hear that? Children shouting, and two neighbors arguing. After all that silence, it's the best sermon that I have heard in years. Shadow bless you, child."
     }
 ]

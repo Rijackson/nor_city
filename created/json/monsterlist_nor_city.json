@@ -455,7 +455,8 @@
         "id":"blind_man",
         "name":"Othmaric",
         "iconID":"monsters_ld1:123",
-        "monsterClass":"humanoid"
+        "monsterClass":"humanoid",
+        "phraseID":"othmaric_selector"
     },
     {
         "id":"forgotten_man",
@@ -474,7 +475,8 @@
         "id":"aralon_priest",
         "name":"Osmerwen",
         "iconID":"monsters_rltiles1:87",
-        "monsterClass":"humanoid"
+        "monsterClass":"humanoid",
+        "phraseID":"osmerwen_selector"
     },
     {
         "id":"aralon_kid1",

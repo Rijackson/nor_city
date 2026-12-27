@@ -332,10 +332,22 @@
  </objectgroup>
  <objectgroup name="Replace"/>
  <objectgroup name="Spawn">
-  <object name="aralon_kids_spawn" type="spawn" x="128" y="64" width="448" height="384">
+  <object name="aralon_kid1_spawn" type="spawn" x="128" y="64" width="448" height="384">
    <properties>
     <property name="active" value="false"/>
-    <property name="spawngroup" value="aralon_kids"/>
+    <property name="spawngroup" value="aralon_kid1"/>
+   </properties>
+  </object>
+  <object name="aralon_kid2_spawn" type="spawn" x="128" y="64" width="448" height="384">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="aralon_kid2"/>
+   </properties>
+  </object>
+  <object name="aralon_kid3_spawn" type="spawn" x="128" y="64" width="448" height="384">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="aralon_kid3"/>
    </properties>
   </object>
   <object name="aralon_outdoorsman_spawn" type="spawn" x="608" y="224" width="96" height="160">

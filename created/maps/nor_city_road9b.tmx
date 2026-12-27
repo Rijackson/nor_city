@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="8">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="9">
  <properties>
   <property name="outdoors" value="1"/>
  </properties>
@@ -265,6 +265,11 @@
    <properties>
     <property name="map" value="aralon_tavern"/>
     <property name="place" value="entrance"/>
+   </properties>
+  </object>
+  <object id="8" name="aralon_villagers_return" type="script" x="32" y="672" width="448" height="256">
+   <properties>
+    <property name="when" value="step"/>
    </properties>
   </object>
  </objectgroup>
