@@ -123,6 +123,18 @@
             {
                 "progress":400,
                 "logText":"400 = What Was Taken: PC gave Serevainne the paper"
+            },
+            {
+                "progress":410,
+                "logText":"410 = What Was Taken: PC told Aldevran that returning the stone cured him"
+            },
+            {
+                "progress":411,
+                "logText":"411 = What Was Taken: PC lied to Aldevran and said they know nothing about his cure"
+            },
+            {
+                "progress":420,
+                "logText":"420 = What Was Taken: Rovethil asked PC to bring his neighbors home in return for taking the stone"
             }
         ]
     },
@@ -381,7 +393,7 @@
             },
             {
                 "progress":45,
-                "logText":"Rovethil hears one more person inside the stone: a man in Nor City who has lost his memories."
+                "logText":"I learned that Rovethil hears one more person inside the stone: a man in Nor City who has lost his memories."
             },
             {
                 "progress":50,

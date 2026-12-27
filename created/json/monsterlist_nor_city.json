@@ -448,7 +448,8 @@
         "id":"sleepless_man",
         "name":"Rovethil",
         "iconID":"monsters_tometik2:62",
-        "monsterClass":"humanoid"
+        "monsterClass":"humanoid",
+        "phraseID":"rovethil_selector"
     },
     {
         "id":"blind_man",
@@ -473,6 +474,78 @@
         "id":"aralon_priest",
         "name":"Osmerwen",
         "iconID":"monsters_rltiles1:87",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_kid1",
+        "name":"Aralon kid 1",
+        "iconID":"monsters_ld1:21",
+        "monsterClass":"humanoid",
+        "movementAggressionType":"helpOthers",
+        "spawnGroup":"aralon_kids"
+    },
+    {
+        "id":"aralon_kid2",
+        "name":"Aralon kid 2",
+        "iconID":"monsters_ld1:37",
+        "monsterClass":"humanoid",
+        "movementAggressionType":"helpOthers",
+        "spawnGroup":"aralon_kids"
+    },
+    {
+        "id":"aralon_kid3",
+        "name":"Aralon kid 3",
+        "iconID":"monsters_ld1:168",
+        "monsterClass":"humanoid",
+        "movementAggressionType":"helpOthers",
+        "spawnGroup":"aralon_kids"
+    },
+    {
+        "id":"aralon_outdoorsman",
+        "name":"Outdoorsman [TODO: name]",
+        "iconID":"monsters_ld_edit:103",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_farmer",
+        "name":"Farmer [TODO: name]",
+        "iconID":"monsters_tometik2:39",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_farmer_wife",
+        "name":"Farmer wife [TODO: name]",
+        "iconID":"monsters_tometik2:47",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_parent1",
+        "name":"Aralon parent1 [TODO: name]",
+        "iconID":"monsters_ld_edit:87",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_parent2",
+        "name":"Aralon parent2 [TODO: name]",
+        "iconID":"monsters_ld_edit:82",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_parent3",
+        "name":"Aralon parent3 [TODO: name]",
+        "iconID":"monsters_ld_edit:52",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_tavernkeeper",
+        "name":"Aralon tavernkeeper [TODO: name]",
+        "iconID":"monsters_ld_edit:74",
+        "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_tavern_patron",
+        "name":"Tavern patron",
+        "iconID":"monsters_ld1:64",
         "monsterClass":"humanoid"
     }
 ]
