@@ -9233,7 +9233,7 @@
     },
     {
         "id":"aralon_street_sign",
-        "message":"North: Drunken Goose\nWest: Aralon Village\nEast: Nor City"
+        "message":"Welcome to Aralon Village"
     },
     {
         "id":"dbg_teleport_prj_norcity_aralon",
@@ -14442,5 +14442,9 @@
         "id":"aldevran_done_lie",
         "message":"I still haven't found out how I got my memories back. But I keep asking. Somebody must know something.",
         "switchToNPC":"forgotten_man"
+    },
+    {
+        "id":"nor_city_road9b_sign",
+        "message":"North: Drunken Goose\nWest: Aralon Village\nEast: Nor City"
     }
 ]
