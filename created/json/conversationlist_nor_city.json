@@ -14502,5 +14502,13 @@
                 "value":480
             }
         ]
+    },
+    {
+        "id":"nor_city_road_tower_lookout_nw",
+        "message":"Far to the northwest, you can see the beautiful, lakeside town of Brightport. Its houses gather along the shore, and the water glitters beside them."
+    },
+    {
+        "id":"nor_city_road_tower_lookout_west",
+        "message":"Far to the west, you can see the magnificent Sullengard Ravine. For a moment, your thoughts drift away to a much more peaceful place."
     }
 ]
