@@ -9233,7 +9233,7 @@
     },
     {
         "id":"aralon_street_sign",
-        "message":"West: Aralon Village\nEast: Nor City"
+        "message":"North: Drunken Goose\nWest: Aralon Village\nEast: Nor City"
     },
     {
         "id":"dbg_teleport_prj_norcity_aralon",
@@ -9446,7 +9446,7 @@
     },
     {
         "id":"serevainne_35",
-        "message":"The pen moves slowly, in small and careful letters.",
+        "message":"[The pen moves slowly, in small and careful letters.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9541,7 +9541,7 @@
     },
     {
         "id":"serevainne_story_10",
-        "message":"The pen moves quickly now, as if it has been waiting.",
+        "message":"[The pen moves quickly now, as if it has been waiting.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9567,7 +9567,7 @@
     },
     {
         "id":"serevainne_story_30",
-        "message":"The answer comes without a pause.",
+        "message":"[The answer comes without a pause.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9589,7 +9589,7 @@
     },
     {
         "id":"serevainne_story_50",
-        "message":"The pen stops twice before the page is finished.",
+        "message":"[The pen stops twice before the page is finished.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9615,7 +9615,7 @@
     },
     {
         "id":"serevainne_story_70",
-        "message":"The pen presses so hard that it almost tears the paper.",
+        "message":"[The pen presses so hard that it almost tears the paper.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9752,7 +9752,7 @@
     },
     {
         "id":"serevainne_who_10",
-        "message":"A few words, quickly written.",
+        "message":"[A few words, quickly written.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9774,7 +9774,7 @@
     },
     {
         "id":"serevainne_here_10",
-        "message":"The pen moves steadily down the page.",
+        "message":"[The pen moves steadily down the page.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9796,7 +9796,7 @@
     },
     {
         "id":"serevainne_others_10",
-        "message":"The pen hovers, then begins to write.",
+        "message":"[The pen hovers, then begins to write.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9807,7 +9807,7 @@
     },
     {
         "id":"serevainne_others_20",
-        "message":"I think so. A while ago, people came past my door with everything they owned, on their way to Nor City. They had left Aralon, the village south-west of here, because of a man who never sleeps. They said that he talks to a purple stone.",
+        "message":"I think so. A long time ago, people came past my door with everything they owned, on their way to Nor City. They had left Aralon, the village south-west of here, because of a man who never sleeps. They said that he talks to a purple stone.",
         "switchToNPC":"written_word",
         "replies":[
             {
@@ -9822,7 +9822,7 @@
     },
     {
         "id":"serevainne_aralon_10",
-        "message":"The pen hovers, then begins to write.",
+        "message":"[The pen hovers, then begins to write.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9848,7 +9848,7 @@
     },
     {
         "id":"serevainne_others_30",
-        "message":"The next page takes longer.",
+        "message":"[The next page takes longer.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9866,6 +9866,13 @@
                 "text":"N",
                 "nextPhraseID":"serevainne_ask"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":470
+            }
         ]
     },
     {
@@ -9881,7 +9888,7 @@
     },
     {
         "id":"serevainne_heard_15",
-        "message":"The letters are not as neat as before.",
+        "message":"[The letters are not as neat as before.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -9914,7 +9921,7 @@
     },
     {
         "id":"serevainne_stone_15",
-        "message":"The pen shakes.",
+        "message":"[The pen shakes.]",
         "switchToNPC":"mute_singer",
         "replies":[
             {
@@ -10317,7 +10324,7 @@
     },
     {
         "id":"rovethil_85",
-        "message":"They heard me talking all night, and there was never anyone with me. They decided that I had gone mad, and that they might be next. One family left for Nor City, then another, until they were all gone.",
+        "message":"They heard me talking all night, and there was never anyone with me. They decided that I had gone mad, and that they might be next. One family left for Nor City, then another, until they were all gone. That was a long time ago.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -10382,13 +10389,6 @@
         "id":"rovethil_110",
         "message":"My neighbors said that I was imagining them. After so many nights, I can't be sure that they were wrong, and I am too tired to go and look. Would you find them, and tell me whether they are real?",
         "switchToNPC":"sleepless_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"what_was_taken",
-                "value":40
-            }
-        ],
         "replies":[
             {
                 "text":"I've found them both. They're real.",
@@ -10448,19 +10448,19 @@
                 "text":"I can't promise anything.",
                 "nextPhraseID":"rovethil_one_more"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":40
+            }
         ]
     },
     {
         "id":"rovethil_one_more",
         "message":"There is one more. He is in Nor City, and I can barely hear him. His memories are gone. He keeps asking who he is, and nobody answers him.",
         "switchToNPC":"sleepless_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"what_was_taken",
-                "value":45
-            }
-        ],
         "replies":[
             {
                 "text":"I've met him. His name is Aldevran.",
@@ -10496,6 +10496,13 @@
             {
                 "text":"I have some questions.",
                 "nextPhraseID":"rovethil_ask"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":45
             }
         ]
     },
@@ -10692,8 +10699,235 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_next"
+                "text":"Is there anyone else?",
+                "nextPhraseID":"rovethil_one_more",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
             }
         ]
     },
@@ -10703,8 +10937,235 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_next"
+                "text":"Is there anyone else?",
+                "nextPhraseID":"rovethil_one_more",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
             }
         ]
     },
@@ -10730,20 +11191,8 @@
                 ]
             },
             {
-                "text":"I thought that you would want to know.",
-                "nextPhraseID":"rovethil_next",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"what_was_taken",
-                        "value":20,
-                        "negate":true
-                    }
-                ]
-            },
-            {
-                "text":"I thought that you would want to know.",
-                "nextPhraseID":"rovethil_next",
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -10757,6 +11206,59 @@
                         "negate":true
                     }
                 ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors"
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -10766,8 +11268,167 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_ask"
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
+                    }
+                ]
+            },
+            {
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors"
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -10777,8 +11438,167 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_ask"
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
+                    }
+                ]
+            },
+            {
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors"
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -10788,8 +11608,175 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_ask"
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
+                    }
+                ]
+            },
+            {
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What was your life like before the stone?",
+                "nextPhraseID":"rovethil_before"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -10799,28 +11786,175 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_ask"
-            }
-        ]
-    },
-    {
-        "id":"rovethil_next",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"rovethil_ask",
+                "text":"I'll take the stone back for you.",
+                "nextPhraseID":"rovethil_bargain_60",
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"what_was_taken",
-                        "value":45
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420
                     }
                 ]
             },
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_one_more"
+                "text":"I've found all three of them, even Aldevran, the man in Nor City. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've found them both. They're real.",
+                "nextPhraseID":"rovethil_both_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":420,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"The singer is real. Her name is Serevainne, and the stone took her voice.",
+                "nextPhraseID":"rovethil_singer_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in the dark. His name is Othmaric, and he's blind.",
+                "nextPhraseID":"rovethil_blind_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I've met the man in Nor City. His name is Aldevran.",
+                "nextPhraseID":"rovethil_forgotten_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the singer?",
+                "nextPhraseID":"rovethil_singer_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where should I look for the man in the dark?",
+                "nextPhraseID":"rovethil_blind_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where did your neighbors go?",
+                "nextPhraseID":"rovethil_neighbors"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -10971,13 +12105,6 @@
         "id":"rovethil_bargain_60",
         "message":"Then I ask for one thing in return. When this is over, bring my neighbors home. I would like to hear them arguing about the children playing on their property again.",
         "switchToNPC":"sleepless_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"nor_city_road_nondisplay",
-                "value":420
-            }
-        ],
         "replies":[
             {
                 "text":"I promise. I'll bring them home.",
@@ -10986,6 +12113,13 @@
             {
                 "text":"I need to think about it.",
                 "nextPhraseID":"rovethil_bargain_wait"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":420
             }
         ]
     },
@@ -10998,6 +12132,12 @@
         "id":"rovethil_bargain_70",
         "message":"He folds the cloth around the stone and places it in your hands.",
         "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_bargain_80"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -11008,12 +12148,6 @@
                 "rewardType":"giveItem",
                 "rewardID":"senvareth",
                 "value":1
-            }
-        ],
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"rovethil_bargain_80"
             }
         ]
     },
@@ -11065,8 +12199,12 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"rovethil_after"
+                "text":"Where does the stone belong?",
+                "nextPhraseID":"rovethil_after_where"
+            },
+            {
+                "text":"I'm on my way.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -11164,17 +12302,17 @@
         "id":"rovethil_cured_40",
         "message":"I can't go to them myself. I'm the man they ran from. But Serevainne lost something to the stone, too. If her voice has come back, perhaps she can help. Would you ask her?",
         "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I'll go and see her.",
+                "nextPhraseID":"X"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"what_was_taken",
                 "value":75
-            }
-        ],
-        "replies":[
-            {
-                "text":"I'll go and see her.",
-                "nextPhraseID":"X"
             }
         ]
     },
@@ -11668,13 +12806,6 @@
         "id":"othmaric_40",
         "message":"There's no need to be sorry. You learn to listen instead. You, for example, are fifteen. Sixteen, perhaps.",
         "switchToNPC":"blind_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"nor_city_road_nondisplay",
-                "value":440
-            }
-        ],
         "replies":[
             {
                 "text":"That's exactly right! How could you possibly know that?",
@@ -11683,6 +12814,13 @@
             {
                 "text":"Nobody can guess that well. Who told you?",
                 "nextPhraseID":"othmaric_45"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":440
             }
         ]
     },
@@ -11737,32 +12875,6 @@
     {
         "id":"othmaric_70",
         "message":"It took my sight. I'm sure of it. It was never like other stones. Wherever I put it down, it always seemed to pull toward the east, as if it wanted to go somewhere.",
-        "switchToNPC":"blind_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"what_was_taken",
-                "value":30
-            }
-        ],
-        "replies":[
-            {
-                "text":"What happened to the stone?",
-                "nextPhraseID":"othmaric_gave"
-            },
-            {
-                "text":"I have more questions.",
-                "nextPhraseID":"othmaric_ask"
-            },
-            {
-                "text":"Thank you for telling me.",
-                "nextPhraseID":"X"
-            }
-        ]
-    },
-    {
-        "id":"othmaric_ask",
-        "message":"Go on. I'm good at listening.",
         "switchToNPC":"blind_man",
         "replies":[
             {
@@ -11819,22 +12931,75 @@
                 "nextPhraseID":"othmaric_gave"
             },
             {
-                "text":"Have you heard about anything strange lately?",
-                "nextPhraseID":"othmaric_rumor",
+                "text":"Thank you for telling me.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":30
+            }
+        ]
+    },
+    {
+        "id":"othmaric_ask",
+        "message":"I know that step. Come in. What brings you back?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
                 "requires":[
                     {
                         "requireType":"questProgress",
                         "requireID":"what_was_taken",
-                        "value":5,
-                        "negate":true
+                        "value":60
                     },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil, a man in Aralon, hears you inside the stone.",
+                "nextPhraseID":"othmaric_heard_10",
+                "requires":[
                     {
                         "requireType":"questProgress",
                         "requireID":"what_was_taken",
-                        "value":40,
-                        "negate":true
+                        "value":40
                     }
                 ]
+            },
+            {
+                "text":"I met a singer who lost her voice to the stone.",
+                "nextPhraseID":"othmaric_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"I met a man in Nor City who has lost his memories. I think that it was the stone.",
+                "nextPhraseID":"othmaric_memories",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
             },
             {
                 "text":"That's all for now. Goodbye.",
@@ -11848,19 +13013,57 @@
         "switchToNPC":"blind_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"othmaric_ask"
-            }
-        ]
-    },
-    {
-        "id":"othmaric_rumor",
-        "message":"Wendric brings me the news along with my bread. Last week it was a village called Aralon, far to the east. Everyone packed up and left, he says, because of one man who never sleeps. People will run from anything.",
-        "switchToNPC":"blind_man",
-        "replies":[
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
             {
-                "text":"N",
-                "nextPhraseID":"othmaric_ask"
+                "text":"Rovethil, a man in Aralon, hears you inside the stone.",
+                "nextPhraseID":"othmaric_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"I met a singer who lost her voice to the stone.",
+                "nextPhraseID":"othmaric_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"I met a man in Nor City who has lost his memories. I think that it was the stone.",
+                "nextPhraseID":"othmaric_memories",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -11870,8 +13073,50 @@
         "switchToNPC":"blind_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"othmaric_ask"
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil, a man in Aralon, hears you inside the stone.",
+                "nextPhraseID":"othmaric_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"I met a man in Nor City who has lost his memories. I think that it was the stone.",
+                "nextPhraseID":"othmaric_memories",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -11881,8 +13126,50 @@
         "switchToNPC":"blind_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"othmaric_ask"
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Rovethil, a man in Aralon, hears you inside the stone.",
+                "nextPhraseID":"othmaric_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"I met a singer who lost her voice to the stone.",
+                "nextPhraseID":"othmaric_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -11903,8 +13190,54 @@
         "switchToNPC":"blind_man",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"othmaric_ask"
+                "text":"I'll tell him.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I have the stone. I'm taking it back where it belongs.",
+                "nextPhraseID":"othmaric_stone_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I met a singer who lost her voice to the stone.",
+                "nextPhraseID":"othmaric_singer",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"I met a man in Nor City who has lost his memories. I think that it was the stone.",
+                "nextPhraseID":"othmaric_memories",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"What happened to the stone?",
+                "nextPhraseID":"othmaric_gave"
+            },
+            {
+                "text":"That's all for now. Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12036,13 +13369,6 @@
     {
         "id":"osmerwen_10",
         "message":"Shadow be with you, child. Forgive me if I sound surprised. I don't often have anyone to say that to anymore. I am Osmerwen.",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"nor_city_road_nondisplay",
-                "value":460
-            }
-        ],
         "replies":[
             {
                 "text":"Where is everybody?",
@@ -12071,18 +13397,18 @@
                 "text":"Goodbye.",
                 "nextPhraseID":"X"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":460
+            }
         ]
     },
     {
         "id":"osmerwen_20",
-        "message":"Gone to Nor City, all of them. They were afraid of a man named Rovethil, who lives here in Aralon. He never sleeps.",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"what_was_taken",
-                "value":5
-            }
-        ],
+        "message":"Gone to Nor City, all of them, a long time ago. They were afraid of a man named Rovethil, who lives here in Aralon. He never sleeps.",
         "replies":[
             {
                 "text":"Why did you stay?",
@@ -12103,6 +13429,13 @@
             {
                 "text":"Goodbye.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":5
             }
         ]
     },
@@ -12194,8 +13527,77 @@
         "message":"A priest doesn't leave because people are frightened. That is when we are needed the most. And somebody has to make sure that Rovethil eats.",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm taking Rovethil's stone back to where it came from.",
+                "nextPhraseID":"osmerwen_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    }
+                ]
+            },
+            {
+                "text":"Do you think that Rovethil is mad?",
+                "nextPhraseID":"osmerwen_mad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where can I find Rovethil?",
+                "nextPhraseID":"osmerwen_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12208,12 +13610,12 @@
                 "nextPhraseID":"osmerwen_where"
             },
             {
-                "text":"I'll go and see him.",
-                "nextPhraseID":"X"
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
             },
             {
-                "text":"I have more questions.",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"I'll go and see him.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12222,8 +13624,68 @@
         "message":"In the house at the southern end of the village. You don't need to worry about waking him.",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"I'll go and see him.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm taking Rovethil's stone back to where it came from.",
+                "nextPhraseID":"osmerwen_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    }
+                ]
+            },
+            {
+                "text":"Do you think that Rovethil is mad?",
+                "nextPhraseID":"osmerwen_mad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12232,8 +13694,81 @@
         "message":"Then you stayed long enough to listen. That is more than most people have done for him.",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm taking Rovethil's stone back to where it came from.",
+                "nextPhraseID":"osmerwen_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    }
+                ]
+            },
+            {
+                "text":"Do you think that Rovethil is mad?",
+                "nextPhraseID":"osmerwen_mad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where can I find Rovethil?",
+                "nextPhraseID":"osmerwen_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12242,8 +13777,70 @@
         "message":"No. I don't know what he hears, but I believe that he hears something. And he apologizes to me for it every time.",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'm taking Rovethil's stone back to where it came from.",
+                "nextPhraseID":"osmerwen_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where can I find Rovethil?",
+                "nextPhraseID":"osmerwen_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12252,8 +13849,70 @@
         "message":"Then may the Shadow walk with you, and with everyone that he hears in it.",
         "replies":[
             {
-                "text":"N",
-                "nextPhraseID":"osmerwen_ask"
+                "text":"Where is everybody?",
+                "nextPhraseID":"osmerwen_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Do you think that Rovethil is mad?",
+                "nextPhraseID":"osmerwen_mad",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"Is Rovethil dangerous?",
+                "nextPhraseID":"osmerwen_danger",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Where can I find Rovethil?",
+                "nextPhraseID":"osmerwen_where",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Why did you stay?",
+                "nextPhraseID":"osmerwen_stay"
+            },
+            {
+                "text":"Goodbye.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -12284,5 +13943,488 @@
     {
         "id":"osmerwen_full",
         "message":"Do you hear that? Children shouting, and two neighbors arguing. After all that silence, it's the best sermon that I have heard in years. Shadow bless you, child."
+    },
+    {
+        "id":"aldevran_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_done_truth",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":410
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_done_lie",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":411
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_60",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_known",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_new",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":70
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_back",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_10"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_10",
+        "message":"Excuse me. Do you know me?",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"No, I don't think so.",
+                "nextPhraseID":"aldevran_20"
+            },
+            {
+                "text":"Should I?",
+                "nextPhraseID":"aldevran_20"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_20",
+        "message":"I suppose not. I ask everybody. People tell me that my name is Aldevran, and I have to take their word for it. When I try to remember, there is nothing there.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"What happened to you?",
+                "nextPhraseID":"aldevran_30"
+            },
+            {
+                "text":"Don't you remember anything at all?",
+                "nextPhraseID":"aldevran_30"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_30",
+        "message":"I don't know. I can tell you what I ate this morning, but not where I was born. There is only one thing that keeps coming to me.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_40"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_40",
+        "message":"He unfolds a bundle of papers. Every one of them shows the same cave, drawn again and again.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_50"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_50",
+        "message":"I don't know where it is, or why I draw it. And I always leave an empty hollow in the middle, as if I have forgotten what belongs there.",
+        "switchToNPC":"forgotten_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":50
+            }
+        ],
+        "replies":[
+            {
+                "text":"I have a purple stone, and I'm taking it to a cave like that one.",
+                "nextPhraseID":"aldevran_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"There's a man in Aralon who hears you inside a purple stone.",
+                "nextPhraseID":"aldevran_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"A singer named Serevainne told me that you were the city's chronicler.",
+                "nextPhraseID":"aldevran_chronicler",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":470
+                    }
+                ]
+            },
+            {
+                "text":"I hope that you find out who you are.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_back",
+        "message":"You were here before. I remember that much. Have you found out who I am?",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"I have a purple stone, and I'm taking it to a cave like that one.",
+                "nextPhraseID":"aldevran_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"There's a man in Aralon who hears you inside a purple stone.",
+                "nextPhraseID":"aldevran_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"A singer named Serevainne told me that you were the city's chronicler.",
+                "nextPhraseID":"aldevran_chronicler",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":470
+                    }
+                ]
+            },
+            {
+                "text":"Not yet.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_stone",
+        "message":"Then it's a real place. Please, when you get there, look at the hollow for me. I would like to know what belongs in it.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"There's a man in Aralon who hears you inside a purple stone.",
+                "nextPhraseID":"aldevran_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"A singer named Serevainne told me that you were the city's chronicler.",
+                "nextPhraseID":"aldevran_chronicler",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":470
+                    }
+                ]
+            },
+            {
+                "text":"I hope that you find out who you are.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_heard_10",
+        "message":"Inside a stone? What does he hear me say?",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"You keep asking who you are.",
+                "nextPhraseID":"aldevran_heard_20"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_heard_20",
+        "message":"Then he knows as much about me as I do. If he ever hears an answer, please come and tell me.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"I have a purple stone, and I'm taking it to a cave like that one.",
+                "nextPhraseID":"aldevran_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"A singer named Serevainne told me that you were the city's chronicler.",
+                "nextPhraseID":"aldevran_chronicler",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":470
+                    }
+                ]
+            },
+            {
+                "text":"I hope that you find out who you are.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_chronicler",
+        "message":"A chronicler? Then I wrote down everything that ever happened here, and now I can't remember any of it. Somebody must find that funny.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"I have a purple stone, and I'm taking it to a cave like that one.",
+                "nextPhraseID":"aldevran_stone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":60
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"senvareth",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"There's a man in Aralon who hears you inside a purple stone.",
+                "nextPhraseID":"aldevran_heard_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":45
+                    }
+                ]
+            },
+            {
+                "text":"I hope that you find out who you are.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_new",
+        "message":"Aldevran! That's my name! I'm Aldevran!",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"You sound surprised.",
+                "nextPhraseID":"aldevran_cured_20"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_20",
+        "message":"I am! For a long time, it was only a word that people called me. I couldn't remember my own name, or anything else about myself. And then, all at once, I could!",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_30"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_known",
+        "message":"It's you! You spoke to me when I didn't know my own name. Well, I know it now. I'm Aldevran!",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"You remember!",
+                "nextPhraseID":"aldevran_cured_30"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_30",
+        "message":"Everything! I am the chronicler of Nor City. I know every quarrel that this city has ever had, and who started it. It came back in a single moment, while I was in the middle of a sentence. But why? And how?",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"What do you think happened?",
+                "nextPhraseID":"aldevran_cured_40"
+            },
+            {
+                "text":"Has anyone been able to explain it?",
+                "nextPhraseID":"aldevran_cured_40"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_40",
+        "message":"I have asked everybody, and nobody can tell me. I even remember the small things now, like the purple stone that I used to keep on my desk. I wonder what became of it.",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_50"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_50",
+        "message":"You have heard this voice before. It was the last one to leave Senvareth, and it was saying its own name.",
+        "switchToNPC":"none",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":95
+            }
+        ],
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_60"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_cured_60",
+        "message":"I would give anything to know how I got my memories back. Do you know anything about it?",
+        "switchToNPC":"forgotten_man",
+        "replies":[
+            {
+                "text":"It was me. I returned your purple stone to the cave where it belongs, and it gave back what it had taken from you.",
+                "nextPhraseID":"aldevran_truth"
+            },
+            {
+                "text":"[Lie] No, I don't know anything about it.",
+                "nextPhraseID":"aldevran_lie"
+            }
+        ]
+    },
+    {
+        "id":"aldevran_truth",
+        "message":"The stone on my desk? And you carried it all the way back? Then I owe you every memory that I have. I am going to write this down, exactly as it happened.",
+        "switchToNPC":"forgotten_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":410
+            }
+        ]
+    },
+    {
+        "id":"aldevran_lie",
+        "message":"No, of course not. How could you? Forgive me, I ask everybody. But I will find out one day. A chronicler always does.",
+        "switchToNPC":"forgotten_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":411
+            }
+        ]
+    },
+    {
+        "id":"aldevran_done_truth",
+        "message":"I have already filled twelve pages with the story of the stone. It may be the best thing that I have ever written.",
+        "switchToNPC":"forgotten_man"
+    },
+    {
+        "id":"aldevran_done_lie",
+        "message":"I still haven't found out how I got my memories back. But I keep asking. Somebody must know something.",
+        "switchToNPC":"forgotten_man"
     }
 ]

@@ -462,7 +462,8 @@
         "id":"forgotten_man",
         "name":"Aldevran",
         "iconID":"monsters_ld1:101",
-        "monsterClass":"humanoid"
+        "monsterClass":"humanoid",
+        "phraseID":"aldevran_selector"
     },
     {
         "id":"written_word",
