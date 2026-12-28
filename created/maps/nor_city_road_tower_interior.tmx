@@ -217,7 +217,7 @@
   <object name="ladder" type="mapchange" x="352" y="32" width="32" height="32">
    <properties>
     <property name="map" value="nor_city_road_tower_interior2"/>
-    <property name="place" value="exit"/>
+    <property name="place" value="down"/>
    </properties>
   </object>
   <object name="exit" type="mapchange" x="160" y="224" width="32" height="32">

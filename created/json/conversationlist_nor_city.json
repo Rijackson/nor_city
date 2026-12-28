@@ -14457,5 +14457,50 @@
     {
         "id":"nor_city_road9b_sign",
         "message":"North: Drunken Goose\nWest: Aralon Village\nEast: Nor City"
+    },
+    {
+        "id":"nor_city_road_tower_lookout_se",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"nor_city_road_tower_lookout_se_view",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":480
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"nor_city_road_tower_lookout_se_10"
+            }
+        ]
+    },
+    {
+        "id":"nor_city_road_tower_lookout_se_view",
+        "message":"Far to the southeast, you can make out the signs of a major city. Rooftops crowd together on the horizon beneath a haze of smoke."
+    },
+    {
+        "id":"nor_city_road_tower_lookout_se_10",
+        "message":"Far to the southeast, you can make out the signs of a major city. Rooftops crowd together on the horizon beneath a haze of smoke.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"nor_city_road_tower_lookout_se_20"
+            }
+        ]
+    },
+    {
+        "id":"nor_city_road_tower_lookout_se_20",
+        "message":"Suddenly, a big gust of wind from the southeast hits you full in the face. It carries the most foul smell you have ever experienced.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":480
+            }
+        ]
     }
 ]
