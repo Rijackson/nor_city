@@ -10176,8 +10176,19 @@
     },
     {
         "id":"rovethil_10",
-        "message":"A man stands with his back to you, talking quietly. There is nobody else in the room.",
-        "switchToNPC":"none",
+        "message":"That was beautiful. I wish you could hear me say so.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"rovethil_15"
+            }
+        ]
+    },
+    {
+        "id":"rovethil_15",
+        "message":"And you, sitting in the dark again. Why don't you ever light a lamp?",
+        "switchToNPC":"sleepless_man",
         "replies":[
             {
                 "text":"N",
@@ -10187,11 +10198,11 @@
     },
     {
         "id":"rovethil_20",
-        "message":"That was beautiful. I wish you could hear me say so.",
-        "switchToNPC":"sleepless_man",
+        "message":"He isn't talking to you. He is talking to a purple stone that lies on a folded cloth.",
+        "switchToNPC":"none",
         "replies":[
             {
-                "text":"Who are you talking to?",
+                "text":"Are you talking to that stone?",
                 "nextPhraseID":"rovethil_30"
             },
             {
@@ -10206,7 +10217,7 @@
     },
     {
         "id":"rovethil_30",
-        "message":"He turns around. His eyes are red, and it takes him a moment to find you.",
+        "message":"He stops and looks at you. His eyes are red, and it takes him a moment to understand that you are really there.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -10217,7 +10228,7 @@
     },
     {
         "id":"rovethil_40",
-        "message":"Oh. A visitor. I would offer you a chair, but people don't usually stay long enough to sit. The door is behind you. I won't be offended.",
+        "message":"Oh. A visitor. I would offer you a chair, but people don't usually stay long enough to sit. You know where the door is. I won't be offended.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -10265,7 +10276,7 @@
     },
     {
         "id":"rovethil_60",
-        "message":"He points to the far corner of the room. A purple stone lies there on a folded cloth.",
+        "message":"He looks over at the purple stone.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -10280,7 +10291,7 @@
         "switchToNPC":"sleepless_man",
         "replies":[
             {
-                "text":"Who were you talking to just now?",
+                "text":"Why were you talking to it?",
                 "nextPhraseID":"rovethil_80"
             }
         ]

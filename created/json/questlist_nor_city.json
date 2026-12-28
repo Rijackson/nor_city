@@ -403,13 +403,12 @@
             },
             {
                 "progress":30,
-                "logText":"I met Othmaric, a blind man in Stoutford. A purple stone took his sight. He says that it always seemed to pull toward the east.",
-                "rewardExperience":1500
+                "logText":"I met Othmaric, a blind man in Stoutford. A purple stone took his sight. He says that it always seemed to pull toward the east."
             },
             {
                 "progress":40,
                 "logText":"Rovethil, the sleepless man of Aralon, hears people inside a purple stone: a woman singing in a tower to the north-east, and a man in the dark beside a vegetable garden, far to the west. He wants to know whether they are real.",
-                "rewardExperience":1500
+                "rewardExperience":500
             },
             {
                 "progress":45,
@@ -418,16 +417,16 @@
             {
                 "progress":50,
                 "logText":"I met Aldevran in Nor City. He doesn't know who he is. He keeps drawing a cave, but can't say where it is or why he draws it.",
-                "rewardExperience":1000
+                "rewardExperience":1500
             },
             {
                 "progress":60,
-                "logText":"Rovethil gave me Senvareth. In return, I promised to bring his neighbors home. The stone belongs in a shrine at the end of a cave, in the mountain north-east of Aralon.",
+                "logText":"Rovethil gave me the Senvareth stone. In return, I promised to bring his neighbors home. The stone belongs in a shrine at the end of a cave, in the mountain north-east of Aralon.",
                 "rewardExperience":2000
             },
             {
                 "progress":70,
-                "logText":"I returned Senvareth to its resting place, and the voices left it. I should go back to Rovethil.",
+                "logText":"I returned the Senvareth stone to its resting place, and the voices left it. I should go back to Rovethil.",
                 "rewardExperience":5000
             },
             {
@@ -442,7 +441,7 @@
             {
                 "progress":90,
                 "logText":"I told Rovethil that his neighbors are coming home. I kept my promise.",
-                "rewardExperience":6000,
+                "rewardExperience":8000,
                 "finishesQuest":1
             },
             {
