@@ -10007,7 +10007,7 @@
     },
     {
         "id":"serevainne_cured_40",
-        "message":"The man who heard me when nobody else could. I know how it feels when people cross the street to avoid you. I will find his neighbors, and I will tell them that they have nothing to fear.",
+        "message":"The man who heard me when nobody else could. I know how it feels when people cross the road to avoid you. I will find his neighbors, and I will tell them that they have nothing to fear.",
         "switchToNPC":"mute_singer",
         "replies":[
             {
