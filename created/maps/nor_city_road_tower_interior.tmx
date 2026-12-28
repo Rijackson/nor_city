@@ -248,7 +248,7 @@
     <property name="Walkable" value="Walkable_Cabinet"/>
     <property name="requireId" value="what_was_taken"/>
     <property name="requireType" value="questProgress"/>
-    <property name="requireValue" value="80"/>
+    <property name="requireValue" value="90"/>
    </properties>
   </object>
   <object name="cabinet_moved" type="replace" x="384" y="128" width="32" height="96">
@@ -257,7 +257,7 @@
     <property name="Objects" value="Base"/>
     <property name="requireId" value="what_was_taken"/>
     <property name="requireType" value="questProgress"/>
-    <property name="requireValue" value="80"/>
+    <property name="requireValue" value="90"/>
    </properties>
   </object>
   <object name="remove_items" type="replace" x="160" y="64" width="128" height="32">
@@ -266,7 +266,7 @@
     <property name="Objects" value="Base"/>
     <property name="requireId" value="what_was_taken"/>
     <property name="requireType" value="questProgress"/>
-    <property name="requireValue" value="80"/>
+    <property name="requireValue" value="90"/>
    </properties>
   </object>
  </objectgroup>
