@@ -9513,11 +9513,27 @@
             },
             {
                 "text":"Where did you say I could find paper?",
-                "nextPhraseID":"serevainne_where"
+                "nextPhraseID":"serevainne_where",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"brightport_paper",
+                        "value":1,
+                        "negate":true
+                    }
+                ]
             },
             {
                 "text":"I don't have any yet.",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"brightport_paper",
+                        "value":1,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -14080,13 +14096,6 @@
         "id":"aldevran_50",
         "message":"I don't know where it is, or why I draw it. And I always leave an empty hollow in the middle, as if I have forgotten what belongs there.",
         "switchToNPC":"forgotten_man",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"what_was_taken",
-                "value":50
-            }
-        ],
         "replies":[
             {
                 "text":"I have a purple stone, and I'm taking it to a cave like that one.",
@@ -14129,6 +14138,13 @@
             {
                 "text":"I hope that you find out who you are.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"what_was_taken",
+                "value":50
             }
         ]
     },
@@ -14364,17 +14380,17 @@
         "id":"aldevran_cured_50",
         "message":"You have heard this voice before. It was the last one to leave Senvareth, and it was saying its own name.",
         "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aldevran_cured_60"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"what_was_taken",
                 "value":95
-            }
-        ],
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"aldevran_cured_60"
             }
         ]
     },
