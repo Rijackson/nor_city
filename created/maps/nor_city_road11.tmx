@@ -191,7 +191,7 @@
  </tileset>
  <layer id="1" name="Base" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJxjYCAdnGOC0Jc5IRjGh8mh4/NM2M0hByDbfY4JUw6GHwDxQyrai24+uhjIPdT05yjAD9DjnprmYotjdHla24lNjtb2Ysu7tApnXO6gp92wfAsrS+hpLza7aQ3Q7aVnmTVS7YWx6WkvPfPuKBgF5AJ6p9GByhuwsmAg/TvSAD3LXJh9tOjv4ANnadDPAgCeT19S
+   eJxjYCAdnGOC4MucEAxio8sh4/NMuM2ixO5zTNjlQPgBED+kor3o5mNzDzX9OQrwA/S4p6a5uOIYmxyt7MRlNy3txeZPWoUzLnfQ0270MowUeylxG7byk57hDLOXnmXWSLWXFnUgIXvpmXdHwSggF9A7jQ5U3kAvC+hp70gtB+hZ5sLso3dZf5YG/SwAD95kMg==
   </data>
  </layer>
  <layer id="2" name="Ground" width="30" height="30">
@@ -201,12 +201,12 @@
  </layer>
  <layer id="3" name="Objects" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJydVk1rFEEQbSYq+0GC28GJs4cgesrVnDz7A/IjPBrIwR8gHnIQFA96ERR/SPA3iHjQW1z3kOTgIRvYkBXBfmyX87amumf0QZFM73S9qlfVNT3Ycq4XrB+MsbbmsjgZ5X8Hht65x9vO7QebVsu1nWL5d1E6dztwVsEehbV59Lcff39WqHjG9V7gcrTcBzyh9WJzdd9dekZOFeWJfZ8UTxcwn87rRdHknfn6/+uGrnuZGF5mfiu3ag3fFbZvWZuQH44HkFpzzd8r3lf0/LxFs/ubzTWO7dA362TFA3wgrrfFqi/haeMTnFLP6v5+3aEP5i09L5xXoScWsPD+mbHHOltD31wDuOcvqiYXox/OyGC87ElwSxwANNd1/x+Ij9/R70Z8Zi6Jw8IkvPNDnZkHRT1PrL6QXKHl+tjm4n2HlGfbHBO/EkcKyFdmGbCgut6J3ByXYDf6tPJKnQHEL726TjqK/6nqLY4rhaMQx8ei9qNrJBrD75TyAAe/K3GdZs6CpWOPvgU9v8op+FwtebSO0EPWmPdrWP/m22s8H9k9+TP6mkTf/I70tbXvBPUJ5ql+l0oPzH/Ud0fN3b/6xvoNjPpKXW/EbzMbvtNW30AD6GnNQry/rdZFX2jA/QPOYbAv/VUbRG7wXOtwpgCpD8Oqb4pTc3uVQ2pWSH1YP11fzSn3EdivslverLXEpv1yfS1Ovo+UCW4f++E49NL3YPfKOteUftwzOc42buR9HjhnwXbLOteUflb9UpwA7ns5bmgOXuSa0+9fOAe+vmemuIGHZZ4TOkjPiKU4ZQ4c0DywuHM1O+pwR9FnRPCU9qJvNXdKP+HE3QM5yNnd8Pb3LoWLTN5dasZnV89k9Mkx+eeZy/NAuLvWjMF5n2XuKrl7zPkt526qeSixyTnTfDKb3yTu7Cnoeyfzcvwz9f38A6xp6BI=
+   eJydVrFuE0EQXV0A2Wclwhtx4VJECKq0pKLmA/gISiJR8AGIIgUSiAIaJBAfEvENCFFAF4yLJAVFHMkRRiD26Xa45/Hs3sGTRsmtb+fNvJmd23LLuUGwYTDG2prL4nic/x0Yeece7Di3H2xaN2u7RfN3UTl3PXDWwe6HtXn0tx9/f1KoeLbbvcDFuNkHPKL1YnN53016Rk415Yl9HxRPHzCfzutZsco78+3/lw1d72VieJ75rdpqNXxT2L5lbUJ+OB5Aas01f6t4X9Dz0w7Nbm+urnFsB361TlY8wDviel0s+xKeLj7BCfWs7u+XPfpg3tHzwvkj9MQCFt4/NfZYZ2vkV9cA7vnzepWLMQxnpNxuehLcEgcAzXXd/wfi43fwux64NuIzc0kcFibhnW/qzNwp2nli9YXkCi3BaXHxvgPKs2uOiV+JI4VfdTvLgAXV9Ubk5rgEe9GnlVfqDCB+6dV10lH8T1VvcVwpHIY43hetH10j0Rh+p5QHOPhdieskcxYsHQf0LRj4ZU7Bx7rh0TpCD1lj3s9h/YvvrvF8bPfk9+hrEn3zO9LX1r5j1CeYp/pdKD0w/1HfXTV3/+ob61ca9ZW6XonfZjZ8p62+gQbQ05qFeH9HrYu+0ID7B5yjYJ+Gy1ZGbvBc6nGmAKkPw6pvilNze5VDalZIfVg/XV/NKfcR2M+qX96stcSm/XJ9LU6+j1QJbh/74Sj00tdgt6o215R+3DM5zi5u5H0WOGfB9qo215R+Vv1SnADuezluaA5e5JrT7184S9/eM1PcwN0qzwkdpGfEUpwyBx7SPLC4czU77HFH0WdE8Jj2om81d0o/4cTdAznI2d3w9vcuhfNM3n1qxmdXz2T0yRH555nL80C4+9aMwXmfZu4quXvM2TXnrqp5KLHJOdN8MptfJe7sKeh7J/Ny/DP1/fwDNZHoOg==
   </data>
  </layer>
  <layer id="4" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJy1V80OwUAQ3tQTIGnCoQc3J4nXIPEiwgs0PFh5CBw4uLk6tSdOOkmHsWZXZzv9EsFsM9/MNz9trwPzxi3+/F5GRhXUN+Du4A3FacDbOd9F/H0G/zHfVcO8b5Zv7iwn16QV30aJNye8o/63zc5bA+ALefCbAji52BChfcb5KogNOLlrEKlSf9P87LhcPamBf/m5gHofytiOwvjsXCVoored6ywxZp6E+5Pw+mDXNySuR+njSfxQjdvqHztO5AzpJ4q1p8Y4mzRfDU7A1sPr28Ntz2cdG4Wkf2COOb05PTX3PcyxT29Ek10hBb3vaPUUh6jL25vkmpVa7qrPXrgjQ3PNCA9qJ+HWqOuU1KwO9yJqp65SzSWgzzZjhod7XtLm5dDWXCJvZ/h7BjNy7hlz6enzptYupFrXnRGMzaWdaze7diHwTgT1TZXfP6TA948XXv1pig==
+   eJy1V80OwUAQ3tQTqERSBwc3J4nXIPEiwgs0PBgeAgcObr061YmQ6CQdxprddLbTLxHM1nwz3/xoL4n5IOt+P88jowrqG3B18IbimPB2zvet+3sG3zHfRc28M8s3d5aTa9KSb6XEmxPeQefXZuetAfCFPPhOAZxcbIjQPuN83YgNOLlrEKlSf9P87LhcPakBzO9ZcLwEPKj3vvjNQRifnasEdfS2aznpGzPth/uT8Ppg1zckrnvh40H8UI2b6h87TuT0zUsVLD01xtmk+WpwAtYeXt8ebno+q9goJP0Dc8zpzempue9hjn16I+rsCino/45WT3GI2ry9Tq6bQstt+doJd2RorhvCg9pJuDXqOiY1q8I9i5qpq1RzCei9zZDh4e6XtHk5NDWXyNvq/Z/BjJxiY86xPm9q7UKqddUZwdhc2rl2s2sXAu9IUN9U+flDCnz+eAO3LWu1
   </data>
  </layer>
  <layer id="5" name="Top" width="30" height="30">
@@ -216,7 +216,7 @@
  </layer>
  <layer id="6" name="Walkable" width="30" height="30" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy9lF0KwDAIg3eK3f9KvdHYw6AUjUlsVyj7Qf2irY77uga5nRX5s7zZz+F3uQxztdmRr6ojs2Pj7dbl2Kp65trPT7Vm87e6kC41Z4eL9ER2nV5ma5/pU/tq9UM6ULxOvlEchaVys7pVGhguM5MqW0Y/4jIzgc0R2aIcojpVs0W5y4z+7KyUu8r2NppByK/isvPV6SOX7ZxLh83MIKVOTF7rP2dFfciyT3Ar9vfuLsTtxv2Ty/hWTJWtxNqZL4qhct35ljFYnZ08q3gn7tS7HwB4XxM=
+   eJy9lF0KgDAMgz2F97+SNxIfhFFqmqSdg6Eba77+0es8jovczsrsWd5q5/C7XIYZ30zEq/rx9Y7Vm/bLeav6s+Z+/ao5W8/qYvLKsF1uZCh1cZlZrpF/mb3Cr+pU6XXizXRU31Um00NVDpiaoN6tzsh/xGVmgtMbaryRVc0WpZer+xijk2c2vqif3at9rc5X1p8JtlOXDhv1SHzD6CpzeyoWlb2DW7Hff3chblf3Ty5jWzFV9pctmrkT8SINNPu6/MoGzZWp/DJ6O3rq2Tdo00wg
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents">
