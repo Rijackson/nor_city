@@ -425,12 +425,12 @@
             },
             {
                 "progress":60,
-                "logText":"Rovethil gave me the Senvareth stone. In return, I promised to bring his neighbors home. The stone belongs in a shrine at the end of a cave, in the mountain north-east of Aralon.",
+                "logText":"Rovethil gave me the senvareth stone. In return, I promised to bring his neighbors home. The stone belongs in a shrine at the end of a cave, in the mountain north-east of Aralon.",
                 "rewardExperience":2000
             },
             {
                 "progress":70,
-                "logText":"I returned the Senvareth stone to its resting place, and the voices left it. I should go back to Rovethil.",
+                "logText":"I returned the senvareth stone to its resting place, and the voices left it. I should go back to Rovethil.",
                 "rewardExperience":5000
             },
             {
@@ -450,7 +450,7 @@
             },
             {
                 "progress":95,
-                "logText":"Aldevran, a man in Nor City, suddenly has all of his memories back, and has no idea why. I think I know. It happened when I returned Senvareth.",
+                "logText":"Aldevran, a man in Nor City, suddenly has all of his memories back, and has no idea why. I think I know. It happened when I returned the senvareth stone.",
                 "rewardExperience":2500
             }
         ]

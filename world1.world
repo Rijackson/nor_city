@@ -4213,6 +4213,13 @@
             "width":928,
             "x":24832,
             "y":19648
+        },
+        {
+            "fileName":"created/maps/nor_city_road_mt21.tmx",
+            "height":480,
+            "width":960,
+            "x":25088,
+            "y":17152
         }
     ],
     "onlyShowAdjacentMaps":false,

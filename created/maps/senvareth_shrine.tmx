@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="10" height="5" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="3">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="17" height="23" tilewidth="32" tileheight="32" infinite="0" nextlayerid="13" nextobjectid="5">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -270,54 +270,80 @@
  <tileset firstgid="11967" name="map_table_3" tilewidth="32" tileheight="32" tilecount="140" columns="14">
   <image source="../drawable/map_table_3.png" width="448" height="320"/>
  </tileset>
- <layer id="1" name="Base" width="10" height="5">
+ <layer id="1" name="Base" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJy7yMnAcHEYYAD27iqV
+   eJxjYBgFtASXOQfaBcMT3CUQroTkB5sZuNThkyPWLmL1D7QZyHmFWu5AV09KeOKyk1T96HaTq5/eAABJyxn7
   </data>
  </layer>
- <layer id="2" name="Ground" width="10" height="5">
+ <layer id="2" name="Ground" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgeAAAAyAAB
+   eJzNlEEKgzAQRYOKNHWfuf89vEJ10XVR6UK32gt0BEPDkEl+wYWLtxHnEf78pCuM6Q4mZgMYgpmQnvkwVZln5f8eiuNpca7s2Hk73BGb97QAqfnxD7TdIt3wxPKYwG54ZM98v/asFs71ZXXmI3fZs3CvqEPu92zHnYyxFJ+v+XtDeUfqLLPTu3oVh7wrqCPW1VSuMk/kzsmzOMLunOzujX5o70XOgbw5Zzm+7T41Bw==
   </data>
  </layer>
- <layer id="3" name="Objects" width="10" height="5">
+ <layer id="3" name="Objects" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYKAP4BamrfkAC/UAHw==
+   eJxjYMAPlMUIKMADtJggtDGSGZpMhPWxMmOKOWNxBzMWdbQATMLk691LwL8cQLMtgHg3EeEy2ICOKgODLhDrqZJvhjNQrwsQu5JhRpsghI4C6o0G4hhVVHF9HPGGLX3hA/jSWSLQLj0c9jACxZMEIXH8Q4g0O6kNGIlMw0cESRMnxR7kfIQtPAjlFXSAK8/AzJmggF1+oQLEfmLzHLq7hmJeJQcAAJ85FKY=
   </data>
  </layer>
- <layer id="4" name="Above" width="10" height="5">
+ <layer id="4" name="Above" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgeAAAAyAAB
+   eJxjYEAFj8UYKAKfxSg3A6T/ExXMoBQQY4aGMOX2DBVAzTAtE8Quj0scBqiZvgIJ2BWER57a6WsJDrtwiWMzYwsOtbjEsZlBLqCGGcigQQG7+EQc4kMBfB4k4UysGQArNxsP
   </data>
  </layer>
- <layer id="5" name="Top" width="10" height="5">
+ <layer id="5" name="Top" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgeAAAAyAAB
+   eJxjYBgFo2AUjIJRMApQAQAGHAAB
   </data>
  </layer>
- <layer id="6" name="Walkable" width="10" height="5">
+ <layer id="6" name="Walkable" width="17" height="23" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYBgeAAAAyAAB
+   eJy7KMbAcBEPBgF88sRgcswgBlCqn5A51DCDGHMoDd+RhpHDDVd40jpuCbkBXZ5SN+ByC7XNICZMqeEOeuQ5fH4hN82Rq38omgEABe3aXw==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
-  <object id="1" name="exit" type="mapchange" x="192" y="64" width="32" height="32">
+ <layer id="7" name="Objects_restored" width="17" height="23" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFo4A8oK/KwGAAxIaq5JvhBtTrDsQeZJjRJgihY4F644A4XhVVfBSMglFAPgAAcyQE+w==
+  </data>
+ </layer>
+ <layer id="8" name="Above_restored" width="17" height="23" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFo4D+oFyQNPFRMApGAX0BANenARE=
+  </data>
+ </layer>
+ <objectgroup id="9" name="Mapevents">
+  <object id="1" name="exit" type="mapchange" x="224" y="704" width="96" height="32">
    <properties>
-    <property name="map" value="nor_city_road10"/>
-    <property name="place" value="cave"/>
+    <property name="map" value="senvareth_cave6"/>
+    <property name="place" value="north"/>
+   </properties>
+  </object>
+  <object id="2" name="rope_exit" type="mapchange" x="256" y="0" width="32" height="32">
+   <properties>
+    <property name="map" value="nor_city_road_mt21"/>
+    <property name="place" value="underground"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Replace"/>
- <objectgroup id="9" name="Spawn"/>
- <objectgroup id="10" name="Keys">
-  <object id="2" name="senvareth_shrine" type="key" x="96" y="64" width="32" height="32">
+ <objectgroup id="10" name="Spawn"/>
+ <objectgroup id="11" name="Keys">
+  <object id="3" name="senvareth_shrine" type="key" x="224" y="320" width="96" height="32">
    <properties>
     <property name="phrase" value="senvareth_shrine_selector"/>
     <property name="requireId" value="andor"/>
     <property name="requireNegation" value="true"/>
     <property name="requireType" value="questProgress"/>
     <property name="requireValue" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="12" name="Replace">
+  <object id="4" name="shrine_restored" type="replace" x="160" y="256" width="224" height="96">
+   <properties>
+    <property name="Above" value="Above_restored"/>
+    <property name="Objects" value="Objects_restored"/>
+    <property name="requireId" value="what_was_taken"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="70"/>
    </properties>
   </object>
  </objectgroup>

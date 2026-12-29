@@ -1,0 +1,55 @@
+{
+    "maps": [
+        {
+            "fileName": "created/maps/senvareth_cave1.tmx",
+            "height": 544,
+            "width": 480,
+            "x": 416,
+            "y": 4800
+        },
+        {
+            "fileName": "created/maps/senvareth_cave2.tmx",
+            "height": 736,
+            "width": 992,
+            "x": 160,
+            "y": 4032
+        },
+        {
+            "fileName": "created/maps/senvareth_cave3.tmx",
+            "height": 736,
+            "width": 992,
+            "x": 160,
+            "y": 3264
+        },
+        {
+            "fileName": "created/maps/senvareth_cave4.tmx",
+            "height": 736,
+            "width": 832,
+            "x": 128,
+            "y": 2496
+        },
+        {
+            "fileName": "created/maps/senvareth_cave5.tmx",
+            "height": 736,
+            "width": 992,
+            "x": -32,
+            "y": 1728
+        },
+        {
+            "fileName": "created/maps/senvareth_cave6.tmx",
+            "height": 928,
+            "width": 672,
+            "x": -64,
+            "y": 768
+        },
+        {
+            "fileName": "created/maps/senvareth_shrine.tmx",
+            "height": 736,
+            "width": 544,
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "onlyShowAdjacentMaps": false,
+    "type": "world"
+}

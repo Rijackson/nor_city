@@ -603,6 +603,7 @@
     <map id="aralon_nw" x="751" y="583"/>
     <map id="aralon_sw" x="751" y="614"/>
     <map id="aralon_south" x="776" y="614"/>
+    <map id="nor_city_road_mt21" x="784" y="536"/>
     <namedarea id="crossglen" name="Crossglen" type="settlement"/>
     <namedarea id="crossroads" name="Crossroads Guardhouse" type="other"/>
     <namedarea id="charwoodh" name="Charwood" type="settlement"/>

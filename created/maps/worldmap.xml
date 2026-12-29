@@ -19,4 +19,13 @@
     <map id="abbey5" x="-19" y="59"/>
     <map id="abbey11" x="-6" y="45"/>
   </segment>
- </worldmap>
+  <segment id="senvareth_cave" x="-2" y="0">
+    <map id="senvareth_cave1" x="13" y="150"/>
+    <map id="senvareth_cave2" x="5" y="126"/>
+    <map id="senvareth_cave3" x="5" y="102"/>
+    <map id="senvareth_cave4" x="4" y="78"/>
+    <map id="senvareth_cave5" x="-1" y="54"/>
+    <map id="senvareth_cave6" x="-2" y="24"/>
+    <map id="senvareth_shrine" x="0" y="0"/>
+  </segment>
+</worldmap>

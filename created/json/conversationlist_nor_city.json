@@ -12067,7 +12067,7 @@
     },
     {
         "id":"rovethil_bargain_20",
-        "message":"I do. His memories have a name for it, too: Senvareth. If it goes back, I think that it might let go of what it took.",
+        "message":"I do. His memories have a name for that kind of stone, too: senvareth. He searched every record in Nor City, and never found another. If it goes back, I think that it might let go of what it took.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -12520,18 +12520,18 @@
     },
     {
         "id":"senvareth_shrine_empty",
-        "message":"A small stone shrine stands at the end of the cave. In the middle of it is a hollow, smooth and empty, as if something once rested there."
+        "message":"A dark stone shrine stands at the end of the cave. In the middle of it is a hollow, filled with a pale light, as if something once rested there."
     },
     {
         "id":"senvareth_shrine_missing",
-        "message":"This is the hollow that Rovethil described, but you don't have Senvareth with you. You need to go and get it, and bring it here."
+        "message":"A pale light fills the hollow in the shrine. This is the place that Rovethil described, but you don't have the senvareth stone with you. You need to go and get it, and bring it here."
     },
     {
         "id":"senvareth_shrine_10",
-        "message":"A small stone shrine stands at the end of the cave. The hollow in the middle of it is exactly the size of Senvareth.",
+        "message":"A dark stone shrine stands at the end of the cave. The hollow in the middle of it is filled with a pale light, and it is exactly the size of the senvareth stone.",
         "replies":[
             {
-                "text":"[Place Senvareth in the hollow.]",
+                "text":"[Place the senvareth stone in the hollow.]",
                 "nextPhraseID":"senvareth_shrine_20"
             },
             {
@@ -12599,7 +12599,7 @@
     },
     {
         "id":"senvareth_shrine_70",
-        "message":"Then there is only silence. Senvareth lies in its hollow, and it is nothing more than a beautiful stone.",
+        "message":"Then there is only silence. The pale light is gone, and purple flames burn in the braziers on either side of the shrine. The senvareth stone lies in its hollow, and it is nothing more than a beautiful stone.",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -12610,7 +12610,7 @@
     },
     {
         "id":"senvareth_shrine_done",
-        "message":"Senvareth lies in its hollow. You listen for a while, but the stone is silent."
+        "message":"The senvareth stone lies in its hollow, between the two purple flames. You listen for a while, but the stone is silent."
     },
     {
         "id":"aralon_villagers_return",
@@ -14389,7 +14389,7 @@
     },
     {
         "id":"aldevran_cured_50",
-        "message":"You have heard this voice before. It was the last one to leave Senvareth, and it was saying its own name.",
+        "message":"You have heard this voice before. It was the last one to leave the senvareth stone, and it was saying its own name.",
         "switchToNPC":"none",
         "replies":[
             {
