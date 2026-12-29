@@ -340,5 +340,18 @@
                 }
             }
         ]
+    },
+    {
+        "id":"nor_combat_helmet_dl",
+        "items":[
+            {
+                "itemID":"nor_combat_helmet",
+                "chance":"100",
+                "quantity":{
+                    "min":1,
+                    "max":1
+                }
+            }
+        ]
     }
 ]

@@ -694,5 +694,17 @@
         "displaytype":"quest",
         "category":"gem",
         "description":"A magnificent gem of extraordinary clarity, its deep violet surface catching the light in an almost unnatural manner. Despite its beauty, something about the stone feels strangely unsettling."
+    },
+    {
+        "id":"nor_combat_helmet",
+        "iconID":"items_armours:25",
+        "name":"Nor City combat helmet",
+        "hasManualPrice":0,
+        "baseMarketCost":485,
+        "category":"hd_mtl_li",
+        "equipEffect":{
+            "increaseAttackChance":4,
+            "increaseBlockChance":11
+        }
     }
 ]

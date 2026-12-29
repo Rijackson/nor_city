@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="6" height="8" tilewidth="32" tileheight="32" infinite="0" nextlayerid="10" nextobjectid="3">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="6" height="8" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="4">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -177,14 +177,22 @@
  <tileset firstgid="7353" name="map_window_2" tilewidth="32" tileheight="32" tilecount="128" columns="16">
   <image source="../drawable/map_window_2.png" width="512" height="256"/>
  </tileset>
+ <tileset firstgid="7481" name="map_items_japozero" tilewidth="32" tileheight="32" tilecount="592" columns="16">
+  <image source="../drawable/map_items_japozero.png" width="512" height="1184"/>
+ </tileset>
+ <layer id="10" name="Base" width="6" height="8">
+  <data encoding="base64" compression="zlib">
+   eJxjYKANuMFJI4PRAABcHwDi
+  </data>
+ </layer>
  <layer id="1" name="Ground" width="6" height="8">
   <data encoding="base64" compression="zlib">
-   eJy7y8nAcBcHDpKCYBgbJp4kBcEwNkz8BhTfRaKRxUFm3EAyGyaeJIWQT0ISR5Zn5cKOAQMAIH4=
+   eJy7y8nAcBcHDpKCYBgbJp4kBcEwNkz8BhSD2ILymOIgM24gmQ0TT5JCyCchiSPLs3JhxwC68x/N
   </data>
  </layer>
  <layer id="2" name="Objects" width="6" height="8">
   <data encoding="base64" compression="zlib">
-   eJxjYMANXIUZGNxkIGwYDQOzmSD0LCaEmKAYHsOAQBFJXhNJnyGSuCWSuCMB80AAAKkcA7g=
+   eJxjYMANXIUZGNxkIGwYDQOzmSD0LCaEmKAYgu0ojGmeIpK8JpI+QyRxSyRxRyRxXAAAyykEDA==
   </data>
  </layer>
  <layer id="3" name="Above" width="6" height="8">
@@ -192,17 +200,17 @@
    eJxjYMANHosxMHQzQdhdTKjiIKDJhKkeBpyFSRN3RBL/hCQOAuZo9iADAHmECGM=
   </data>
  </layer>
- <layer id="9" name="Top" width="6" height="8">
+ <layer id="4" name="Top" width="6" height="8">
   <data encoding="base64" compression="zlib">
    eJxjYKANcBMmTdwVhzghAABTvwEL
   </data>
  </layer>
- <layer id="4" name="Walkable" width="6" height="8" visible="0">
+ <layer id="5" name="Walkable" width="6" height="8" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcJFKGAZgbHRxZHlyxLFhAMhSHcg=
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="6" name="Mapevents">
   <object id="1" name="down" type="mapchange" x="32" y="96" width="32" height="32">
    <properties>
     <property name="map" value="nor_city_road_tower_interior"/>
@@ -215,8 +223,9 @@
     <property name="place" value="tower"/>
    </properties>
   </object>
+  <object id="3" name="nor_combat_helmet_dl" type="container" x="128" y="96" width="32" height="32"/>
  </objectgroup>
- <objectgroup id="6" name="Spawn"/>
- <objectgroup id="7" name="Keys"/>
- <objectgroup id="8" name="Replace"/>
+ <objectgroup id="7" name="Spawn"/>
+ <objectgroup id="8" name="Keys"/>
+ <objectgroup id="9" name="Replace"/>
 </map>
