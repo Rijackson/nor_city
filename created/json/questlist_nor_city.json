@@ -133,6 +133,10 @@
                 "logText":"411 = What Was Taken: PC lied to Aldevran and said they know nothing about his cure"
             },
             {
+                "progress":415,
+                "logText":"415 = What Was Taken: The PC learned that the people of Aralon left for Nor City due to Rovethil's condition."
+            },
+            {
                 "progress":420,
                 "logText":"420 = What Was Taken: Rovethil asked PC to bring his neighbors home in return for taking the stone"
             },
@@ -159,6 +163,10 @@
             {
                 "progress":480,
                 "logText":"480 = Tower SE - smell"
+            },
+            {
+                "progress":490,
+                "logText":"490 = PC has given the thirsty traveler a drink."
             }
         ]
     },

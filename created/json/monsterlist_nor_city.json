@@ -550,5 +550,12 @@
         "name":"Tavern patron",
         "iconID":"monsters_ld1:64",
         "monsterClass":"humanoid"
+    },
+    {
+        "id":"aralon_thirsty_traveler",
+        "name":"Thirsty traveler",
+        "iconID":"monsters_ld_edit:84",
+        "monsterClass":"humanoid",
+        "phraseID":"aralon_thirsty_traveler_selector"
     }
 ]

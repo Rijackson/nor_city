@@ -9834,6 +9834,13 @@
                 "text":"I'll remember that.",
                 "nextPhraseID":"serevainne_ask"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":415
+            }
         ]
     },
     {
@@ -10372,6 +10379,13 @@
             {
                 "text":"Tell me about the people in the stone.",
                 "nextPhraseID":"rovethil_90"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":415
             }
         ]
     },
@@ -11804,6 +11818,13 @@
             {
                 "text":"That's all for now. Goodbye.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":415
             }
         ]
     },
@@ -14510,5 +14531,301 @@
     {
         "id":"nor_city_road_tower_lookout_west",
         "message":"Far to the west, you can see the magnificent Sullengard Ravine. For a moment, your thoughts drift away to a much more peaceful place."
+    },
+    {
+        "id":"aralon_thirsty_traveler_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "nextPhraseID":"aralon_thirsty_traveler_villagers_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_10",
+        "message":"Where is the tavern keeper and for that matter, the rest of the people? I didn't see anyone.",
+        "replies":[
+            {
+                "text":"They left for Nor City.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_answer_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5
+                    }
+                ]
+            },
+            {
+                "text":"They left for Nor City.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_answer_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":415
+                    }
+                ]
+            },
+            {
+                "text":"I have no idea.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_no_answer_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":5,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":415,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_answer_10",
+        "message":"Why?",
+        "replies":[
+            {
+                "text":"That's not important.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_10"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_no_answer_10",
+        "message":"Well, I wouldn't expect an answer from you as you're just a child.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_10"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_10",
+        "message":"I'm thinking about going behind that counter right over there and helping myself to a drink. After all, who's here to stop me?",
+        "replies":[
+            {
+                "text":"That doesn't sound like a good idea to me.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_20"
+            },
+            {
+                "text":"Sounds like a good time. Go for it, but I won't stick around and watch you do it.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_20",
+        "message":"Then it's a good thing that I'm not you.",
+        "replies":[
+            {
+                "text":"Wait! I have a better idea.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_30",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"#various_beers",
+                        "value":1
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":490,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Good luck. I need to be on my way.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_30",
+        "message":"Make it quick, kid! I'm thirsty.",
+        "replies":[
+            {
+                "text":"Take one of mine. I have plenty.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_40"
+            },
+            {
+                "text":"Never mind.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_40",
+        "message":"What do you have?",
+        "replies":[
+            {
+                "text":"Take this Bandit's brew.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengrad_bandit_brew",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"You can have this Blackwater brew.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"bwm_brew",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Do you want this Brimhaven brew?",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"brv_brew",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"This one is gross. Here, this Dark Beer Sour is yours.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengard_dark_beer_sour",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"[While putting it down on the table] Take this Forest ale.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengard_forest_ale",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Take this mead.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"mead",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"How about some Mountain Top Juice to satisfy a craving?",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengard_mtn_tj",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"[You reluctantly place it down on the table] Here's one of my favorites: Southernhaze.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengrad_southernhaze",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I have a Spring Squeeze for you on this sunny day.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengard_spring_squeeze",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Take this Sullengard's Finest. Have you ever had one before?",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"sullengrad_finest",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_50",
+        "message":"Here, take these 50 gold coins. Coins I have plenty of. Drinks I do not.",
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"gold",
+                "value":50
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":490
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_villagers_10",
+        "message":"Thanks to the Shadow, the tavern keeper has arrived. Just in time too!",
+        "replies":[
+            {
+                "text":"You're welcome.",
+                "nextPhraseID":"X"
+            }
+        ]
     }
 ]
