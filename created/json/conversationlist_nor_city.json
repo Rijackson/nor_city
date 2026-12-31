@@ -10055,6 +10055,32 @@
         "replies":[
             {
                 "text":"Thank you, Serevainne.",
+                "nextPhraseID":"serevainne_cured_42"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_42",
+        "message":"This tower was never mine, you know. It belongs to Nor City. I found it empty, and nobody ever came to tell me to leave.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_cured_44"
+            }
+        ]
+    },
+    {
+        "id":"serevainne_cured_44",
+        "message":"I will only take what is mine. Once I am gone, come back and look around. If you find anything that you want, keep it. I won't tell them.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"What else is in here?",
+                "nextPhraseID":"serevainne_cured_46"
+            },
+            {
+                "text":"I'll do that.",
                 "nextPhraseID":"serevainne_cured_50"
             }
         ],
@@ -10077,13 +10103,24 @@
         ]
     },
     {
+        "id":"serevainne_cured_46",
+        "message":"I never found out. There is an opening behind my cabinet, and I put the cabinet there on my first night so that I didn't have to look into the dark. I will move it before I go.",
+        "switchToNPC":"mute_singer",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"serevainne_cured_50"
+            }
+        ]
+    },
+    {
         "id":"serevainne_cured_50",
-        "message":"Go and tell him. He has waited long enough.",
+        "message":"Now go and tell Rovethil. He has waited long enough.",
         "switchToNPC":"mute_singer"
     },
     {
         "id":"serevainne_packing",
-        "message":"I am only packing my pens. I don't think I will need so many of them now.",
+        "message":"I am only packing my pens. I don't think I will need so many of them now. Whatever I leave behind is yours, if you want it.",
         "switchToNPC":"mute_singer"
     },
     {
