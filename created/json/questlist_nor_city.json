@@ -177,7 +177,6 @@
     {
         "id":"thirsty_traveler_nondisplay",
         "name":"thirsty_traveler_nondisplay",
-        "showInLog":0,
         "stages":[
             {
                 "progress":10,

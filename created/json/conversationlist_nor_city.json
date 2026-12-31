@@ -9310,8 +9310,74 @@
                 "nextPhraseID":"dbg_teleport_prj_norcity_senvareth_cave"
             },
             {
+                "text":"Items",
+                "nextPhraseID":"dbg_prj_norcity_wwt_items"
+            },
+            {
                 "text":"Back",
                 "nextPhraseID":"dbg_prj"
+            }
+        ]
+    },
+    {
+        "id":"dbg_prj_norcity_wwt_items",
+        "message":"Thirsty traveler's drinks added.",
+        "replies":[
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg_prj_norcity_wwt"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengrad_bandit_brew",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"bwm_brew",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"brv_brew",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengard_dark_beer_sour",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengard_forest_ale",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"mead",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengard_mtn_tj",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengrad_southernhaze",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengard_spring_squeeze",
+                "value":1
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"sullengrad_finest",
+                "value":1
             }
         ]
     },
@@ -15750,6 +15816,58 @@
                 "rewardType":"questProgress",
                 "rewardID":"generous_gift",
                 "value":30
+            }
+        ]
+    },
+    {
+        "id":"dbg_prj_norcity_eoc",
+        "message":"***  Essence of a child  ***",
+        "replies":[
+            {
+                "text":"Hag Shack",
+                "nextPhraseID":"dbg_teleport_prj_norcity_hag_shack"
+            },
+            {
+                "text":"Hag's Cave",
+                "nextPhraseID":"dbg_teleport_prj_norcity_hag_cave"
+            },
+            {
+                "text":"Soldier Base Camp ",
+                "nextPhraseID":"dbg_teleport_prj_norcity_soldier_base_camp"
+            },
+            {
+                "text":"Back",
+                "nextPhraseID":"dbg_prj"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_hag_shack",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"entrance",
+                "mapName":"hags_shack"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_hag_cave",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"south",
+                "mapName":"hags_cav1"
+            }
+        ]
+    },
+    {
+        "id":"dbg_teleport_prj_norcity_soldier_base_camp",
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"south",
+                "mapName":"road_wild1"
             }
         ]
     }

@@ -4,20 +4,24 @@
         "message":"***  nor_city  ***",
         "replies":[
             {
-                "text":"Road closure",
-                "nextPhraseID":"dbg_teleport_prj_norcity_road_closure"
-            },
-            {
-                "text":"Tavern",
-                "nextPhraseID":"dbg_teleport_prj_norcity_tavern"
-            },
-            {
                 "text":"Aralon Village",
                 "nextPhraseID":"dbg_teleport_prj_norcity_aralon"
             },
             {
+                "text":"Drunken Goose",
+                "nextPhraseID":"dbg_teleport_prj_norcity_tavern"
+            },
+            {
+                "text":"Road closure",
+                "nextPhraseID":"dbg_teleport_prj_norcity_road_closure"
+            },
+            {
                 "text":"Bad Foundations",
                 "nextPhraseID":"dbg_prj_norcity_bad_foundations"
+            },
+            {
+                "text":"Essence of a child",
+                "nextPhraseID":"dbg_prj_norcity_eoc"
             },
             {
                 "text":"What Was Taken",
