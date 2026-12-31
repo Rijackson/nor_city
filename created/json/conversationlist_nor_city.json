@@ -14819,8 +14819,8 @@
                     },
                     {
                         "requireType":"questProgress",
-                        "requireID":"nor_city_road_nondisplay",
-                        "value":490,
+                        "requireID":"thirsty_traveler_nondisplay",
+                        "value":10,
                         "negate":true
                     }
                 ]
@@ -14851,7 +14851,7 @@
         "replies":[
             {
                 "text":"Take this Bandit's brew.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14862,7 +14862,7 @@
             },
             {
                 "text":"You can have this Blackwater brew.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_blackwater",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14873,7 +14873,7 @@
             },
             {
                 "text":"Do you want this Brimhaven brew?",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_brimhaven",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14884,7 +14884,7 @@
             },
             {
                 "text":"This one is gross. Here, this Dark Beer Sour is yours.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14895,7 +14895,7 @@
             },
             {
                 "text":"[While putting it down on the table] Take this Forest ale.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14906,7 +14906,7 @@
             },
             {
                 "text":"Take this mead.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_mead",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14917,7 +14917,7 @@
             },
             {
                 "text":"How about some Mountain Top Juice to satisfy a craving?",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14928,7 +14928,7 @@
             },
             {
                 "text":"[You reluctantly place it down on the table] Here's one of my favorites: Southernhaze.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14939,7 +14939,7 @@
             },
             {
                 "text":"I have a Spring Squeeze for you on this sunny day.",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14950,7 +14950,7 @@
             },
             {
                 "text":"Take this Sullengard's Finest. Have you ever had one before?",
-                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_50",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
                 "requires":[
                     {
                         "requireType":"inventoryRemove",
@@ -14962,18 +14962,71 @@
         ]
     },
     {
-        "id":"aralon_thirsty_traveler_no_villagers_drink_50",
-        "message":"Here, take these 50 gold coins. Coins I have plenty of. Drinks I do not.",
+        "id":"aralon_thirsty_traveler_no_villagers_drink_mead",
+        "message":"Here, take these 25 gold coins. Coins I have plenty of. Drinks I do not.",
         "rewards":[
             {
                 "rewardType":"giveItem",
                 "rewardID":"gold",
-                "value":50
+                "value":25
             },
             {
                 "rewardType":"questProgress",
-                "rewardID":"nor_city_road_nondisplay",
-                "value":490
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":10
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_brimhaven",
+        "message":"Brimhaven brew. It's no feast, but it's a lot better than mead. Thanks, kid.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":10
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":30
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_blackwater",
+        "message":"A Blackwater brew? That's a long way to carry a drink. You're tougher than you look, kid.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":10
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":40
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_drink_sullengard",
+        "message":"This is from Sullengard, isn't it? I haven't had one of these in years. You've made my whole journey worth it, kid.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":10
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"thirsty_traveler_nondisplay",
+                "value":50
             }
         ]
     },

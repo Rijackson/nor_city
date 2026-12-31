@@ -165,16 +165,43 @@
                 "logText":"480 = Tower SE - smell"
             },
             {
-                "progress":490,
-                "logText":"490 = PC has given the thirsty traveler a drink."
-            },
-            {
                 "progress":510,
                 "logText":"510 = A Generous Gift: PC knows that the stone is meant to be a gift"
             },
             {
                 "progress":520,
                 "logText":"520 = A Generous Gift: Rovethil told PC about the Robed Leader's visit"
+            }
+        ]
+    },
+    {
+        "id":"thirsty_traveler_nondisplay",
+        "name":"thirsty_traveler_nondisplay",
+        "showInLog":0,
+        "stages":[
+            {
+                "progress":10,
+                "logText":"10 = PC has given the thirsty traveler a drink."
+            },
+            {
+                "progress":20,
+                "logText":"20 = Gave mead",
+                "rewardExperience":100
+            },
+            {
+                "progress":30,
+                "logText":"30 = Gave Brimhaven brew",
+                "rewardExperience":400
+            },
+            {
+                "progress":40,
+                "logText":"40 = Gave Blackwater brew",
+                "rewardExperience":800
+            },
+            {
+                "progress":50,
+                "logText":"50 = Gave one of the Sullengard drinks",
+                "rewardExperience":2000
             }
         ]
     },
