@@ -2681,7 +2681,43 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"ravine_raid_last_shadow_25"
+            }
+        ]
+    },
+    {
+        "id":"ravine_raid_last_shadow_25",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"ravine_raid_last_shadow_26",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"ravine_raid_last_shadow_30"
+            }
+        ]
+    },
+    {
+        "id":"ravine_raid_last_shadow_26",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"ravine_raid_last_shadow_30"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_robed_leader_spawn",
+                "mapName":"aralon_tavern"
             }
         ]
     },
@@ -10084,6 +10120,28 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"gift_rovethil_selector",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":430
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":193
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"rovethil_home",
                 "requires":[
                     {
@@ -12657,6 +12715,19 @@
     },
     {
         "id":"aralon_villagers_return_10",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aralon_villagers_return_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"ravine_quest",
+                        "value":193
+                    }
+                ]
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"spawnAll",
@@ -12726,8 +12797,40 @@
         ]
     },
     {
+        "id":"aralon_villagers_return_20",
+        "rewards":[
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"aralon_robed_leader_spawn",
+                "mapName":"aralon_tavern"
+            }
+        ]
+    },
+    {
         "id":"othmaric_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_othmaric_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":30,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":450
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"othmaric_cured_done",
@@ -13348,6 +13451,25 @@
         "id":"othmaric_cured_40",
         "message":"So that was all it wanted. Thank you. I don't know what I will do now. But today, I would rather look at the garden.",
         "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Somebody wants the senvareth stone, and I can't let him have it. Could you make a copy?",
+                "nextPhraseID":"gift_othmaric_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -14825,6 +14947,719 @@
             {
                 "text":"You're welcome.",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_ready_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_again",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":5
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_10"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_10",
+        "message":"Fledgling. I hoped that it would be you.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"What are you doing here?",
+                "nextPhraseID":"gift_robe_20"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_20",
+        "message":"Half of Nor City has heard about the madman of Aralon, who never sleeps and talks to a purple stone. I went to see him. He sleeps very well now.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"What did you do to him?",
+                "nextPhraseID":"gift_robe_30"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_30",
+        "message":"I talked to him about his neighbors' children. He was quick to tell me that he gave the stone to a traveler of fifteen or so. I thought of you at once, fledgling.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"What do you want with it?",
+                "nextPhraseID":"gift_robe_40"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_40",
+        "message":"I want nothing to do with it. I'm being paid to bring it to someone in Nor City, and I'll pay you to bring it to me. Is it as purple as they say?",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"I don't have it.",
+                "nextPhraseID":"gift_robe_where"
+            },
+            {
+                "text":"That stone ruins whoever owns it.",
+                "nextPhraseID":"gift_robe_gift"
+            },
+            {
+                "text":"I'll bring it to you.",
+                "nextPhraseID":"gift_robe_accept"
+            },
+            {
+                "text":"No.",
+                "nextPhraseID":"gift_robe_refuse"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":5
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_where",
+        "message":"Then you know where it is. Or should I ask the sleepless man again?",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"That stone ruins whoever owns it.",
+                "nextPhraseID":"gift_robe_gift"
+            },
+            {
+                "text":"Leave him alone. I'll bring it to you.",
+                "nextPhraseID":"gift_robe_accept"
+            },
+            {
+                "text":"No.",
+                "nextPhraseID":"gift_robe_refuse"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_gift",
+        "message":"So I've heard. Why do you think that somebody wants to give it away as a gift?",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"I don't have it.",
+                "nextPhraseID":"gift_robe_where"
+            },
+            {
+                "text":"I'll bring it to you.",
+                "nextPhraseID":"gift_robe_accept"
+            },
+            {
+                "text":"No.",
+                "nextPhraseID":"gift_robe_refuse"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":510
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_accept",
+        "message":"I thought that you would. You were sensible the last time, too. Don't make me wait too long.",
+        "switchToNPC":"aralon_robed_leader",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_refuse",
+        "message":"Take your time, fledgling. The ale here is terrible, but I'm in no hurry.",
+        "switchToNPC":"aralon_robed_leader"
+    },
+    {
+        "id":"gift_robe_again",
+        "message":"Changed your mind, fledgling?",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"I don't have it.",
+                "nextPhraseID":"gift_robe_where"
+            },
+            {
+                "text":"That stone ruins whoever owns it.",
+                "nextPhraseID":"gift_robe_gift"
+            },
+            {
+                "text":"I'll bring it to you.",
+                "nextPhraseID":"gift_robe_accept"
+            },
+            {
+                "text":"No.",
+                "nextPhraseID":"gift_robe_refuse"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_10",
+        "message":"Well, fledgling?",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"I have it.",
+                "nextPhraseID":"gift_robe_ready_20",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"purple_sapphire",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Not yet.",
+                "nextPhraseID":"gift_robe_not_yet"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_not_yet",
+        "message":"Then go and get it. The ale isn't getting any better.",
+        "switchToNPC":"aralon_robed_leader"
+    },
+    {
+        "id":"gift_robe_ready_20",
+        "message":"You set the sapphire on the table. He doesn't reach for it.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_ready_30"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_30",
+        "message":"So that's it. It's smaller than the stories.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"You can pick it up, if you like.",
+                "nextPhraseID":"gift_robe_ready_40"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_40",
+        "message":"I have heard what happens to people who keep it. I don't intend to own it, not even for a moment.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_ready_50"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_50",
+        "message":"He drops a black cloth over the stone and folds it without touching it.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"And Rovethil?",
+                "nextPhraseID":"gift_robe_ready_60"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_60",
+        "message":"Who? I came here for a stone, and I have it.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"Then pay me.",
+                "nextPhraseID":"gift_robe_ready_70"
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_70",
+        "message":"The gold is from the one who hired me. The cloak is from me. You let me walk out of that ravine, fledgling, and I haven't forgotten it.",
+        "switchToNPC":"aralon_robed_leader",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_robe_ready_80",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"purple_sapphire",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"gift_robe_ready_80",
+        "message":"He puts the stone under his robe and walks out. Nobody in the tavern looks up until the door has closed.",
+        "switchToNPC":"none",
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"gold",
+                "value":1700
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"ravine_robe_cloak",
+                "value":1
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"aralon_robed_leader_spawn",
+                "mapName":"aralon_tavern"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":40
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_gone",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_careful",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":30
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_waiting",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_back",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":520
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":5
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_first"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_10",
+        "message":"Rovethil gets up when he sees you, then sits down again.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_20"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_20",
+        "message":"You've met him, then. I can see it in your face. I told him about you. I'm sorry.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Did he hurt you?",
+                "nextPhraseID":"gift_rovethil_hurt"
+            },
+            {
+                "text":"Why did you tell him?",
+                "nextPhraseID":"gift_rovethil_why"
+            },
+            {
+                "text":"He wants the stone. I told him that I would bring it.",
+                "nextPhraseID":"gift_rovethil_plan_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"I have to go.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":520
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_first",
+        "message":"I'm glad you came. A man in a black robe was here, asking about the stone. I told him that I gave it to you. I didn't tell him about the shrine. He is waiting in the tavern.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Did he hurt you?",
+                "nextPhraseID":"gift_rovethil_hurt"
+            },
+            {
+                "text":"Why did you tell him?",
+                "nextPhraseID":"gift_rovethil_why"
+            },
+            {
+                "text":"I'll go and talk to him.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":520
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_back",
+        "message":"Is he still in the tavern? I haven't dared to go and look.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"He wants the stone. I told him that I would bring it.",
+                "nextPhraseID":"gift_rovethil_plan_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"Did he hurt you?",
+                "nextPhraseID":"gift_rovethil_hurt"
+            },
+            {
+                "text":"Why did you tell him?",
+                "nextPhraseID":"gift_rovethil_why"
+            },
+            {
+                "text":"I've met Aldevran. He has all of his memories back.",
+                "nextPhraseID":"rovethil_aldevran_well",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"what_was_taken",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"I have to go.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_hurt",
+        "message":"No. He only talked about my neighbors' children. He knew all of their names, and which houses they sleep in.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Why did you tell him?",
+                "nextPhraseID":"gift_rovethil_why"
+            },
+            {
+                "text":"He wants the stone. I told him that I would bring it.",
+                "nextPhraseID":"gift_rovethil_plan_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"I have to go.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_why",
+        "message":"He knew the children's names. I had to give him something, so I gave him the part that couldn't lead him to the shrine.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"Did he hurt you?",
+                "nextPhraseID":"gift_rovethil_hurt"
+            },
+            {
+                "text":"He wants the stone. I told him that I would bring it.",
+                "nextPhraseID":"gift_rovethil_plan_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"generous_gift",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"I have to go.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_10",
+        "message":"You can't take it back out of there. It would all begin again, with somebody else.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I know. That's what he's being paid for. It's meant to be a gift.",
+                "nextPhraseID":"gift_rovethil_plan_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":510
+                    }
+                ]
+            },
+            {
+                "text":"I know. But he won't leave without something.",
+                "nextPhraseID":"gift_rovethil_plan_40"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_20",
+        "message":"A gift.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_plan_30"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_30",
+        "message":"He looks toward the corner where the stone used to lie.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_rovethil_plan_40"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_40",
+        "message":"Has he ever seen it?",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"No. He asked me whether it's as purple as they say.",
+                "nextPhraseID":"gift_rovethil_plan_50"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_50",
+        "message":"Then any purple stone would do, if it were fine enough.",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"I know a gem cutter. Othmaric, the man you heard in the dark.",
+                "nextPhraseID":"gift_rovethil_plan_60"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_plan_60",
+        "message":"The one who never lit a lamp? Then he can see again. Go and ask him. And please, be careful with that man.",
+        "switchToNPC":"sleepless_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_waiting",
+        "message":"He is still in the tavern. Go and ask Othmaric, before he comes back here.",
+        "switchToNPC":"sleepless_man"
+    },
+    {
+        "id":"gift_rovethil_careful",
+        "message":"Please, be careful with that man. I won't rest until he is gone.",
+        "switchToNPC":"sleepless_man"
+    },
+    {
+        "id":"gift_rovethil_gone",
+        "message":"Is he still in the tavern?",
+        "switchToNPC":"sleepless_man",
+        "replies":[
+            {
+                "text":"He's gone. He left with one of Othmaric's sapphires.",
+                "nextPhraseID":"gift_rovethil_gone_20"
+            }
+        ]
+    },
+    {
+        "id":"gift_rovethil_gone_20",
+        "message":"And he never knew the difference? Then I will sleep tonight. I'm still not used to saying that.",
+        "switchToNPC":"sleepless_man",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":50
+            }
+        ]
+    },
+    {
+        "id":"gift_othmaric_10",
+        "message":"It's you. Come in, the light is good today.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Somebody wants the senvareth stone, and I can't let him have it. Could you make a copy?",
+                "nextPhraseID":"gift_othmaric_20"
+            },
+            {
+                "text":"I only came to say hello.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"gift_othmaric_20",
+        "message":"With what? I have no wheel and no tools, only a table and a bed. But you may not need a copy. Has this man ever seen the stone?",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"No. He only knows that it's purple.",
+                "nextPhraseID":"gift_othmaric_30"
+            }
+        ]
+    },
+    {
+        "id":"gift_othmaric_30",
+        "message":"Othmaric reaches under his bed and brings out a small box.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"gift_othmaric_40"
+            }
+        ]
+    },
+    {
+        "id":"gift_othmaric_40",
+        "message":"A purple sapphire. It was the last stone that I finished before I lost my sight. I could never bring myself to sell something that I couldn't see.",
+        "switchToNPC":"blind_man",
+        "replies":[
+            {
+                "text":"Will it fool him?",
+                "nextPhraseID":"gift_othmaric_50"
+            }
+        ]
+    },
+    {
+        "id":"gift_othmaric_50",
+        "message":"It wouldn't fool me. But I have held the real one, and he hasn't. None of the people in this would ever know the difference. Take it. I have the garden to look at now.",
+        "switchToNPC":"blind_man",
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"purple_sapphire",
+                "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"generous_gift",
+                "value":30
             }
         ]
     }

@@ -706,5 +706,37 @@
             "increaseAttackChance":4,
             "increaseBlockChance":11
         }
+    },
+    {
+        "id":"purple_sapphire",
+        "iconID":"items_japozero:340",
+        "name":"Purple sapphire",
+        "displaytype":"quest",
+        "category":"gem",
+        "description":"The last stone that Othmaric finished before he lost his sight. It's beautiful, and there is nothing unsettling about it."
+    },
+    {
+        "id":"ravine_robe_cloak",
+        "iconID":"items_tometik2:8",
+        "name":"Black-robed cloak",
+        "displaytype":"extraordinary",
+        "category":"bdy_clth",
+        "description":"It's plain and black, and people look away from it.",
+        "equipEffect":{
+            "increaseMaxHP":8,
+            "increaseMoveCost":-1,
+            "increaseAttackChance":7,
+            "increaseBlockChance":17
+        },
+        "hitReceivedEffect":{
+            "conditionsTarget":[
+                {
+                    "condition":"fear",
+                    "magnitude":1,
+                    "duration":3,
+                    "chance":"15"
+                }
+            ]
+        }
     }
 ]

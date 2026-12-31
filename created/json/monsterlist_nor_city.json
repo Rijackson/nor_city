@@ -557,5 +557,13 @@
         "iconID":"monsters_ld_edit:84",
         "monsterClass":"humanoid",
         "phraseID":"aralon_thirsty_traveler_selector"
+    },
+    {
+        "id":"aralon_robed_leader",
+        "name":"Robed Leader",
+        "iconID":"monsters_ld1:138",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "phraseID":"gift_robe_selector"
     }
 ]

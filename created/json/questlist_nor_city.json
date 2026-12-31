@@ -167,6 +167,14 @@
             {
                 "progress":490,
                 "logText":"490 = PC has given the thirsty traveler a drink."
+            },
+            {
+                "progress":510,
+                "logText":"510 = A Generous Gift: PC knows that the stone is meant to be a gift"
+            },
+            {
+                "progress":520,
+                "logText":"520 = A Generous Gift: Rovethil told PC about the Robed Leader's visit"
             }
         ]
     },
@@ -460,6 +468,42 @@
                 "progress":95,
                 "logText":"Aldevran, a man in Nor City, suddenly has all of his memories back, and has no idea why. I think I know. It happened when I returned the senvareth stone.",
                 "rewardExperience":2500
+            }
+        ]
+    },
+    {
+        "id":"generous_gift",
+        "name":"A Generous Gift",
+        "showInLog":1,
+        "stages":[
+            {
+                "progress":5,
+                "logText":"The robed man I once let go is in the Aralon tavern. He thinks that I have the senvareth stone, and offered to pay me for it."
+            },
+            {
+                "progress":10,
+                "logText":"I told the robed man that I would bring him the stone. I should talk to Rovethil about this first."
+            },
+            {
+                "progress":20,
+                "logText":"The robed man has never seen the senvareth stone, so another fine purple stone might fool him. Othmaric was a gem cutter, and may be able to help.",
+                "rewardExperience":500
+            },
+            {
+                "progress":30,
+                "logText":"Othmaric gave me a purple sapphire. I should take it to the robed man in the Aralon tavern.",
+                "rewardExperience":1000
+            },
+            {
+                "progress":40,
+                "logText":"The robed man paid me for the sapphire and left. He believes that it is the senvareth stone. I should tell Rovethil that he is gone.",
+                "rewardExperience":2500
+            },
+            {
+                "progress":50,
+                "logText":"I told Rovethil that the robed man is gone. The senvareth stone is still in its shrine.",
+                "rewardExperience":1000,
+                "finishesQuest":1
             }
         ]
     }
