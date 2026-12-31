@@ -697,7 +697,7 @@
     },
     {
         "id":"nor_combat_helmet",
-        "iconID":"items_armours:25",
+        "iconID":"items_japozero:100",
         "name":"Nor City combat helmet",
         "hasManualPrice":0,
         "baseMarketCost":485,
