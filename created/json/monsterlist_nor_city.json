@@ -88,7 +88,8 @@
         "name":"Dirhan",
         "iconID":"monsters_tometik1:86",
         "monsterClass":"humanoid",
-        "phraseID":"dirhan_0_0"
+        "phraseID":"dirhan_0_0",
+        "droplistID":"dirhan"
     },
     {
         "id":"guard_road_3",

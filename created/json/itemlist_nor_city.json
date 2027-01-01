@@ -738,5 +738,20 @@
                 }
             ]
         }
+    },
+    {
+        "id":"shoes_critical",
+        "iconID":"items_omi2:9",
+        "name":"Assassin's shoes",
+        "displaytype":"rare",
+        "hasManualPrice":1,
+        "baseMarketCost":1500,
+        "category":"feet_clth",
+        "description":"Ideal for slipping in close and striking where it hurts. They offer little protection if you are noticed.",
+        "equipEffect":{
+            "increaseAttackChance":-5,
+            "increaseCriticalSkill":6,
+            "increaseBlockChance":2
+        }
     }
 ]
