@@ -272,12 +272,12 @@
  </tileset>
  <layer id="1" name="Base" width="26" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFtAJ3OVExLe3BxqYloJU96ObSKuywmUkre9Djh15xNFjA5RHm31Ew8ICeZS4x8vTM86TaRYx6apTL2MpCfOqGclkJAGJyHoM=
+   eJxjYBgFtAJ3OVExLe3BxqYloJU96ObSKuywmUkre9Djh15xNFjA5RHm31GAH9A6/dO7zCVGnp55nlS7iFEPU0NJnYatLMSnbiiXlQBObyIb
   </data>
  </layer>
  <layer id="2" name="Ground" width="26" height="23">
   <data encoding="base64" compression="zlib">
-   eJy9lb0KwkAQhIOKGO3v9P07n8FXUAvrEMVCW7XTxlviwWSy92P8CXwgZtY5boZ1MyiKTYI9kdJvHbuyYZ2h9zNXIjXb12c0bPMrn7spirlteJj07CHDh7OQmYX7/apsMO5zHclMznVL+GhZyIz3EMbO5xLJDO8s5sNZnE3bx7zuLpRZrg9qBPYRTqar+9Rn6s5f2va9zWx/H585alaDOKitM3x8/tgTrVPcQ9RfoAtHE/aRLPEcWqe4hzl3xz48I3CnEE3f1+dd/unDfeK+LYlQr7CH/L3WJ61vCPYtdD68h/ql89n5vav1DcG+xc6H/RQd7txK0fN7ebRupXLlHcV6fp/aY5qPtgtZX9ru/o/tMc2Hd6E8vEOlP/JMbIN4aDtNmwvxzf/1XJ4/BdGw
+   eJy9VTGOwkAQiwAhAv0E/t/dG/jCQUGNAqKANtBBczvKruSY2eySAyJZQYknXo0tsxkVxSaBAyHF3zrsyha/GfwwcyWkZofqTMZdfErnLkWxrFo8JD17zNBhL3Rm5b6/L1uI+133eKbnuiV0LC90Jmgopk6n6fEMd9anw15cpKsjfncxz3J1kKNgHcVZnnn/1Zm785dVd2+LarhO8Bw561E/kFtn6AT/MSdWpjiHyG8gCyeJ66iXeA4rU5zDnN2xDs8oOFMIiz9U51V8U4fzxHn7IcRyhTnk55ynu9h5Q2DeYufDPdSep96J71ztRStvCMxbrBdRp/E87Ny9wef3elnZSvnKHcV8fp/qMUvH6kLmhw6b+j5L9Zilw12oF3eo5mfmvz33d6vTrLkY3vm/nos/cE7Pyw==
   </data>
  </layer>
  <layer id="3" name="Objects" width="26" height="23">

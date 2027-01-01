@@ -272,12 +272,12 @@
  </tileset>
  <layer id="1" name="Base" width="31" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFo2AUUAPc5UTF9LYXH7hMI/fQ058jBQxEGoLZi+6GgQL0zj/I7NE0PXwBetwOdHyTazep5flg8/dQAgA1tRdJ
+   eJxjYKAfuMsJwQMBBtLuUTAyACyN0TutEWPfZRq5Z6jkqaFU7lArDZFqDrI6Su2nNC9Qy25S7aKmv+kNRus4wgA9fAY6zMi1m9TyfLD5eygBAAAmKw0=
   </data>
  </layer>
  <layer id="2" name="Ground" width="31" height="23">
   <data encoding="base64" compression="zlib">
-   eJy9lsEOgjAMhhc0Jov3oe9/8xl8BeTg2SDxoFfhphchsFD+tN1GDIcmZnT9Rv26cMmMuawQZRdXO0SxEjOGfYdYi92vNxAxfUk5a62wt5t5hPpSB86Kua3C9uuxfWkz+ayY32Z67RAb+5KS/3HGHPIpUtn4PDa/5x473s1Ogf/Pw81rSY6msl9uzuXY2vzVwD5nQ9C1Sjmrz/ehzV+lOPoenS6Z9Yrs4WpJM1lCHclR3xef7/35umkfnglnBGcS+yT5TNnUITfyuT04I9xMhnxCNjr0dGk1JJ9i2Ja89677vc/T2eiN5Cf1tPflBMH5H8PGZ5yf2h3bCJ4XQn2NzflJ8zl/OM+XsDk/aT7ek5LnS9laPjoueR5ic/d5iG3hvSXP/R50EO9tzmkpX5qB0N0trYe+s/79DfcDRqQ1KA==
+   eJy9lj1uwzAMhQU3COJ2l1L0/kvP0Cs4GTIXbtAhXRNvzVITsmD6lT920CbAGyJTejT1kfCuCmF3B+17PacQTjGE5k6e3HvTez+l394foP/wPtRZDaxfQHPqsiTXo+G9epjKq8vRyRVjO8O7rM+tS1fpuWJ8V9lne95YlyXx3z3b2zRqqTc+nxtPvtRb7/UovJ/POD1LY3Sp91ec+kreWg8go6S3KouvtUauJb5I6z+qUWsweh6Y3gvrLdvDc8IewZ6ks4gDupuzwWipS8m18HON4z7MCXsEe5LOot865T0az9ybMxQHf2kP9ojUk3XKZ7wMc9fiiuKRoVPU91hs0h09puzvndGwXIvv2slX8y7cbOGdkU/OKfHyCpL4n+NN/zfMV+LTmrEXhXPOpeXNJfHJ4yV+JM5v8Zb45PE4JzXOb/W24pFxjXPPW5rnnncN761xXvYggzi3Jaa1eK0HvNmtrXvfWX/9DfcDkZAouQ==
   </data>
  </layer>
  <layer id="3" name="Objects" width="31" height="23">
@@ -285,7 +285,7 @@
    eJxjYBg8wJiJcjPMqGDGKBicwIbIuGVlpp6dMLN+CJJm7ych3OqYhImz+yceM7ABfG7cixR2u0nMI29IdAe5YCWSu1YTcCMobEj1x0ABbPGNnFaYmTHFQXqYqZSOsZlPij5cbqUUMOLIB9jSMbF5BhlwAPVYkKEPBLDlX1LzIyXpEz2/7iVgFnK6oSUg1XxLHO7GJU4pIDV96gljT+fYgBCJfselnpi6BAZwhTd6ejAiM94lhCH5BAQM0MwglOYIuWkgAC3qBABnPxfI
   </data>
  </layer>
- <layer id="4" name="Above" width="31" height="23">
+ <layer id="4" name="Above" width="31" height="23" visible="0">
   <data encoding="base64" compression="zlib">
    eJxjYKAfeCxGR8uGgN30cBM17f5Mgh6QWnLtxiaPTw+6HIj/iYp24zILm3pS1JIqT6n6gbQbX9qhtd241ONKoyBxXO6llt240iglaZdY9eSYjy9dEzJLQ5g09ZSCgcpH+Mo8WgN86QaXenwAPf3TM/9iK8/pZTd6GJJitxKBdD6UyvehCEhpn5ACACEaQ7w=
   </data>
