@@ -12312,7 +12312,7 @@
     },
     {
         "id":"rovethil_bargain_60",
-        "message":"Then I ask for one thing in return. When this is over, bring my neighbors home. I would like to hear them arguing about the children playing on their property again.",
+        "message":"Then I ask for one thing in return. When this is over, bring my neighbors home from Nor City. I would like to hear them arguing about the children playing on their property again.",
         "switchToNPC":"sleepless_man",
         "replies":[
             {
@@ -12329,6 +12329,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"nor_city_road_nondisplay",
                 "value":420
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":415
             }
         ]
     },
