@@ -12717,11 +12717,39 @@
     },
     {
         "id":"senvareth_shrine_empty",
-        "message":"A dark stone shrine stands at the end of the cave. In the middle of it is a hollow, filled with a pale light, as if something once rested there."
+        "message":"A dark stone shrine stands at the end of the cave. In the middle of it is a hollow, filled with a pale light, as if something once rested there.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_shrine_digging",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"senvareth_shrine_missing",
-        "message":"A pale light fills the hollow in the shrine. This is the place that Rovethil described, but you don't have the senvareth stone with you. You need to go and get it, and bring it here."
+        "message":"A pale light fills the hollow in the shrine. This is the place that Rovethil described, but you don't have the senvareth stone with you. You need to go and get it, and bring it here.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_shrine_digging",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"senvareth_shrine_10",
@@ -12797,17 +12825,373 @@
     {
         "id":"senvareth_shrine_70",
         "message":"Then there is only silence. The pale light is gone, and purple flames burn in the braziers on either side of the shrine. The senvareth stone lies in its hollow, and it is nothing more than a beautiful stone.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_shrine_80",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"what_was_taken",
                 "value":70
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":10
             }
         ]
     },
     {
         "id":"senvareth_shrine_done",
         "message":"The senvareth stone lies in its hollow, between the two purple flames. You listen for a while, but the stone is silent."
+    },
+    {
+        "id":"senvareth_digger_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_leaving",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_10"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_leaving",
+        "message":"The digger isn't listening to you anymore.",
+        "switchToNPC":"none"
+    },
+    {
+        "id":"senvareth_digger_10",
+        "message":"Find your own hole! This one is mine.",
+        "switchToNPC":"senvareth_digger",
+        "replies":[
+            {
+                "text":"What are you digging for?",
+                "nextPhraseID":"senvareth_digger_20"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_20",
+        "message":"There's a shrine on the other side of this wall, and a light shines out of it day and night. I couldn't get to it from the front, so I'm going in from the back.",
+        "switchToNPC":"senvareth_digger",
+        "replies":[
+            {
+                "text":"What do you think is in there?",
+                "nextPhraseID":"senvareth_digger_30"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_30",
+        "message":"Whatever makes that light. Anything that shines like that must be worth a fortune.",
+        "switchToNPC":"senvareth_digger",
+        "replies":[
+            {
+                "text":"But we're behind the shrine now, and it's dark in here.",
+                "nextPhraseID":"senvareth_digger_40"
+            },
+            {
+                "text":"Good luck with that.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_40",
+        "message":"Of course it's dark. The light is on the...",
+        "switchToNPC":"senvareth_digger",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_50"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_50",
+        "message":"The digger looks at the wall, then slowly around the dark room.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_60"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_60",
+        "message":"Then where is it coming from?",
+        "switchToNPC":"senvareth_digger",
+        "replies":[
+            {
+                "text":"I don't know.",
+                "nextPhraseID":"senvareth_digger_70"
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_70",
+        "message":"Keep the hole. Keep the shovel, too. I'm leaving.",
+        "switchToNPC":"senvareth_digger",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":10
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":20
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":30,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":40,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":40
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"senvareth_digger_flee_6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":60
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"senvareth_digger_nondisplay",
+                        "value":70,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_1",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"senvareth_digger_flee1_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_2",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_flee1_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"senvareth_digger_flee2_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":30
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_3",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_flee2_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"senvareth_digger_flee3_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":40
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_4",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_flee3_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"senvareth_digger_flee4_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":50
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_5",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_flee4_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"senvareth_digger_flee5_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":60
+            }
+        ]
+    },
+    {
+        "id":"senvareth_digger_flee_6",
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"senvareth_digger_flee5_spawn",
+                "mapName":"senvareth_shrine"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"senvareth_digger_nondisplay",
+                "value":70
+            }
+        ]
+    },
+    {
+        "id":"senvareth_shrine_digging",
+        "message":"From somewhere behind the wall comes the sound of digging."
+    },
+    {
+        "id":"senvareth_shrine_80",
+        "message":"Purple light flashes through the cracks in the wall. Behind it, somebody screams and drops a shovel."
     },
     {
         "id":"aralon_villagers_return",

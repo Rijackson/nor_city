@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="17" height="23" tilewidth="32" tileheight="32" infinite="0" nextlayerid="13" nextobjectid="5">
+<map version="1.8" tiledversion="1.8.4" orientation="orthogonal" renderorder="right-down" width="17" height="23" tilewidth="32" tileheight="32" infinite="0" nextlayerid="14" nextobjectid="15">
  <tileset firstgid="1" name="map_bed_1" tilewidth="32" tileheight="32" tilecount="160" columns="16">
   <image source="../drawable/map_bed_1.png" width="512" height="320"/>
  </tileset>
@@ -272,12 +272,12 @@
  </tileset>
  <layer id="1" name="Base" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFtASXOQfaBcMT3CUQroTkB5sZuNThkyPWLmL1D7QZyHmFWu5AV09KeOKyk1T96HaTq59aZhALAGIPHK0=
+   eJxjYBgFtASXOamrbhRAwF0C4UVIfrCZgUsdPjli7SJW/0CbgZwHqOUOdPWkhCcuO0nVj243ufqpZQaxAABRch2J
   </data>
  </layer>
  <layer id="2" name="Ground" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJzNlDEOwjAMRaNSVaTd4/vfgytQBmYEFUO7Fi6ALTVSZMXJBzF0eEsU/1jf3xkb58aNiXkB3JOalAvzZtpDnZXvnQ2Nq8fZs4bwDLhGrj5yAijVP77Ami2SjUjOjwnMRkTnLOZLvFrY15u3mTffdc7SuaIaer7/1ujJOU/5+o7PB6prlHqZg53VvWjoXUE1clkt+ar9RHZO9xII2zmdXelF3j+S/V/UNPqk/181kH9L+ABSBjOR
+   eJzNlDsOAjEMRC1AiCx9fAMOwPm5AktBjWBFAS1wAWxBJMvKZxZRbPGayDOx7En6GVH/ZRCeAGejsRyEl7CYt3lI3b7gcQw4U/ZQthtMr3U5fWIHUNNfRlDaLZKNRG4eA5iNhM9ZypfO6x6JTqHMLX7qfM7sXlEPv99/e3RMFDivX8r5mtsetV5sD1P1UK5xvEcuq7W5+nkib873Ehl7cz672ovev+Lyf9Hy6Ez/v3og/5byBvrzMmw=
   </data>
  </layer>
  <layer id="3" name="Objects" width="17" height="23">
@@ -287,12 +287,12 @@
  </layer>
  <layer id="4" name="Above" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYEAFj8UYKAKfxSg3A6T/ExXMoBRQw4zhBKgZpmWC2OVxicMANdNXIAG7gvDIUzt9LcFhFy5xbGZswaEWlzg2M8gF1M4rDQrYxSfiEB8K4PMgCWdizQAADIca1A==
+   eJxjYEAFj8UYGIzUIPi9KkTsripCDITxgc9ixJmBzxyQ/k9UMANZ3VuQGUD6HZIZt4HsO6rEm4ENg8x9h8cMECBkBqEwHSwAFB7UMqNMELs8LnEYgKUvSt0ASl+BBOwKwiNPzbAAgSU47MIljs2MLTjU4hLHZga5gBpmIIMGBeziE3GIDwXweZCEM7FmAACAwTTv
   </data>
  </layer>
  <layer id="5" name="Top" width="17" height="23">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFo2AUjIJRMApQAQAGHAAB
+   eJxjYEAFRmoMFAGQfnQzPEg0E5sZUWSYQSmghhmjYBSMglEwFAEAl2QDVw==
   </data>
  </layer>
  <layer id="6" name="Walkable" width="17" height="23" visible="0">
@@ -307,7 +307,12 @@
  </layer>
  <layer id="8" name="Above_restored" width="17" height="23" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFo4D+oFyQNPFRMApGAX0BANenARE=
+   eJxjYBi5wEgNggfajJEIygVJEx8Fo2AU0BcAALH4AnE=
+  </data>
+ </layer>
+ <layer id="13" name="Top_restored" width="17" height="23" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFxAAvNQYGbyTso0a6GTFAPbFIOI4MM0bBKBgFo4AeAADMfgTF
   </data>
  </layer>
  <objectgroup id="9" name="Mapevents">
@@ -323,8 +328,55 @@
     <property name="place" value="underground"/>
    </properties>
   </object>
+  <object id="5" name="senvareth_digger_flee" type="script" x="96" y="32" width="352" height="160">
+   <properties>
+    <property name="when" value="always"/>
+   </properties>
+  </object>
+  <object id="6" name="senvareth_digger_flee" type="script" x="64" y="320" width="416" height="384">
+   <properties>
+    <property name="when" value="always"/>
+   </properties>
+  </object>
  </objectgroup>
- <objectgroup id="10" name="Spawn"/>
+ <objectgroup id="10" name="Spawn">
+  <object id="7" name="senvareth_digger_spawn" type="spawn" x="384" y="128" width="32" height="32">
+   <properties>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+  <object id="8" name="senvareth_digger_flee1_spawn" type="spawn" x="352" y="96" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+  <object id="9" name="senvareth_digger_flee2_spawn" type="spawn" x="320" y="64" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+  <object id="10" name="senvareth_digger_flee3_spawn" type="spawn" x="288" y="64" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+  <object id="11" name="senvareth_digger_flee4_spawn" type="spawn" x="256" y="32" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+  <object id="12" name="senvareth_digger_flee5_spawn" type="spawn" x="256" y="0" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="ignoreAreas" value="true"/>
+    <property name="spawngroup" value="senvareth_digger"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup id="11" name="Keys">
   <object id="3" name="senvareth_shrine" type="key" x="224" y="320" width="96" height="32">
    <properties>
@@ -341,6 +393,22 @@
    <properties>
     <property name="Above" value="Above_restored"/>
     <property name="Objects" value="Objects_restored"/>
+    <property name="requireId" value="what_was_taken"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="70"/>
+   </properties>
+  </object>
+  <object id="13" name="digger_lantern_out" type="replace" x="384" y="96" width="64" height="64">
+   <properties>
+    <property name="Above" value="Above_restored"/>
+    <property name="requireId" value="senvareth_digger_nondisplay"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="70"/>
+   </properties>
+  </object>
+  <object id="14" name="shrine_glow_behind" type="replace" x="192" y="128" width="160" height="64">
+   <properties>
+    <property name="Top" value="Top_restored"/>
     <property name="requireId" value="what_was_taken"/>
     <property name="requireType" value="questProgress"/>
     <property name="requireValue" value="70"/>

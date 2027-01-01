@@ -453,6 +453,13 @@
         "phraseID":"rovethil_selector"
     },
     {
+        "id":"senvareth_digger",
+        "name":"Digger",
+        "iconID":"monsters_ld1:118",
+        "monsterClass":"humanoid",
+        "phraseID":"senvareth_digger_selector"
+    },
+    {
         "id":"blind_man",
         "name":"Othmaric",
         "iconID":"monsters_ld1:123",

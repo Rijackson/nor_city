@@ -209,6 +209,40 @@
         ]
     },
     {
+        "id":"senvareth_digger_nondisplay",
+        "name":"senvareth_digger_nondisplay",
+        "stages":[
+            {
+                "progress":10,
+                "logText":"10 = The digger behind the shrine has been scared away, and starts to run for the rope"
+            },
+            {
+                "progress":20,
+                "logText":"20 = The digger is running: tile 1 of 5"
+            },
+            {
+                "progress":30,
+                "logText":"30 = The digger is running: tile 2 of 5"
+            },
+            {
+                "progress":40,
+                "logText":"40 = The digger is running: tile 3 of 5"
+            },
+            {
+                "progress":50,
+                "logText":"50 = The digger is running: tile 4 of 5"
+            },
+            {
+                "progress":60,
+                "logText":"60 = The digger is running: tile 5 of 5"
+            },
+            {
+                "progress":70,
+                "logText":"70 = The digger has climbed the rope and is gone"
+            }
+        ]
+    },
+    {
         "id":"essence_child",
         "name":"Essence of a child",
         "showInLog":1,
