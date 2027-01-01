@@ -1356,6 +1356,16 @@
         ]
     },
     {
+        "id":"drunken_goose_visited",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"nor_city_road_nondisplay",
+                "value":530
+            }
+        ]
+    },
+    {
         "id":"dirhan_0_0",
         "replies":[
             {
@@ -14866,6 +14876,84 @@
         "message":"I'm thinking about going behind that counter right over there and helping myself to a drink. After all, who's here to stop me?",
         "replies":[
             {
+                "text":"Why don't you go to the Drunken Goose? It isn't far from here.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_goose_10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":530
+                    }
+                ]
+            },
+            {
+                "text":"That doesn't sound like a good idea to me.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_20"
+            },
+            {
+                "text":"Sounds like a good time. Go for it, but I won't stick around and watch you do it.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_goose_10",
+        "message":"The Drunken Goose? Have you seen what they charge, kid? The bed, the venison, the wine, all of it is for people with heavier purses than mine. The rest of us stop here.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_goose_20"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_goose_20",
+        "message":"And then there's Ceckapus. I only went in to look at the prices, and he had asked me eleven questions before I reached the counter.",
+        "replies":[
+            {
+                "text":"I've met him. He asked me a few, too.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_goose_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":295
+                    }
+                ]
+            },
+            {
+                "text":"I haven't talked to him.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_goose_not_met",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"nor_city_road_nondisplay",
+                        "value":295,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_goose_met",
+        "message":"A few? Then you got off lightly. So it's this tavern or nothing, and that counter isn't going to serve itself.",
+        "replies":[
+            {
+                "text":"That doesn't sound like a good idea to me.",
+                "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_20"
+            },
+            {
+                "text":"Sounds like a good time. Go for it, but I won't stick around and watch you do it.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"aralon_thirsty_traveler_no_villagers_goose_not_met",
+        "message":"Then you're lucky, kid. Keep it that way. So it's this tavern or nothing, and that counter isn't going to serve itself.",
+        "replies":[
+            {
                 "text":"That doesn't sound like a good idea to me.",
                 "nextPhraseID":"aralon_thirsty_traveler_no_villagers_drink_20"
             },
@@ -15034,7 +15122,7 @@
     },
     {
         "id":"aralon_thirsty_traveler_no_villagers_drink_mead",
-        "message":"Here, take these 25 gold coins. Coins I have plenty of. Drinks I do not.",
+        "message":"Here, take these 25 gold coins. I may not have much, but I pay for what I drink.",
         "rewards":[
             {
                 "rewardType":"giveItem",

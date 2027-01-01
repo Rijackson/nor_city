@@ -171,6 +171,10 @@
             {
                 "progress":520,
                 "logText":"520 = A Generous Gift: Rovethil told PC about the Robed Leader's visit"
+            },
+            {
+                "progress":530,
+                "logText":"530 = PC has been inside the Drunken Goose"
             }
         ]
     },
