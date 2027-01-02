@@ -275,12 +275,12 @@
  </tileset>
  <layer id="1" name="Base" width="29" height="22">
   <data encoding="base64" compression="zlib">
-   eJy7yMnAcHEUj+JRPGD4MhQPtDtG8SgexaN4FA9/DADpoh9v
+   eJy7yMnAcHEU0xxfHgRuGAl+HorhfJkId18mUt0oHsWjeBSP4lGMDwMAPiEfew==
   </data>
  </layer>
  <layer id="2" name="Ground" width="29" height="22">
   <data encoding="base64" compression="zlib">
-   eJztk00KwjAQhYML+0dWgdTWpSvxBCoewTN4hJ5V9AKCUM9gNyYkoWOYNIm0G+mDByE/fDNvCCFutZyQt3BVDlwaWZL54mp9Z7ihrsztX5hPhnsKZi5yzYQvNW6oB3MbU0UJqbXXVO1xwep0r02tvEn6dWMxXXXZtRltBeeWKe/od68mX59gLYtEGasthCnzTXXGIVrq+743e8E5aB9p/7Yo1X/pANvnAnBCM4I9mv8pZ7sacKfv2vsxf9v0GFpnzNwxVgoytes85bghEzuHwmZhMsJyGYOJzWZoBmMwYzUzp2Oec9yQiZ1PIR75/2f9jz50UXVT
+   eJztlE0KwjAQhYOL1qZ0VYi2XboST6DiETyDR+hZRS8gCHoGuzFDEhzCa2ql3UgfPAhN0m9+kgjRrocS4qVdLAKLBhYxn8qMrzk21zlvN1Kkc5lrJywnzrzn2L8yiZdalmRsYko7PpXYXLe83aiGRSZEaV1lhlVqNzbXujRexZ9x7THb4vJjczmuNeeSGG8yM0csXt8u8VhmsTGKTdlcQkwJeh2SOxuhPfTfrebsrPeZuSOVrQGNG8bucso4qEaRt4bk7iS/n1SPZcCNXet/R3dbgX20zsXybS/79N3nV6w+6A06SGzORPNcqBeuRqguQzBRb0Lv6xDMvpqY4zGPEpsz0fwYUh1nb9L/6g2UuoGo
   </data>
  </layer>
  <layer id="3" name="Objects" width="29" height="22">
